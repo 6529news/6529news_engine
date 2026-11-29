@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:22:01.352168+00:00",
+  "generated_at": "2026-11-29T02:27:19.430729+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "SonOfLasG Leads with 65.4M Projected TDH",
-      "summary": "\"Character Set\" by SonOfLasG (65.4M projected TDH, 50 voters) | \"LET'S FUCKING NODE\" by NLV (55.1M projected TDH, 108 voters) | \"Proof of Conviction\" by Soliiiart (35.0M projected TDH, 107 voters) Next selection: Mon Nov 30 at 17:00 CET.",
+      "headline": "SonOfLasG Leads with 65.5M Projected TDH",
+      "summary": "\"Character Set\" by SonOfLasG (65.5M projected TDH, 51 voters) | \"LET'S FUCKING NODE\" by NLV (55.1M projected TDH, 108 voters) | \"Proof of Conviction\" by Soliiiart (35.0M projected TDH, 107 voters) Next selection: Mon Nov 30 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,8 +29,8 @@
       "dataBoxes": [
         {
           "label": "SonOfLasG",
-          "value": "65.4M",
-          "sub": "proj. (50 votes)"
+          "value": "65.5M",
+          "sub": "proj. (51 votes)"
         },
         {
           "label": "NLV",
@@ -47,7 +47,7 @@
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Validator rc.26, 0.27.0 and 0.27.1 are out**\n\n- Three releases since rc.25:\n- From 0.27.0, release numbers are plain: 0.27.0 follows rc.26, and the next one is 0.28.0\n- Featur...",
+      "summary": "punk6529: **Introducing 6529 Provenance**\n\n\nNFTs made digital art permanent. The token and its ownership history live on-chain, where anyone can see them. What gives a work its meaning do...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -58,7 +58,7 @@
         {
           "label": "punk6529",
           "value": "Lv100",
-          "sub": "89.8M TDH"
+          "sub": "89.9M TDH"
         }
       ]
     },
@@ -89,28 +89,33 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#7 Gsen \u2014 151K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b6117ae-3c12-42dd-868e-bbc831991c8b/fdc72e19-ce84-49cb-9056-5802feb4ec0b.png",
+        "label": "Gsen (151K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "38 Sales Today - 1.83 ETH Volume",
-      "summary": "38 sales in 24h for 1.83 ETH. Highest: \"A Node from the Outer Rim\" at 0.098 ETH.",
+      "headline": "35 Sales Today - 1.74 ETH Volume",
+      "summary": "35 sales in 24h for 1.74 ETH. Highest: \"Keys and Gates\" at 0.120 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/450.WEBP",
-        "label": "A Node from the Outer Rim - 0.098 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/493.WEBP",
+        "label": "Keys and Gates - 0.120 ETH",
         "type": "image"
       },
       "images": [
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/493.WEBP",
+          "label": "Keys and Gates - 0.120 ETH",
+          "type": "image"
+        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/450.WEBP",
           "label": "A Node from the Outer Rim - 0.098 ETH",
@@ -120,28 +125,23 @@
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/466.GIF",
           "label": "The Signal - 0.098 ETH",
           "type": "image"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/436.WEBP",
-          "label": "Hide - 0.094 ETH",
-          "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "38",
+          "value": "35",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.83",
+          "value": "1.74",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.098",
-          "sub": "A Node from the Oute"
+          "value": "0.120",
+          "sub": "Keys and Gates"
         },
         {
           "label": "Floor",
@@ -153,7 +153,7 @@
     {
       "category": "PEBBLES",
       "headline": "Pebbles: 1 Sales - 0.500 ETH",
-      "summary": "1 Pebbles sold in the last 24h for a total of 0.500 ETH. Current floor: 1.1 ETH.",
+      "summary": "1 Pebbles sold in the last 24h for a total of 0.500 ETH. Current floor: 1.09 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/pebbles-by-zeblocks",
       "image": {
@@ -191,7 +191,7 @@
         },
         {
           "label": "Floor",
-          "value": "1.1",
+          "value": "1.09",
           "sub": "ETH"
         }
       ]
@@ -200,39 +200,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.83 ETH",
-      "raw": 1.8294,
-      "delta": 0.3514999999999999,
-      "delta_fmt": "+23.8%"
+      "value": "1.74 ETH",
+      "raw": 1.7432,
+      "delta": -0.14369999999999994,
+      "delta_fmt": "-7.6%"
     },
     {
       "label": "7d Vol",
-      "value": "15.07 ETH",
-      "raw": 15.0696
+      "value": "14.26 ETH",
+      "raw": 14.2573
     },
     {
       "label": "30d Vol",
-      "value": "56.51 ETH",
-      "raw": 56.5059
+      "value": "56.67 ETH",
+      "raw": 56.6653
     },
     {
       "label": "Full Set Bid",
-      "value": "41.8 ETH",
-      "raw": 41.81,
-      "delta": 0.6300000000000026,
-      "delta_fmt": "+0.63 ETH"
+      "value": "42.0 ETH",
+      "raw": 41.96,
+      "delta": 0.14999999999999858,
+      "delta_fmt": "+0.15 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2187.1M",
-      "raw": 2187066087
+      "value": "2190.2M",
+      "raw": 2190168146,
+      "delta": 3102059,
+      "delta_fmt": "+3.1M TDH"
     },
     {
       "label": "#1 SonOfLasG",
-      "value": "65.4M TDH",
-      "raw": 65421413,
-      "delta": 194782,
-      "delta_fmt": "+0.2M TDH"
+      "value": "65.5M TDH",
+      "raw": 65473599,
+      "delta": 52186,
+      "delta_fmt": "+0.1M TDH"
     },
     {
       "label": "#1 Tharwin",
@@ -817,8 +819,8 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "PEBBLES: FLOOR 1.1 ETH | 1 SALES | LAST SALE 16h AGO",
-    "CARD #580: 150 MINTS (EXCL. MUSEUM) | 104 HOLDERS | PROOF OF GROWTH",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "PEBBLES: FLOOR 1.09 ETH | 1 SALES | LAST SALE 21h AGO",
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #580: 150 MINTS (EXCL. MUSEUM) | 104 HOLDERS | PROOF OF GROWTH"
   ]
 }
