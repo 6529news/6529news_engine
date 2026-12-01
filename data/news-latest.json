@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:36:45.050137+00:00",
+  "generated_at": "2026-12-01T11:49:43.665602+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "NLV Leads with 60.1M Projected TDH",
-      "summary": "\"LET'S FUCKING NODE\" by NLV (60.1M projected TDH, 112 voters) | \"Compute/Dev 2\" by RegularDad (48.7M projected TDH, 18 voters) | \"Proof of Conviction\" by Soliiiart (35.7M projected TDH, 111 voters) Next selection: Wed Dec 02 at 17:00 CET.",
+      "headline": "NLV Leads with 60.4M Projected TDH",
+      "summary": "\"LET'S FUCKING NODE\" by NLV (60.4M projected TDH, 114 voters) | \"Compute/Dev 2\" by RegularDad (48.7M projected TDH, 18 voters) | \"Proof of Conviction\" by Soliiiart (35.7M projected TDH, 111 voters) Next selection: Wed Dec 02 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,8 +42,8 @@
       "dataBoxes": [
         {
           "label": "NLV",
-          "value": "60.1M",
-          "sub": "proj. (112 votes)"
+          "value": "60.4M",
+          "sub": "proj. (114 votes)"
         },
         {
           "label": "RegularDad",
@@ -78,7 +78,7 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "4 New Memes Submissions This Week",
-      "summary": "4 submissions this week. Ranking: HugoFaz (3.0M) | GarryB1rd (2.1M) | mingt (1.6M) | longexposure (1.4M).",
+      "summary": "4 submissions this week. Ranking: HugoFaz (3.0M) | GarryB1rd (2.4M) | mingt (1.6M) | longexposure (1.4M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -94,7 +94,7 @@
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/1215049d-bc0a-40a7-a8f9-e64c40897088/Hey-bro-are-you-noding.jpg",
-          "label": "GarryB1rd (2.1M)",
+          "label": "GarryB1rd (2.4M)",
           "type": "image"
         },
         {
@@ -119,8 +119,8 @@
     },
     {
       "category": "SALES RECAP",
-      "headline": "65 Sales Today - 5.17 ETH Volume",
-      "summary": "65 sales in 24h for 5.17 ETH. Highest: \"Prof. C. Richard Butt\" at 0.467 ETH.",
+      "headline": "64 Sales Today - 5.23 ETH Volume",
+      "summary": "64 sales in 24h for 5.23 ETH. Highest: \"Prof. C. Richard Butt\" at 0.467 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -148,12 +148,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "65",
+          "value": "64",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "5.17",
+          "value": "5.23",
           "sub": "ETH"
         },
         {
@@ -172,41 +172,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "5.17 ETH",
-      "raw": 5.1676,
-      "delta": 3.8661000000000003,
-      "delta_fmt": "+297.0%"
+      "value": "5.23 ETH",
+      "raw": 5.2287,
+      "delta": 3.9272,
+      "delta_fmt": "+301.7%"
     },
     {
       "label": "7d Vol",
-      "value": "13.66 ETH",
-      "raw": 13.6644
+      "value": "13.88 ETH",
+      "raw": 13.8811
     },
     {
       "label": "30d Vol",
-      "value": "60.72 ETH",
-      "raw": 60.7157
+      "value": "60.93 ETH",
+      "raw": 60.9324
     },
     {
       "label": "Full Set Bid",
-      "value": "40.9 ETH",
-      "raw": 40.88,
-      "delta": 0.09000000000000341,
-      "delta_fmt": "+0.09 ETH"
+      "value": "41.1 ETH",
+      "raw": 41.06,
+      "delta": 0.17999999999999972,
+      "delta_fmt": "+0.18 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2196.3M",
-      "raw": 2196259268,
-      "delta": 3041736,
-      "delta_fmt": "+3.0M TDH"
+      "raw": 2196259268
     },
     {
       "label": "#1 NLV",
-      "value": "60.1M TDH",
-      "raw": 60130694,
-      "delta": -880961,
-      "delta_fmt": "-0.9M TDH"
+      "value": "60.4M TDH",
+      "raw": 60357223,
+      "delta": 226529,
+      "delta_fmt": "+0.2M TDH"
     },
     {
       "label": "#1 SonOfLasG",
@@ -793,7 +791,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #581: 143 MINTS (EXCL. MUSEUM) | 89 HOLDERS | NETWORK ORLOJ",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #581: 143 MINTS (EXCL. MUSEUM) | 90 HOLDERS | NETWORK ORLOJ"
   ]
 }
