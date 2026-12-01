@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:07:47.844710+00:00",
+  "generated_at": "2026-12-01T06:36:45.050137+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "NLV Leads with 61.0M Projected TDH",
-      "summary": "\"LET'S FUCKING NODE\" by NLV (61.0M projected TDH, 112 voters) | \"Proof of Conviction\" by Soliiiart (35.7M projected TDH, 111 voters) | \"THE SMILE PROTOCOL\" by Cyber_Humanoid (33.5M projected TDH, 97 voters) Next selection: Wed Dec 02 at 17:00 CET.",
+      "headline": "NLV Leads with 60.1M Projected TDH",
+      "summary": "\"LET'S FUCKING NODE\" by NLV (60.1M projected TDH, 112 voters) | \"Compute/Dev 2\" by RegularDad (48.7M projected TDH, 18 voters) | \"Proof of Conviction\" by Soliiiart (35.7M projected TDH, 111 voters) Next selection: Wed Dec 02 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,18 +42,18 @@
       "dataBoxes": [
         {
           "label": "NLV",
-          "value": "61.0M",
+          "value": "60.1M",
           "sub": "proj. (112 votes)"
+        },
+        {
+          "label": "RegularDad",
+          "value": "48.7M",
+          "sub": "proj. (18 votes)"
         },
         {
           "label": "Soliiiart",
           "value": "35.7M",
           "sub": "proj. (111 votes)"
-        },
-        {
-          "label": "Cyber_Humanoid",
-          "value": "33.5M",
-          "sub": "proj. (97 votes)"
         }
       ]
     },
@@ -71,27 +71,22 @@
         {
           "label": "punk6529",
           "value": "Lv100",
-          "sub": "89.9M TDH"
+          "sub": "90.0M TDH"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "6 New Memes Submissions This Week",
-      "summary": "6 submissions this week. Ranking: RegularDad (46.7M) | douglxss (3.9M) | HugoFaz (3.0M) | GarryB1rd (2.1M) | mingt (1.6M) | longexposure (1.4M).",
+      "headline": "4 New Memes Submissions This Week",
+      "summary": "4 submissions this week. Ranking: HugoFaz (3.0M) | GarryB1rd (2.1M) | mingt (1.6M) | longexposure (1.4M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f71887a5-e8e2-469d-aae2-7b6ed8cc4b62/Sieze-the-Memes-of-Joy-4k-20sec.mp4",
-        "label": "douglxss (3.9M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/182bbb41-fa0a-48b0-95d6-bd4de5422ee2/Hugo-Faz-Validate-6529.mp4",
+        "label": "HugoFaz (3.0M)",
         "type": "video"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f71887a5-e8e2-469d-aae2-7b6ed8cc4b62/Sieze-the-Memes-of-Joy-4k-20sec.mp4",
-          "label": "douglxss (3.9M)",
-          "type": "video"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/182bbb41-fa0a-48b0-95d6-bd4de5422ee2/Hugo-Faz-Validate-6529.mp4",
           "label": "HugoFaz (3.0M)",
@@ -101,39 +96,39 @@
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/1215049d-bc0a-40a7-a8f9-e64c40897088/Hey-bro-are-you-noding.jpg",
           "label": "GarryB1rd (2.1M)",
           "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/531c2806-54d4-4b00-b2c8-97e92636767b/531c2806-54d4-4b00-b2c8-97e92636767b.jpg",
+          "label": "mingt (1.6M)",
+          "type": "image"
         }
       ],
       "dataBoxes": null
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#7 Gsen \u2014 151K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b6117ae-3c12-42dd-868e-bbc831991c8b/fdc72e19-ce84-49cb-9056-5802feb4ec0b.png",
+        "label": "Gsen (151K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "63 Sales Today - 4.90 ETH Volume",
-      "summary": "63 sales in 24h for 4.90 ETH. Highest: \"Sgt. Pepe\" at 0.620 ETH.",
+      "headline": "65 Sales Today - 5.17 ETH Volume",
+      "summary": "65 sales in 24h for 5.17 ETH. Highest: \"Prof. C. Richard Butt\" at 0.467 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/37.WEBP",
-        "label": "Sgt. Pepe - 0.620 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/69.WEBP",
+        "label": "Prof. C. Richard Butt - 0.467 ETH",
         "type": "image"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/37.WEBP",
-          "label": "Sgt. Pepe - 0.620 ETH",
-          "type": "image"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/69.WEBP",
           "label": "Prof. C. Richard Butt - 0.467 ETH",
@@ -143,27 +138,32 @@
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/82.GIF",
           "label": "Gifland Parade - 0.411 ETH",
           "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/420.WEBP",
+          "label": "NOT DED - 0.180 ETH",
+          "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "63",
+          "value": "65",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "4.90",
+          "value": "5.17",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.620",
-          "sub": "Sgt. Pepe"
+          "value": "0.467",
+          "sub": "Prof. C. Richard But"
         },
         {
           "label": "Floor",
-          "value": "0.0336",
+          "value": "0.0365",
           "sub": "ETH"
         }
       ]
@@ -172,39 +172,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.90 ETH",
-      "raw": 4.9001,
-      "delta": 3.0049,
-      "delta_fmt": "+158.6%"
+      "value": "5.17 ETH",
+      "raw": 5.1676,
+      "delta": 3.8661000000000003,
+      "delta_fmt": "+297.0%"
     },
     {
       "label": "7d Vol",
-      "value": "14.45 ETH",
-      "raw": 14.445
+      "value": "13.66 ETH",
+      "raw": 13.6644
     },
     {
       "label": "30d Vol",
-      "value": "61.85 ETH",
-      "raw": 61.8455
+      "value": "60.72 ETH",
+      "raw": 60.7157
     },
     {
       "label": "Full Set Bid",
-      "value": "40.8 ETH",
-      "raw": 40.79,
-      "delta": -1.9399999999999977,
-      "delta_fmt": "-1.94 ETH"
+      "value": "40.9 ETH",
+      "raw": 40.88,
+      "delta": 0.09000000000000341,
+      "delta_fmt": "+0.09 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2193.2M",
-      "raw": 2193217532
+      "value": "2196.3M",
+      "raw": 2196259268,
+      "delta": 3041736,
+      "delta_fmt": "+3.0M TDH"
     },
     {
       "label": "#1 NLV",
-      "value": "61.0M TDH",
-      "raw": 61011655,
-      "delta": 18226081,
-      "delta_fmt": "+18.2M TDH"
+      "value": "60.1M TDH",
+      "raw": 60130694,
+      "delta": -880961,
+      "delta_fmt": "-0.9M TDH"
     },
     {
       "label": "#1 SonOfLasG",
@@ -791,8 +793,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "SGT PEPE SALE: 0.620 ETH",
     "DIVE BAR: 0 MSGS IN LAST 6H",
-    "CARD #581: 140 MINTS (EXCL. MUSEUM) | 86 HOLDERS | NETWORK ORLOJ"
+    "CARD #581: 143 MINTS (EXCL. MUSEUM) | 89 HOLDERS | NETWORK ORLOJ"
   ]
 }
