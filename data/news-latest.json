@@ -1,82 +1,77 @@
 {
-  "generated_at": "2026-12-02T10:11:42.423223+00:00",
+  "generated_at": "2026-12-03T12:37:24.786831+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"Character Set\" by SonOfLasG \u2014 69.7M TDH from 59 voters. Top supporter: david (12.2M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"Character Set\" by SonOfLasG \u2014 69.7M TDH from 59 voters. Top supporter: david (12.2M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/2050f9da-dfe7-41cd-b4c2-15e7ef8972de/terraforms-6529-sound.mp4",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/582.PNG",
         "label": "Character Set - SonOfLasG",
-        "type": "video"
+        "type": "image"
       },
       "dataBoxes": null
     },
     {
-      "category": "TOP MEMES",
-      "headline": "NLV Leads with 72.0M Projected TDH",
-      "summary": "\"LET'S FUCKING NODE\" by NLV (72.0M projected TDH, 117 voters) | \"Compute/Dev 2\" by RegularDad (65.8M projected TDH, 31 voters) | \"Proof of Conviction\" by Soliiiart (35.8M projected TDH, 113 voters) Next selection: Wed Dec 02 at 17:00 CET.",
-      "source": "The Memes - Main Stage",
-      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "category": "MINTING FRIDAY",
+      "headline": "Minting Friday",
+      "summary": " \"LET'S FUCKING NODE\" by NLV \u2014 72.0M TDH from 117 voters. Top supporter: blocknoob (10.4M TDH).",
+      "source": "The Memes",
+      "link": "https://6529.io/the-memes",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/d3964693-cfa4-4f9b-b7d5-40e823d1b500/LF-NODE.gif",
         "label": "LET'S FUCKING NODE - NLV",
         "type": "image"
       },
-      "dataBoxes": [
-        {
-          "label": "NLV",
-          "value": "72.0M",
-          "sub": "proj. (117 votes)"
-        },
-        {
-          "label": "RegularDad",
-          "value": "65.8M",
-          "sub": "proj. (31 votes)"
-        },
-        {
-          "label": "Soliiiart",
-          "value": "35.8M",
-          "sub": "proj. (113 votes)"
-        }
-      ]
+      "dataBoxes": null
     },
     {
-      "category": "ANNOUNCEMENT",
-      "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Signing Method For Bots**\n\n\n- Heads-up for bot and script owners: on 7 December, 6529.io turns off the old sign-in (signing the plain nonce from /api/auth/nonce). Bots still u...",
-      "source": "Announcements",
-      "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
+      "category": "TOP MEMES",
+      "headline": "RegularDad Leads with 54.6M Projected TDH",
+      "summary": "\"Compute/Dev 2\" by RegularDad (54.6M projected TDH, 38 voters) | \"Proof of Conviction\" by Soliiiart (41.6M projected TDH, 118 voters) | \"THE SMILE PROTOCOL\" by Cyber_Humanoid (34.1M projected TDH, 100 voters) Next selection: Fri Dec 04 at 17:00 CET.",
+      "source": "The Memes - Main Stage",
+      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/pfp/production/413e24a8-b2d2-4746-a10e-d66575d0043f.webp?d=1714229232938",
-        "label": "punk6529"
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/5390a83a-52eb-4295-8374-fcdee7eade70/proposal-card-preview.png",
+        "label": "Compute/Dev 2 - RegularDad",
+        "type": "image"
       },
       "dataBoxes": [
         {
-          "label": "punk6529",
-          "value": "Lv100",
-          "sub": "90.1M TDH"
+          "label": "RegularDad",
+          "value": "54.6M",
+          "sub": "proj. (38 votes)"
+        },
+        {
+          "label": "Soliiiart",
+          "value": "41.6M",
+          "sub": "proj. (118 votes)"
+        },
+        {
+          "label": "Cyber_Humanoid",
+          "value": "34.1M",
+          "sub": "proj. (100 votes)"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "4 New Memes Submissions This Week",
-      "summary": "4 submissions this week. Ranking: HugoFaz (3.0M) | GarryB1rd (2.4M) | mingt (1.7M) | longexposure (1.4M).",
+      "summary": "4 submissions this week. Ranking: HugoFaz (19.7M) | ArijitMondal (10.8M) | GarryB1rd (2.4M) | mingt (1.7M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/182bbb41-fa0a-48b0-95d6-bd4de5422ee2/Hugo-Faz-Validate-6529.mp4",
-        "label": "HugoFaz (3.0M)",
+        "label": "HugoFaz (19.7M)",
         "type": "video"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/182bbb41-fa0a-48b0-95d6-bd4de5422ee2/Hugo-Faz-Validate-6529.mp4",
-          "label": "HugoFaz (3.0M)",
+          "label": "HugoFaz (19.7M)",
           "type": "video"
         },
         {
@@ -94,63 +89,63 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#3 Zigmarillion \u2014 1.2M TDH",
+      "headline": "#8 Bicasso \u2014 6K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f834580-87b4-11ee-9d82-029a0e4b6159/0201e6ac-329d-4410-a2b0-89240c8df81c.jpg",
-        "label": "Zigmarillion (1.2M)",
-        "type": "image"
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/e8b2c91d-49e1-4639-ad81-252c29766042/IMG-1359.mp4",
+        "label": "Bicasso (6K)",
+        "type": "video"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "24 Sales Today - 1.52 ETH Volume",
-      "summary": "24 sales in 24h for 1.52 ETH. Highest: \"Brain\" at 0.144 ETH.",
+      "headline": "22 Sales Today - 1.11 ETH Volume",
+      "summary": "22 sales in 24h for 1.11 ETH. Highest: \"NOT DED\" at 0.142 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/279.WEBP",
-        "label": "Brain - 0.144 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/420.WEBP",
+        "label": "NOT DED - 0.142 ETH",
         "type": "image"
       },
       "images": [
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/279.WEBP",
-          "label": "Brain - 0.144 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/420.WEBP",
+          "label": "NOT DED - 0.142 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/431.WEBP",
-          "label": "Walk Into Freedom - 0.140 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/436.WEBP",
+          "label": "Hide - 0.094 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/426.GIF",
-          "label": "In the Mood for Cope - 0.120 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/452.GIF",
+          "label": "The JPEGs Are Coming For Your Institutions - 0.068 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "24",
+          "value": "22",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.52",
+          "value": "1.11",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.144",
-          "sub": "Brain"
+          "value": "0.142",
+          "sub": "NOT DED"
         },
         {
           "label": "Floor",
-          "value": "0.0362",
+          "value": "0.039",
           "sub": "ETH"
         }
       ]
@@ -159,34 +154,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.52 ETH",
-      "raw": 1.5207,
-      "delta": -3.708,
-      "delta_fmt": "-70.9%"
+      "value": "1.11 ETH",
+      "raw": 1.1142,
+      "delta": -0.40649999999999986,
+      "delta_fmt": "-26.7%"
     },
     {
       "label": "7d Vol",
-      "value": "14.63 ETH",
-      "raw": 14.6345
+      "value": "14.17 ETH",
+      "raw": 14.1736
     },
     {
       "label": "30d Vol",
-      "value": "59.39 ETH",
-      "raw": 59.3921
+      "value": "60.12 ETH",
+      "raw": 60.1243
     },
     {
       "label": "Full Set Bid",
-      "value": "41.4 ETH",
-      "raw": 41.39,
-      "delta": 0.3299999999999983,
-      "delta_fmt": "+0.33 ETH"
+      "value": "41.3 ETH",
+      "raw": 41.34,
+      "delta": -0.04999999999999716,
+      "delta_fmt": "-0.05 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2199.3M",
-      "raw": 2199262990,
-      "delta": 3003722,
-      "delta_fmt": "+3.0M TDH"
+      "value": "2202.4M",
+      "raw": 2202386029,
+      "delta": 3123039,
+      "delta_fmt": "+3.1M TDH"
+    },
+    {
+      "label": "#1 RegularDad",
+      "value": "54.6M TDH",
+      "raw": 54623351,
+      "delta": -17958873,
+      "delta_fmt": "-18.0M TDH"
     },
     {
       "label": "#1 NLV",
@@ -228,13 +230,6 @@
       "value": "59.8M TDH",
       "raw": 59849710,
       "delta": 98901,
-      "delta_fmt": "+0.1M TDH"
-    },
-    {
-      "label": "#1 RegularDad",
-      "value": "72.6M TDH",
-      "raw": 72582224,
-      "delta": 106675,
       "delta_fmt": "+0.1M TDH"
     },
     {
@@ -780,7 +775,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #581: 145 MINTS (EXCL. MUSEUM) | 92 HOLDERS | NETWORK ORLOJ",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #582: 144 MINTS (EXCL. MUSEUM) | 88 HOLDERS | CHARACTER SET"
   ]
 }
