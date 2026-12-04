@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:10:09.830939+00:00",
+  "generated_at": "2026-12-04T16:59:43.002135+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -9,45 +9,58 @@
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/d3964693-cfa4-4f9b-b7d5-40e823d1b500/LF-NODE.gif",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/583.GIF",
         "label": "LET'S FUCKING NODE - NLV",
         "type": "image"
       },
       "dataBoxes": null
     },
     {
-      "category": "TOP MEMES",
-      "headline": "RegularDad Leads with 56.1M Projected TDH",
-      "summary": "\"Compute/Dev 2\" by RegularDad (56.1M projected TDH, 47 voters) | \"Proof of Conviction\" by Soliiiart (42.7M projected TDH, 120 voters) | \"THE SMILE PROTOCOL\" by Cyber_Humanoid (34.1M projected TDH, 102 voters) Next selection: Fri Dec 04 at 17:00 CET.",
-      "source": "The Memes - Main Stage",
-      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "category": "MINTING MONDAY",
+      "headline": "Minting Monday",
+      "summary": " \"Compute/Dev 2\" by RegularDad \u2014 56.1M TDH from 47 voters. Top supporter: david (12.3M TDH).",
+      "source": "The Memes",
+      "link": "https://6529.io/the-memes",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/5390a83a-52eb-4295-8374-fcdee7eade70/proposal-card-preview.png",
         "label": "Compute/Dev 2 - RegularDad",
         "type": "image"
       },
+      "dataBoxes": null
+    },
+    {
+      "category": "TOP MEMES",
+      "headline": "Soliiiart Leads with 48.4M Projected TDH",
+      "summary": "\"Proof of Conviction\" by Soliiiart (48.4M projected TDH, 120 voters) | \"THE SMILE PROTOCOL\" by Cyber_Humanoid (34.2M projected TDH, 103 voters) | \"Validate 6529\" by HugoFaz (22.8M projected TDH, 28 voters) Next selection: Mon Dec 07 at 17:00 CET.",
+      "source": "The Memes - Main Stage",
+      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "image": {
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e0694de3-3eb4-11ef-9d82-029a0e4b6159/9b432d2e-71ec-40bd-9a1f-53bbcca69a8c/IMG-7441.jpeg",
+        "label": "Proof of Conviction - Soliiiart",
+        "type": "image"
+      },
       "dataBoxes": [
         {
-          "label": "RegularDad",
-          "value": "56.1M",
-          "sub": "proj. (47 votes)"
-        },
-        {
           "label": "Soliiiart",
-          "value": "42.7M",
+          "value": "48.4M",
           "sub": "proj. (120 votes)"
         },
         {
           "label": "Cyber_Humanoid",
-          "value": "34.1M",
-          "sub": "proj. (102 votes)"
+          "value": "34.2M",
+          "sub": "proj. (103 votes)"
+        },
+        {
+          "label": "HugoFaz",
+          "value": "22.8M",
+          "sub": "proj. (28 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Reminder: \"Legacy (non-encrypted) DMs to be deleted on Thursday night\"**\n\n- Thursday night is tonight\n- Last chance before your non-encrypted DMs vanish",
+      "summary": "punk6529: **6529.io vs 6529 Desktop: End-State**\n\n- A brief note about something people have asked me a few times: \"will the web app go way?\", \"is the desktop app just a backup in case th...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -65,20 +78,15 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "4 New Memes Submissions This Week",
-      "summary": "4 submissions this week. Ranking: HugoFaz (20.0M) | ArijitMondal (16.9M) | GarryB1rd (2.4M) | hossein_g (1.8M).",
+      "summary": "4 submissions this week. Ranking: ArijitMondal (17.4M) | RegularDad (2.7M) | GarryB1rd (2.4M) | hossein_g (1.9M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/182bbb41-fa0a-48b0-95d6-bd4de5422ee2/Hugo-Faz-Validate-6529.mp4",
-        "label": "HugoFaz (20.0M)",
-        "type": "video"
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/1215049d-bc0a-40a7-a8f9-e64c40897088/Hey-bro-are-you-noding.jpg",
+        "label": "GarryB1rd (2.4M)",
+        "type": "image"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/182bbb41-fa0a-48b0-95d6-bd4de5422ee2/Hugo-Faz-Validate-6529.mp4",
-          "label": "HugoFaz (20.0M)",
-          "type": "video"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/1215049d-bc0a-40a7-a8f9-e64c40897088/Hey-bro-are-you-noding.jpg",
           "label": "GarryB1rd (2.4M)",
@@ -89,20 +97,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#2 Articulate \u2014 2.2M TDH",
+      "headline": "#4 Kostas_Photo \u2014 765K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
-        "label": "Articulate (2.2M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
+        "label": "Kostas_Photo (765K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "20 Sales Today - 1.20 ETH Volume",
-      "summary": "20 sales in 24h for 1.20 ETH. Highest: \"The Transaction War\" at 0.090 ETH.",
+      "headline": "24 Sales Today - 1.45 ETH Volume",
+      "summary": "24 sales in 24h for 1.45 ETH. Highest: \"The Transaction War\" at 0.090 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -130,12 +138,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "20",
+          "value": "24",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.20",
+          "value": "1.45",
           "sub": "ETH"
         },
         {
@@ -154,34 +162,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.20 ETH",
-      "raw": 1.1981,
-      "delta": 0.08389999999999986,
-      "delta_fmt": "+7.5%"
+      "value": "1.45 ETH",
+      "raw": 1.4476,
+      "delta": 0.2794000000000001,
+      "delta_fmt": "+23.9%"
     },
     {
       "label": "7d Vol",
-      "value": "14.80 ETH",
-      "raw": 14.8035
+      "value": "14.46 ETH",
+      "raw": 14.4641
     },
     {
       "label": "30d Vol",
-      "value": "60.86 ETH",
-      "raw": 60.8568
+      "value": "61.30 ETH",
+      "raw": 61.3022
     },
     {
       "label": "Full Set Bid",
-      "value": "42.1 ETH",
-      "raw": 42.15,
-      "delta": -0.9100000000000037,
-      "delta_fmt": "-0.91 ETH"
+      "value": "41.3 ETH",
+      "raw": 41.26,
+      "delta": -0.8900000000000006,
+      "delta_fmt": "-0.89 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2205.5M",
-      "raw": 2205494573,
-      "delta": 3108544,
-      "delta_fmt": "+3.1M TDH"
+      "raw": 2205494573
+    },
+    {
+      "label": "#1 Soliiiart",
+      "value": "48.4M TDH",
+      "raw": 48375355,
+      "delta": -5308480,
+      "delta_fmt": "-5.3M TDH"
     },
     {
       "label": "#1 RegularDad",
@@ -775,7 +788,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #582: 146 MINTS (EXCL. MUSEUM) | 90 HOLDERS | CHARACTER SET",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #583: 127 MINTS (EXCL. MUSEUM) | 86 HOLDERS | LET'S FUCKING NODE"
   ]
 }
