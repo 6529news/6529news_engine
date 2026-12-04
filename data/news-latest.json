@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:05:01.122130+00:00",
+  "generated_at": "2026-12-04T23:46:55.691422+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Cyber_Humanoid Leads with 49.3M Projected TDH",
-      "summary": "\"THE SMILE PROTOCOL\" by Cyber_Humanoid (49.3M projected TDH, 106 voters) | \"Proof of Conviction\" by Soliiiart (48.4M projected TDH, 121 voters) | \"Validate 6529\" by HugoFaz (35.1M projected TDH, 30 voters) Next selection: Mon Dec 07 at 17:00 CET.",
+      "headline": "Cyber_Humanoid Leads with 49.8M Projected TDH",
+      "summary": "\"THE SMILE PROTOCOL\" by Cyber_Humanoid (49.8M projected TDH, 107 voters) | \"Proof of Conviction\" by Soliiiart (48.4M projected TDH, 121 voters) | \"Validate 6529\" by HugoFaz (35.1M projected TDH, 30 voters) Next selection: Mon Dec 07 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,8 +42,8 @@
       "dataBoxes": [
         {
           "label": "Cyber_Humanoid",
-          "value": "49.3M",
-          "sub": "proj. (106 votes)"
+          "value": "49.8M",
+          "sub": "proj. (107 votes)"
         },
         {
           "label": "Soliiiart",
@@ -60,7 +60,7 @@
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Unencrypted DMs are deleted**\n\n- We have deleted all the unencrypted DMs (10,525 conversations and 274,463 DMs) from our AWS database \n- Over the weekend, we will delete old b...",
+      "summary": "punk6529: **6529 AI repo is now public** \n\n- The 6529 AI repo is now public\n- As usual, it has been released under a open-source Apache 2.0 license\n- Still very early, a million things to...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -97,20 +97,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#2 Articulate \u2014 2.2M TDH",
+      "headline": "#8 Bicasso \u2014 6K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
-        "label": "Articulate (2.2M)",
-        "type": "image"
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/e8b2c91d-49e1-4639-ad81-252c29766042/IMG-1359.mp4",
+        "label": "Bicasso (6K)",
+        "type": "video"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "31 Sales Today - 1.75 ETH Volume",
-      "summary": "31 sales in 24h for 1.75 ETH. Highest: \"The Transaction War\" at 0.090 ETH.",
+      "headline": "30 Sales Today - 1.70 ETH Volume",
+      "summary": "30 sales in 24h for 1.70 ETH. Highest: \"The Transaction War\" at 0.090 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -138,12 +138,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "31",
+          "value": "30",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.75",
+          "value": "1.70",
           "sub": "ETH"
         },
         {
@@ -162,27 +162,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.75 ETH",
-      "raw": 1.7476,
-      "delta": 0.5794000000000001,
-      "delta_fmt": "+49.6%"
+      "value": "1.70 ETH",
+      "raw": 1.7018,
+      "delta": 0.5336000000000001,
+      "delta_fmt": "+45.7%"
     },
     {
       "label": "7d Vol",
-      "value": "14.74 ETH",
-      "raw": 14.7424
+      "value": "14.82 ETH",
+      "raw": 14.8204
     },
     {
       "label": "30d Vol",
-      "value": "61.92 ETH",
-      "raw": 61.9242
+      "value": "62.00 ETH",
+      "raw": 62.0022
     },
     {
       "label": "Full Set Bid",
       "value": "41.5 ETH",
-      "raw": 41.47,
-      "delta": 0.21000000000000085,
-      "delta_fmt": "+0.21 ETH"
+      "raw": 41.46,
+      "delta": -0.00999999999999801,
+      "delta_fmt": "-0.01 ETH"
     },
     {
       "label": "Network TDH",
@@ -191,10 +191,10 @@
     },
     {
       "label": "#1 Cyber_Humanoid",
-      "value": "49.3M TDH",
-      "raw": 49345786,
-      "delta": -4338049,
-      "delta_fmt": "-4.3M TDH"
+      "value": "49.8M TDH",
+      "raw": 49845786,
+      "delta": 500000,
+      "delta_fmt": "+0.5M TDH"
     },
     {
       "label": "#1 Soliiiart",
