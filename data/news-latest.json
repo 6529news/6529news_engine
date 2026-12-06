@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:23:06.501612+00:00",
+  "generated_at": "2026-12-06T20:48:38.725921+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Cyber_Humanoid Leads with 94.7M Projected TDH",
-      "summary": "\"THE SMILE PROTOCOL\" by Cyber_Humanoid (94.7M projected TDH, 118 voters) | \"Proof of Conviction\" by Soliiiart (83.2M projected TDH, 129 voters) | \"Validate 6529\" by HugoFaz (29.6M projected TDH, 37 voters) Next selection: Mon Dec 07 at 17:00 CET.",
+      "headline": "Cyber_Humanoid Leads with 100.0M Projected TDH",
+      "summary": "\"THE SMILE PROTOCOL\" by Cyber_Humanoid (100.0M projected TDH, 123 voters) | \"Proof of Conviction\" by Soliiiart (87.1M projected TDH, 131 voters) | \"Validate 6529\" by HugoFaz (30.2M projected TDH, 39 voters) Next selection: Mon Dec 07 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,25 +29,25 @@
       "dataBoxes": [
         {
           "label": "Cyber_Humanoid",
-          "value": "94.7M",
-          "sub": "proj. (118 votes)"
+          "value": "100.0M",
+          "sub": "proj. (123 votes)"
         },
         {
           "label": "Soliiiart",
-          "value": "83.2M",
-          "sub": "proj. (129 votes)"
+          "value": "87.1M",
+          "sub": "proj. (131 votes)"
         },
         {
           "label": "HugoFaz",
-          "value": "29.6M",
-          "sub": "proj. (37 votes)"
+          "value": "30.2M",
+          "sub": "proj. (39 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529 Provenance: LAST review before mainnet**\n\n\nI would like one more review from you, of the code, the docs and the Museum itself, before we finalize and deploy on mainnet in...",
+      "summary": "punk6529: **6529 Chain Transactions \u201cslowness\u201d will be reverted in 24 hours**\n\n- Background:\n    - Transactions on 6529chain go through three phases: in a block (every 30 seconds), in a g...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -64,8 +64,8 @@
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "3 New Memes Submissions This Week",
-      "summary": "3 submissions this week. Ranking: ArijitMondal (24.2M) | RegularDad (5.7M) | hossein_g (3.3M).",
+      "headline": "2 New Memes Submissions This Week",
+      "summary": "2 submissions this week. Ranking: ArijitMondal (18.4M) | hossein_g (9.8M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": null,
@@ -74,59 +74,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#2 Articulate \u2014 2.2M TDH",
+      "headline": "#3 Zigmarillion \u2014 1.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
-        "label": "Articulate (2.2M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f834580-87b4-11ee-9d82-029a0e4b6159/0201e6ac-329d-4410-a2b0-89240c8df81c.jpg",
+        "label": "Zigmarillion (1.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "75 Sales Today - 5.09 ETH Volume",
-      "summary": "75 sales in 24h for 5.09 ETH. Highest: \"Allegory of a Meme\" at 0.250 ETH.",
+      "headline": "62 Sales Today - 2.97 ETH Volume",
+      "summary": "62 sales in 24h for 2.97 ETH. Highest: \"tOMorrowland\" at 0.078 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/205.WEBP",
-        "label": "Allegory of a Meme - 0.250 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/162.WEBP",
+        "label": "tOMorrowland - 0.078 ETH",
         "type": "image"
       },
       "images": [
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/205.WEBP",
-          "label": "Allegory of a Meme - 0.250 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/162.WEBP",
+          "label": "tOMorrowland - 0.078 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/475.WEBP",
-          "label": "Cogito, ergo sum - 0.100 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/176.WEBP",
+          "label": "ParthenOM - 0.070 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/32.WEBP",
-          "label": "You Can't Touch This - 0.099 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/432.GIF",
+          "label": "SURVIVE THE MEMES - 0.068 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "75",
+          "value": "62",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "5.09",
+          "value": "2.97",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.250",
-          "sub": "Allegory of a Meme"
+          "value": "0.078",
+          "sub": "tOMorrowland"
         },
         {
           "label": "Floor",
@@ -185,27 +185,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "5.09 ETH",
-      "raw": 5.0901,
-      "delta": 1.3770999999999995,
-      "delta_fmt": "+37.1%"
+      "value": "2.97 ETH",
+      "raw": 2.9743,
+      "delta": -3.31,
+      "delta_fmt": "-52.7%"
     },
     {
       "label": "7d Vol",
-      "value": "19.05 ETH",
-      "raw": 19.0466
+      "value": "20.28 ETH",
+      "raw": 20.2796
     },
     {
       "label": "30d Vol",
-      "value": "67.84 ETH",
-      "raw": 67.8431
+      "value": "69.21 ETH",
+      "raw": 69.2103
     },
     {
       "label": "Full Set Bid",
-      "value": "46.2 ETH",
-      "raw": 46.16,
-      "delta": -0.07000000000000028,
-      "delta_fmt": "-0.07 ETH"
+      "value": "46.4 ETH",
+      "raw": 46.44,
+      "delta": 0.28000000000000114,
+      "delta_fmt": "+0.28 ETH"
     },
     {
       "label": "Network TDH",
@@ -214,10 +214,10 @@
     },
     {
       "label": "#1 Cyber_Humanoid",
-      "value": "94.7M TDH",
-      "raw": 94705990,
-      "delta": 6544771,
-      "delta_fmt": "+6.5M TDH"
+      "value": "100.0M TDH",
+      "raw": 100005630,
+      "delta": 5299640,
+      "delta_fmt": "+5.3M TDH"
     },
     {
       "label": "#1 Soliiiart",
@@ -818,8 +818,8 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "PEBBLES: FLOOR 0.7653 ETH | 1 SALES | LAST SALE 9h AGO",
-    "CARD #583: 150 MINTS (EXCL. MUSEUM) | 96 HOLDERS | LET'S FUCKING NODE",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "PEBBLES: FLOOR 0.7653 ETH | 1 SALES | LAST SALE 17h AGO",
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #583: 150 MINTS (EXCL. MUSEUM) | 96 HOLDERS | LET'S FUCKING NODE"
   ]
 }
