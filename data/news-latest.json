@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:28:54.048675+00:00",
+  "generated_at": "2026-12-06T03:25:47.169923+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,25 +17,25 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Soliiiart Leads with 82.7M Projected TDH",
-      "summary": "\"Proof of Conviction\" by Soliiiart (82.7M projected TDH, 126 voters) | \"THE SMILE PROTOCOL\" by Cyber_Humanoid (73.9M projected TDH, 113 voters) | \"Validate 6529\" by HugoFaz (35.8M projected TDH, 35 voters) Next selection: Mon Dec 07 at 17:00 CET.",
+      "headline": "Cyber_Humanoid Leads with 88.2M Projected TDH",
+      "summary": "\"THE SMILE PROTOCOL\" by Cyber_Humanoid (88.2M projected TDH, 114 voters) | \"Proof of Conviction\" by Soliiiart (83.0M projected TDH, 128 voters) | \"Validate 6529\" by HugoFaz (35.8M projected TDH, 35 voters) Next selection: Mon Dec 07 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e0694de3-3eb4-11ef-9d82-029a0e4b6159/9b432d2e-71ec-40bd-9a1f-53bbcca69a8c/IMG-7441.jpeg",
-        "label": "Proof of Conviction - Soliiiart",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0222db3b-6e2a-42d4-a178-7946951502e9/dff17b75-65b1-4f74-81d8-61abe53dc82b/THE-SMILE-PROTOCOL.GIF",
+        "label": "THE SMILE PROTOCOL - Cyber_Humanoid",
         "type": "image"
       },
       "dataBoxes": [
         {
-          "label": "Soliiiart",
-          "value": "82.7M",
-          "sub": "proj. (126 votes)"
+          "label": "Cyber_Humanoid",
+          "value": "88.2M",
+          "sub": "proj. (114 votes)"
         },
         {
-          "label": "Cyber_Humanoid",
-          "value": "73.9M",
-          "sub": "proj. (113 votes)"
+          "label": "Soliiiart",
+          "value": "83.0M",
+          "sub": "proj. (128 votes)"
         },
         {
           "label": "HugoFaz",
@@ -58,7 +58,7 @@
         {
           "label": "punk6529",
           "value": "Lv100",
-          "sub": "90.4M TDH"
+          "sub": "90.5M TDH"
         }
       ]
     },
@@ -74,20 +74,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#2 Articulate \u2014 2.2M TDH",
+      "headline": "#5 awhurst \u2014 555K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
-        "label": "Articulate (2.2M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_c5b4b7b4-fa73-4293-8167-3b39f1d9dfb2/1cea48e1-c9ed-4b1a-acf4-77f92842e16e.jpeg",
+        "label": "awhurst (555K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "87 Sales Today - 6.28 ETH Volume",
-      "summary": "87 sales in 24h for 6.28 ETH. Highest: \"Allegory of a Meme\" at 0.250 ETH.",
+      "headline": "72 Sales Today - 4.96 ETH Volume",
+      "summary": "72 sales in 24h for 4.96 ETH. Highest: \"Allegory of a Meme\" at 0.250 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -107,20 +107,20 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/208.WEBP",
-          "label": "The Transaction War - 0.090 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/32.WEBP",
+          "label": "You Can't Touch This - 0.099 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "87",
+          "value": "72",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "6.28",
+          "value": "4.96",
           "sub": "ETH"
         },
         {
@@ -137,16 +137,21 @@
     },
     {
       "category": "PEBBLES",
-      "headline": "Pebbles: 1 Sales - 0.405 ETH",
-      "summary": "1 Pebbles sold in the last 24h for a total of 0.405 ETH. Current floor: 1.0 ETH.",
+      "headline": "Pebbles: 1 Sales - 0.605 ETH",
+      "summary": "1 Pebbles sold in the last 24h for a total of 0.605 ETH. Current floor: 0.7653 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/pebbles-by-zeblocks",
       "image": {
         "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/3bb0454040aea56ef367013f8998db/f53bb0454040aea56ef367013f8998db.png",
-        "label": "Pebbles #317 - 0.405 ETH",
+        "label": "Pebbles #317 - 0.605 ETH",
         "type": "image"
       },
       "images": [
+        {
+          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/3bb0454040aea56ef367013f8998db/f53bb0454040aea56ef367013f8998db.png",
+          "label": "Pebbles #317 - 0.605 ETH",
+          "type": "image"
+        },
         {
           "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/3bb0454040aea56ef367013f8998db/f53bb0454040aea56ef367013f8998db.png",
           "label": "Pebbles #317 - 0.405 ETH",
@@ -155,11 +160,6 @@
         {
           "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/6341a23d12cc3fc52d878aa1b92c1e/f26341a23d12cc3fc52d878aa1b92c1e.png",
           "label": "Pebbles #469 - 0.500 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/8e1f96715c553ac4a5360b9c035974/528e1f96715c553ac4a5360b9c035974.png",
-          "label": "Pebbles #691 - 0.500 ETH",
           "type": "image"
         }
       ],
@@ -171,12 +171,12 @@
         },
         {
           "label": "Volume",
-          "value": "0.405",
+          "value": "0.605",
           "sub": "ETH"
         },
         {
           "label": "Floor",
-          "value": "1.0",
+          "value": "0.7653",
           "sub": "ETH"
         }
       ]
@@ -185,32 +185,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "6.28 ETH",
-      "raw": 6.2843,
-      "delta": 4.5367,
-      "delta_fmt": "+259.6%"
+      "value": "4.96 ETH",
+      "raw": 4.9621,
+      "delta": 1.3079000000000005,
+      "delta_fmt": "+35.8%"
     },
     {
       "label": "7d Vol",
-      "value": "19.22 ETH",
-      "raw": 19.2223
+      "value": "19.54 ETH",
+      "raw": 19.54
     },
     {
       "label": "30d Vol",
-      "value": "67.17 ETH",
-      "raw": 67.1694
+      "value": "67.39 ETH",
+      "raw": 67.3878
     },
     {
       "label": "Full Set Bid",
-      "value": "43.6 ETH",
-      "raw": 43.64,
-      "delta": 0.1600000000000037,
-      "delta_fmt": "+0.16 ETH"
+      "value": "46.2 ETH",
+      "raw": 46.23,
+      "delta": 2.5899999999999963,
+      "delta_fmt": "+2.59 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2208.6M",
-      "raw": 2208604600
+      "value": "2211.2M",
+      "raw": 2211199445,
+      "delta": 2594845,
+      "delta_fmt": "+2.6M TDH"
+    },
+    {
+      "label": "#1 Cyber_Humanoid",
+      "value": "88.2M TDH",
+      "raw": 88161219,
+      "delta": 18904714,
+      "delta_fmt": "+18.9M TDH"
     },
     {
       "label": "#1 Soliiiart",
@@ -218,13 +227,6 @@
       "raw": 82718444,
       "delta": 31545720,
       "delta_fmt": "+31.5M TDH"
-    },
-    {
-      "label": "#1 Cyber_Humanoid",
-      "value": "69.3M TDH",
-      "raw": 69256505,
-      "delta": 19410719,
-      "delta_fmt": "+19.4M TDH"
     },
     {
       "label": "#1 RegularDad",
@@ -818,8 +820,8 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "PEBBLES: FLOOR 1.0 ETH | 1 SALES | LAST SALE 19h AGO",
-    "CARD #583: 150 MINTS (EXCL. MUSEUM) | 96 HOLDERS | LET'S FUCKING NODE",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "PEBBLES: FLOOR 0.7653 ETH | 1 SALES | LAST SALE 36m AGO",
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #583: 150 MINTS (EXCL. MUSEUM) | 96 HOLDERS | LET'S FUCKING NODE"
   ]
 }
