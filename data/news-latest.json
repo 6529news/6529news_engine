@@ -1,53 +1,66 @@
 {
-  "generated_at": "2026-12-07T11:54:22.327628+00:00",
+  "generated_at": "2026-12-08T01:20:55.083917+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"Compute/Dev 2\" by RegularDad \u2014 56.1M TDH from 47 voters. Top supporter: david (12.3M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"Compute/Dev 2\" by RegularDad \u2014 56.1M TDH from 47 voters. Top supporter: david (12.3M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/5390a83a-52eb-4295-8374-fcdee7eade70/proposal-card-preview.png",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/584.PNG",
         "label": "Compute/Dev 2 - RegularDad",
         "type": "image"
       },
       "dataBoxes": null
     },
     {
-      "category": "TOP MEMES",
-      "headline": "Cyber_Humanoid Leads with 101.1M Projected TDH",
-      "summary": "\"THE SMILE PROTOCOL\" by Cyber_Humanoid (101.1M projected TDH, 131 voters) | \"Proof of Conviction\" by Soliiiart (95.6M projected TDH, 132 voters) | \"Validate 6529\" by HugoFaz (30.2M projected TDH, 42 voters) Next selection: Mon Dec 07 at 17:00 CET.",
-      "source": "The Memes - Main Stage",
-      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "category": "MINTING WEDNESDAY",
+      "headline": "Minting Wednesday",
+      "summary": " \"THE SMILE PROTOCOL\" by Cyber_Humanoid \u2014 101.1M TDH from 132 voters. Top supporter: gpebbles (10.7M TDH).",
+      "source": "The Memes",
+      "link": "https://6529.io/the-memes",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0222db3b-6e2a-42d4-a178-7946951502e9/dff17b75-65b1-4f74-81d8-61abe53dc82b/THE-SMILE-PROTOCOL.GIF",
         "label": "THE SMILE PROTOCOL - Cyber_Humanoid",
         "type": "image"
       },
+      "dataBoxes": null
+    },
+    {
+      "category": "TOP MEMES",
+      "headline": "Soliiiart Leads with 109.8M Projected TDH",
+      "summary": "\"Proof of Conviction\" by Soliiiart (109.8M projected TDH, 137 voters) | \"Validate 6529\" by HugoFaz (37.3M projected TDH, 49 voters) | \"Freedom to Photograph\" by ArijitMondal (25.3M projected TDH, 29 voters) Next selection: Wed Dec 09 at 17:00 CET.",
+      "source": "The Memes - Main Stage",
+      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "image": {
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e0694de3-3eb4-11ef-9d82-029a0e4b6159/9b432d2e-71ec-40bd-9a1f-53bbcca69a8c/IMG-7441.jpeg",
+        "label": "Proof of Conviction - Soliiiart",
+        "type": "image"
+      },
       "dataBoxes": [
         {
-          "label": "Cyber_Humanoid",
-          "value": "101.1M",
-          "sub": "proj. (131 votes)"
-        },
-        {
           "label": "Soliiiart",
-          "value": "95.6M",
-          "sub": "proj. (132 votes)"
+          "value": "109.8M",
+          "sub": "proj. (137 votes)"
         },
         {
           "label": "HugoFaz",
-          "value": "30.2M",
-          "sub": "proj. (42 votes)"
+          "value": "37.3M",
+          "sub": "proj. (49 votes)"
+        },
+        {
+          "label": "ArijitMondal",
+          "value": "25.3M",
+          "sub": "proj. (29 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529 Chain Transactions \u201cslowness\u201d will be reverted in 24 hours**\n\n- Background:\n    - Transactions on 6529chain go through three phases: in a block (every 30 seconds), in a g...",
+      "summary": "punk6529: **Validator 0.31.6 is out.** \n\n- Please update before Tuesday 8 December 00:00 UTC.\n    - At that time the 6529 network's rules change, and a validator still on 0.31.5 or older ...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -58,14 +71,14 @@
         {
           "label": "punk6529",
           "value": "Lv100",
-          "sub": "90.6M TDH"
+          "sub": "90.7M TDH"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "2 New Memes Submissions This Week",
-      "summary": "2 submissions this week. Ranking: ArijitMondal (14.1M) | hossein_g (9.8M).",
+      "headline": "1 New Memes Submission This Week",
+      "summary": "1 submissions this week. Ranking: hossein_g (9.8M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": null,
@@ -74,20 +87,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#7 Gsen \u2014 151K TDH",
+      "headline": "#6 blake69 \u2014 271K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b6117ae-3c12-42dd-868e-bbc831991c8b/fdc72e19-ce84-49cb-9056-5802feb4ec0b.png",
-        "label": "Gsen (151K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e04c764b-3eb4-11ef-9d82-029a0e4b6159/e900dfd4-72c1-428b-9b46-47fe5973e036.jpeg",
+        "label": "blake69 (271K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "62 Sales Today - 3.01 ETH Volume",
-      "summary": "62 sales in 24h for 3.01 ETH. Highest: \"6529Seizing\" at 0.200 ETH.",
+      "headline": "37 Sales Today - 1.98 ETH Volume",
+      "summary": "37 sales in 24h for 1.98 ETH. Highest: \"6529Seizing\" at 0.200 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -115,12 +128,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "62",
+          "value": "37",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "3.01",
+          "value": "1.98",
           "sub": "ETH"
         },
         {
@@ -139,32 +152,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "3.01 ETH",
-      "raw": 3.007,
-      "delta": -2.0830999999999995,
-      "delta_fmt": "-40.9%"
+      "value": "1.98 ETH",
+      "raw": 1.9815,
+      "delta": -0.10789999999999988,
+      "delta_fmt": "-5.2%"
     },
     {
       "label": "7d Vol",
-      "value": "21.37 ETH",
-      "raw": 21.3689
+      "value": "17.05 ETH",
+      "raw": 17.0506
     },
     {
       "label": "30d Vol",
-      "value": "68.60 ETH",
-      "raw": 68.599
+      "value": "67.17 ETH",
+      "raw": 67.1655
     },
     {
       "label": "Full Set Bid",
-      "value": "46.1 ETH",
-      "raw": 46.09,
-      "delta": -0.3199999999999932,
-      "delta_fmt": "-0.32 ETH"
+      "value": "46.5 ETH",
+      "raw": 46.52,
+      "delta": 0.4299999999999997,
+      "delta_fmt": "+0.43 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2214.2M",
-      "raw": 2214179793
+      "value": "2217.2M",
+      "raw": 2217168252,
+      "delta": 2988459,
+      "delta_fmt": "+3.0M TDH"
+    },
+    {
+      "label": "#1 Soliiiart",
+      "value": "109.8M TDH",
+      "raw": 109782733,
+      "delta": 27064289,
+      "delta_fmt": "+27.1M TDH"
     },
     {
       "label": "#1 Cyber_Humanoid",
@@ -172,13 +194,6 @@
       "raw": 101139199,
       "delta": 1139198,
       "delta_fmt": "+1.1M TDH"
-    },
-    {
-      "label": "#1 Soliiiart",
-      "value": "82.7M TDH",
-      "raw": 82718444,
-      "delta": 31545720,
-      "delta_fmt": "+31.5M TDH"
     },
     {
       "label": "#1 RegularDad",
@@ -772,7 +787,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #583: 150 MINTS (EXCL. MUSEUM) | 96 HOLDERS | LET'S FUCKING NODE",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #584: 161 MINTS (EXCL. MUSEUM) | 83 HOLDERS | COMPUTE/DEV 2"
   ]
 }
