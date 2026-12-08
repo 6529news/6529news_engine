@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:20:55.083917+00:00",
+  "generated_at": "2026-12-08T04:53:56.345774+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Soliiiart Leads with 109.8M Projected TDH",
-      "summary": "\"Proof of Conviction\" by Soliiiart (109.8M projected TDH, 137 voters) | \"Validate 6529\" by HugoFaz (37.3M projected TDH, 49 voters) | \"Freedom to Photograph\" by ArijitMondal (25.3M projected TDH, 29 voters) Next selection: Wed Dec 09 at 17:00 CET.",
+      "headline": "Soliiiart Leads with 104.7M Projected TDH",
+      "summary": "\"Proof of Conviction\" by Soliiiart (104.7M projected TDH, 139 voters) | \"Validate 6529\" by HugoFaz (37.4M projected TDH, 51 voters) | \"Freedom to Photograph\" by ArijitMondal (25.4M projected TDH, 31 voters) Next selection: Wed Dec 09 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,18 +42,18 @@
       "dataBoxes": [
         {
           "label": "Soliiiart",
-          "value": "109.8M",
-          "sub": "proj. (137 votes)"
+          "value": "104.7M",
+          "sub": "proj. (139 votes)"
         },
         {
           "label": "HugoFaz",
-          "value": "37.3M",
-          "sub": "proj. (49 votes)"
+          "value": "37.4M",
+          "sub": "proj. (51 votes)"
         },
         {
           "label": "ArijitMondal",
-          "value": "25.3M",
-          "sub": "proj. (29 votes)"
+          "value": "25.4M",
+          "sub": "proj. (31 votes)"
         }
       ]
     },
@@ -87,20 +87,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#6 blake69 \u2014 271K TDH",
+      "headline": "#8 Bicasso \u2014 0 TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e04c764b-3eb4-11ef-9d82-029a0e4b6159/e900dfd4-72c1-428b-9b46-47fe5973e036.jpeg",
-        "label": "blake69 (271K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
+        "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "37 Sales Today - 1.98 ETH Volume",
-      "summary": "37 sales in 24h for 1.98 ETH. Highest: \"6529Seizing\" at 0.200 ETH.",
+      "headline": "41 Sales Today - 2.22 ETH Volume",
+      "summary": "41 sales in 24h for 2.22 ETH. Highest: \"6529Seizing\" at 0.200 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -128,12 +128,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "37",
+          "value": "41",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.98",
+          "value": "2.22",
           "sub": "ETH"
         },
         {
@@ -152,41 +152,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.98 ETH",
-      "raw": 1.9815,
-      "delta": -0.10789999999999988,
-      "delta_fmt": "-5.2%"
+      "value": "2.22 ETH",
+      "raw": 2.2205,
+      "delta": 0.1311,
+      "delta_fmt": "+6.3%"
     },
     {
       "label": "7d Vol",
-      "value": "17.05 ETH",
-      "raw": 17.0506
+      "value": "17.29 ETH",
+      "raw": 17.2896
     },
     {
       "label": "30d Vol",
-      "value": "67.17 ETH",
-      "raw": 67.1655
+      "value": "67.40 ETH",
+      "raw": 67.4045
     },
     {
       "label": "Full Set Bid",
       "value": "46.5 ETH",
-      "raw": 46.52,
-      "delta": 0.4299999999999997,
-      "delta_fmt": "+0.43 ETH"
+      "raw": 46.53,
+      "delta": 0.00999999999999801,
+      "delta_fmt": "+0.01 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2217.2M",
-      "raw": 2217168252,
-      "delta": 2988459,
-      "delta_fmt": "+3.0M TDH"
+      "raw": 2217168252
     },
     {
       "label": "#1 Soliiiart",
-      "value": "109.8M TDH",
-      "raw": 109782733,
-      "delta": 27064289,
-      "delta_fmt": "+27.1M TDH"
+      "value": "104.7M TDH",
+      "raw": 104746463,
+      "delta": -5036270,
+      "delta_fmt": "-5.0M TDH"
     },
     {
       "label": "#1 Cyber_Humanoid",
