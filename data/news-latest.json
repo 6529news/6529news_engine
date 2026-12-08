@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:53:56.345774+00:00",
+  "generated_at": "2026-12-08T12:08:39.893110+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Soliiiart Leads with 104.7M Projected TDH",
-      "summary": "\"Proof of Conviction\" by Soliiiart (104.7M projected TDH, 139 voters) | \"Validate 6529\" by HugoFaz (37.4M projected TDH, 51 voters) | \"Freedom to Photograph\" by ArijitMondal (25.4M projected TDH, 31 voters) Next selection: Wed Dec 09 at 17:00 CET.",
+      "headline": "Soliiiart Leads with 104.8M Projected TDH",
+      "summary": "\"Proof of Conviction\" by Soliiiart (104.8M projected TDH, 140 voters) | \"Validate 6529\" by HugoFaz (37.4M projected TDH, 52 voters) | \"Freedom to Photograph\" by ArijitMondal (26.2M projected TDH, 33 voters) Next selection: Wed Dec 09 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,36 +42,36 @@
       "dataBoxes": [
         {
           "label": "Soliiiart",
-          "value": "104.7M",
-          "sub": "proj. (139 votes)"
+          "value": "104.8M",
+          "sub": "proj. (140 votes)"
         },
         {
           "label": "HugoFaz",
           "value": "37.4M",
-          "sub": "proj. (51 votes)"
+          "sub": "proj. (52 votes)"
         },
         {
           "label": "ArijitMondal",
-          "value": "25.4M",
-          "sub": "proj. (31 votes)"
+          "value": "26.2M",
+          "sub": "proj. (33 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
-      "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Validator 0.31.6 is out.** \n\n- Please update before Tuesday 8 December 00:00 UTC.\n    - At that time the 6529 network's rules change, and a validator still on 0.31.5 or older ...",
+      "headline": "New Announcement by GelatoGenesis",
+      "summary": "GelatoGenesis: 6529.io API now has a new API introductory page: https://6529.io/tools/api.\n\n\nIt has guides of the most common flows to use our API for + references to the related endpoints.\n\n\n...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/pfp/production/413e24a8-b2d2-4746-a10e-d66575d0043f.webp?d=1714229232938",
-        "label": "punk6529"
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/ipfs/QmS6Ps5LUzi7Ba9j61ScJzUQakcpW8amj7x3UexZ4huKo9",
+        "label": "GelatoGenesis"
       },
       "dataBoxes": [
         {
-          "label": "punk6529",
-          "value": "Lv100",
-          "sub": "90.7M TDH"
+          "label": "GelatoGenesis",
+          "value": "Lv51",
+          "sub": "1K TDH"
         }
       ]
     },
@@ -87,59 +87,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#4 Kostas_Photo \u2014 765K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
+        "label": "Kostas_Photo (765K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "41 Sales Today - 2.22 ETH Volume",
-      "summary": "41 sales in 24h for 2.22 ETH. Highest: \"6529Seizing\" at 0.200 ETH.",
+      "headline": "18 Sales Today - 1.09 ETH Volume",
+      "summary": "18 sales in 24h for 1.09 ETH. Highest: \"We Are Early\" at 0.131 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/1.WEBP",
-        "label": "6529Seizing - 0.200 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/280.GIF",
+        "label": "We Are Early - 0.131 ETH",
         "type": "image"
       },
       "images": [
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/1.WEBP",
-          "label": "6529Seizing - 0.200 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/280.GIF",
+          "label": "We Are Early - 0.131 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/28.GIF",
-          "label": "!UGH - 0.100 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/568.GIF",
+          "label": "TRUST ME BRO - 0.072 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/511.GIF",
-          "label": "Sir, A Needle - 0.075 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/171.GIF",
+          "label": "Salute - 0.070 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "41",
+          "value": "18",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "2.22",
+          "value": "1.09",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.200",
-          "sub": "6529Seizing"
+          "value": "0.131",
+          "sub": "We Are Early"
         },
         {
           "label": "Floor",
@@ -152,27 +152,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "2.22 ETH",
-      "raw": 2.2205,
-      "delta": 0.1311,
-      "delta_fmt": "+6.3%"
+      "value": "1.09 ETH",
+      "raw": 1.0909,
+      "delta": -1.9161000000000001,
+      "delta_fmt": "-63.7%"
     },
     {
       "label": "7d Vol",
-      "value": "17.29 ETH",
-      "raw": 17.2896
+      "value": "17.10 ETH",
+      "raw": 17.0985
     },
     {
       "label": "30d Vol",
-      "value": "67.40 ETH",
-      "raw": 67.4045
+      "value": "67.74 ETH",
+      "raw": 67.7427
     },
     {
       "label": "Full Set Bid",
-      "value": "46.5 ETH",
-      "raw": 46.53,
-      "delta": 0.00999999999999801,
-      "delta_fmt": "+0.01 ETH"
+      "value": "46.2 ETH",
+      "raw": 46.22,
+      "delta": -0.3100000000000023,
+      "delta_fmt": "-0.31 ETH"
     },
     {
       "label": "Network TDH",
@@ -181,10 +181,10 @@
     },
     {
       "label": "#1 Soliiiart",
-      "value": "104.7M TDH",
-      "raw": 104746463,
-      "delta": -5036270,
-      "delta_fmt": "-5.0M TDH"
+      "value": "104.8M TDH",
+      "raw": 104795601,
+      "delta": 49138,
+      "delta_fmt": "+0.0M TDH"
     },
     {
       "label": "#1 Cyber_Humanoid",
@@ -785,7 +785,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #584: 161 MINTS (EXCL. MUSEUM) | 83 HOLDERS | COMPUTE/DEV 2",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #584: 162 MINTS (EXCL. MUSEUM) | 84 HOLDERS | COMPUTE/DEV 2"
   ]
 }
