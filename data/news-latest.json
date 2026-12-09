@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:32:35.373380+00:00",
+  "generated_at": "2026-12-09T07:57:30.759909+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Soliiiart Leads with 104.8M Projected TDH",
-      "summary": "\"Proof of Conviction\" by Soliiiart (104.8M projected TDH, 140 voters) | \"Validate 6529\" by HugoFaz (37.6M projected TDH, 56 voters) | \"Freedom to Photograph\" by ArijitMondal (26.3M projected TDH, 37 voters) Next selection: Wed Dec 09 at 17:00 CET.",
+      "headline": "Soliiiart Leads with 105.5M Projected TDH",
+      "summary": "\"Proof of Conviction\" by Soliiiart (105.5M projected TDH, 141 voters) | \"Validate 6529\" by HugoFaz (46.7M projected TDH, 61 voters) | \"Freedom to Photograph\" by ArijitMondal (27.0M projected TDH, 40 voters) Next selection: Wed Dec 09 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,55 +29,37 @@
       "dataBoxes": [
         {
           "label": "Soliiiart",
-          "value": "104.8M",
-          "sub": "proj. (140 votes)"
+          "value": "105.5M",
+          "sub": "proj. (141 votes)"
         },
         {
           "label": "HugoFaz",
-          "value": "37.6M",
-          "sub": "proj. (56 votes)"
+          "value": "46.7M",
+          "sub": "proj. (61 votes)"
         },
         {
           "label": "ArijitMondal",
-          "value": "26.3M",
-          "sub": "proj. (37 votes)"
-        }
-      ]
-    },
-    {
-      "category": "ANNOUNCEMENT",
-      "headline": "New Announcement by GelatoGenesis",
-      "summary": "GelatoGenesis: 6529.io API now has a new API introductory page: https://6529.io/tools/api.\n\n\nIt has guides of the most common flows to use our API for + references to the related endpoints.\n\n\n...",
-      "source": "Announcements",
-      "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
-      "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/ipfs/QmS6Ps5LUzi7Ba9j61ScJzUQakcpW8amj7x3UexZ4huKo9",
-        "label": "GelatoGenesis"
-      },
-      "dataBoxes": [
-        {
-          "label": "GelatoGenesis",
-          "value": "Lv51",
-          "sub": "1K TDH"
+          "value": "27.0M",
+          "sub": "proj. (40 votes)"
         }
       ]
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#4 Kostas_Photo \u2014 765K TDH",
+      "headline": "JasonOPhoto Leads with 2.8M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
-        "label": "Kostas_Photo (765K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
+        "label": "JasonOPhoto (2.8M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "29 Sales Today - 2.42 ETH Volume",
-      "summary": "29 sales in 24h for 2.42 ETH. Highest: \"I CAN HAS ETHEREUM?\" at 0.490 ETH.",
+      "headline": "28 Sales Today - 2.51 ETH Volume",
+      "summary": "28 sales in 24h for 2.51 ETH. Highest: \"I CAN HAS ETHEREUM?\" at 0.490 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -97,20 +79,20 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/280.GIF",
-          "label": "We Are Early - 0.131 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/437.GIF",
+          "label": "Da Omnes Flores - 0.175 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "29",
+          "value": "28",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "2.42",
+          "value": "2.51",
           "sub": "ETH"
         },
         {
@@ -129,39 +111,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "2.42 ETH",
-      "raw": 2.4194,
-      "delta": 0.43789999999999996,
-      "delta_fmt": "+22.1%"
+      "value": "2.51 ETH",
+      "raw": 2.5138,
+      "delta": 0.2932999999999999,
+      "delta_fmt": "+13.2%"
     },
     {
       "label": "7d Vol",
-      "value": "17.85 ETH",
-      "raw": 17.8488
+      "value": "17.43 ETH",
+      "raw": 17.4256
     },
     {
       "label": "30d Vol",
-      "value": "69.42 ETH",
-      "raw": 69.4198
+      "value": "68.24 ETH",
+      "raw": 68.2372
     },
     {
       "label": "Full Set Bid",
-      "value": "46.3 ETH",
-      "raw": 46.29,
-      "delta": 0.07000000000000028,
-      "delta_fmt": "+0.07 ETH"
+      "value": "47.1 ETH",
+      "raw": 47.11,
+      "delta": 0.8200000000000003,
+      "delta_fmt": "+0.82 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2217.2M",
-      "raw": 2217168252
+      "value": "2220.7M",
+      "raw": 2220677109,
+      "delta": 3508857,
+      "delta_fmt": "+3.5M TDH"
     },
     {
       "label": "#1 Soliiiart",
-      "value": "104.8M TDH",
-      "raw": 104807154,
-      "delta": 11553,
-      "delta_fmt": "+0.0M TDH"
+      "value": "105.5M TDH",
+      "raw": 105522963,
+      "delta": 715809,
+      "delta_fmt": "+0.7M TDH"
     },
     {
       "label": "#1 Cyber_Humanoid",
@@ -762,7 +746,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #584: 168 MINTS (EXCL. MUSEUM) | 86 HOLDERS | COMPUTE/DEV 2",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #584: 168 MINTS (EXCL. MUSEUM) | 86 HOLDERS | COMPUTE/DEV 2"
   ]
 }
