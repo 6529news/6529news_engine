@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:15:10.006397+00:00",
+  "generated_at": "2026-12-10T06:10:28.402639+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "HugoFaz Leads with 56.8M Projected TDH",
-      "summary": "\"Validate 6529\" by HugoFaz (56.8M projected TDH, 69 voters) | \"BUILD ON BELIEF\" by hossein_g (33.8M projected TDH, 62 voters) | \"Freedom to Photograph\" by ArijitMondal (23.4M projected TDH, 51 voters) Next selection: Fri Dec 11 at 17:00 CET.",
+      "headline": "HugoFaz Leads with 57.9M Projected TDH",
+      "summary": "\"Validate 6529\" by HugoFaz (57.9M projected TDH, 71 voters) | \"BUILD ON BELIEF\" by hossein_g (37.6M projected TDH, 67 voters) | \"The Gatekeeper Illusion\" by desolalasisi (25.5M projected TDH, 79 voters) Next selection: Fri Dec 11 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,25 +42,25 @@
       "dataBoxes": [
         {
           "label": "HugoFaz",
-          "value": "56.8M",
-          "sub": "proj. (69 votes)"
+          "value": "57.9M",
+          "sub": "proj. (71 votes)"
         },
         {
           "label": "hossein_g",
-          "value": "33.8M",
-          "sub": "proj. (62 votes)"
+          "value": "37.6M",
+          "sub": "proj. (67 votes)"
         },
         {
-          "label": "ArijitMondal",
-          "value": "23.4M",
-          "sub": "proj. (51 votes)"
+          "label": "desolalasisi",
+          "value": "25.5M",
+          "sub": "proj. (79 votes)"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "1 New Memes Submission This Week",
-      "summary": "1 submissions this week. Ranking: RegularDad (11.3M).",
+      "headline": "2 New Memes Submissions This Week",
+      "summary": "2 submissions this week. Ranking: ArijitMondal (25.3M) | RegularDad (11.3M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": null,
@@ -69,59 +69,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#6 blake69 \u2014 271K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/b797b7b7-93b2-4ba1-8d84-ca58afb39831/IMG-1370.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e04c764b-3eb4-11ef-9d82-029a0e4b6159/e900dfd4-72c1-428b-9b46-47fe5973e036.jpeg",
+        "label": "blake69 (271K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "20 Sales Today - 1.35 ETH Volume",
-      "summary": "20 sales in 24h for 1.35 ETH. Highest: \"Da Omnes Flores\" at 0.175 ETH.",
+      "headline": "15 Sales Today - 0.92 ETH Volume",
+      "summary": "15 sales in 24h for 0.92 ETH. Highest: \"Come eat your slop\" at 0.099 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/437.GIF",
-        "label": "Da Omnes Flores - 0.175 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/575.WEBP",
+        "label": "Come eat your slop - 0.099 ETH",
         "type": "image"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/437.GIF",
-          "label": "Da Omnes Flores - 0.175 ETH",
-          "type": "image"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/575.WEBP",
           "label": "Come eat your slop - 0.099 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/384.GIF",
-          "label": "It Was An Inside Job - 0.083 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/475.WEBP",
+          "label": "Cogito, ergo sum - 0.081 ETH",
+          "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/396.GIF",
+          "label": "JPEG FIGHTERS - 0.065 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "20",
+          "value": "15",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.35",
+          "value": "0.92",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.175",
-          "sub": "Da Omnes Flores"
+          "value": "0.099",
+          "sub": "Come eat your slop"
         },
         {
           "label": "Floor",
@@ -134,39 +134,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.35 ETH",
-      "raw": 1.3487,
-      "delta": -1.0707,
-      "delta_fmt": "-44.3%"
+      "value": "0.92 ETH",
+      "raw": 0.9204,
+      "delta": -1.5934,
+      "delta_fmt": "-63.4%"
     },
     {
       "label": "7d Vol",
-      "value": "17.90 ETH",
-      "raw": 17.8975
+      "value": "17.37 ETH",
+      "raw": 17.3748
     },
     {
       "label": "30d Vol",
-      "value": "69.03 ETH",
-      "raw": 69.0283
+      "value": "68.11 ETH",
+      "raw": 68.1139
     },
     {
       "label": "Full Set Bid",
-      "value": "45.6 ETH",
-      "raw": 45.55,
-      "delta": -1.5600000000000023,
-      "delta_fmt": "-1.56 ETH"
+      "value": "46.2 ETH",
+      "raw": 46.19,
+      "delta": 0.6400000000000006,
+      "delta_fmt": "+0.64 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2220.7M",
-      "raw": 2220677109
+      "value": "2223.8M",
+      "raw": 2223795488,
+      "delta": 3118379,
+      "delta_fmt": "+3.1M TDH"
     },
     {
       "label": "#1 HugoFaz",
-      "value": "56.8M TDH",
-      "raw": 56831392,
-      "delta": 3147557,
-      "delta_fmt": "+3.1M TDH"
+      "value": "57.9M TDH",
+      "raw": 57888772,
+      "delta": 1057380,
+      "delta_fmt": "+1.1M TDH"
     },
     {
       "label": "#1 Soliiiart",
@@ -775,6 +777,6 @@
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
     "DIVE BAR: 0 MSGS IN LAST 6H",
-    "CARD #585: 141 MINTS (EXCL. MUSEUM) | 85 HOLDERS | THE SMILE PROTOCOL"
+    "CARD #585: 150 MINTS (EXCL. MUSEUM) | 89 HOLDERS | THE SMILE PROTOCOL"
   ]
 }
