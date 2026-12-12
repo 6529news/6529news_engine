@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T21:26:58.594422+00:00",
+  "generated_at": "2026-12-12T08:06:48.963012+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"Proof of Conviction\" by Soliiiart \u2014 105.5M TDH from 141 voters. Top supporter: Ruskin (21.8M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"Proof of Conviction\" by Soliiiart \u2014 105.5M TDH from 141 voters. Top supporter: Ruskin (21.8M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "RegularDad Leads with 62.3M Projected TDH",
-      "summary": "\"Comp/Dev 3\" by RegularDad (62.3M projected TDH, 31 voters) | \"BUILD ON BELIEF\" by hossein_g (53.3M projected TDH, 84 voters) | \"Freedom to Photograph\" by ArijitMondal (28.6M projected TDH, 58 voters) Next selection: Mon Dec 14 at 17:00 CET.",
+      "headline": "RegularDad Leads with 63.6M Projected TDH",
+      "summary": "\"Comp/Dev 3\" by RegularDad (63.6M projected TDH, 31 voters) | \"BUILD ON BELIEF\" by hossein_g (55.7M projected TDH, 85 voters) | \"Freedom to Photograph\" by ArijitMondal (28.6M projected TDH, 59 voters) Next selection: Mon Dec 14 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,25 +42,25 @@
       "dataBoxes": [
         {
           "label": "RegularDad",
-          "value": "62.3M",
+          "value": "63.6M",
           "sub": "proj. (31 votes)"
         },
         {
           "label": "hossein_g",
-          "value": "53.3M",
-          "sub": "proj. (84 votes)"
+          "value": "55.7M",
+          "sub": "proj. (85 votes)"
         },
         {
           "label": "ArijitMondal",
           "value": "28.6M",
-          "sub": "proj. (58 votes)"
+          "sub": "proj. (59 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Open Weights Models**\n\n\nhttps://x.com/punk6529/status/2131476573966479787",
+      "summary": "punk6529: **6529 Singularity Is Here**\n\n![Seize](https://d3lqz0a4bldqgf.cloudfront.net/drops/6e48d6ec-081e-4e51-8966-4cb4f73d41bd/6e48d6ec-081e-4e51-8966-4cb4f73d41bd.png)Punk6529's singl...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -71,26 +71,46 @@
         {
           "label": "punk6529",
           "value": "Lv100",
-          "sub": "90.9M TDH"
+          "sub": "91.0M TDH"
         }
       ]
     },
     {
+      "category": "NEW MEMES SUBMISSIONS",
+      "headline": "1 New Memes Submission This Week",
+      "summary": "1 submissions this week. Ranking: BrynnAlise (2.5M).",
+      "source": "Main Stage",
+      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "image": {
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/6b1a9553-9535-41bd-9412-56d4826fa5d4/NodesInFlux.jpg",
+        "label": "BrynnAlise (2.5M)",
+        "type": "image"
+      },
+      "images": [
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/6b1a9553-9535-41bd-9412-56d4826fa5d4/NodesInFlux.jpg",
+          "label": "BrynnAlise (2.5M)",
+          "type": "image"
+        }
+      ],
+      "dataBoxes": null
+    },
+    {
       "category": "TOP SUPERRARE",
-      "headline": "#2 Articulate \u2014 2.2M TDH",
+      "headline": "#5 awhurst \u2014 555K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
-        "label": "Articulate (2.2M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_c5b4b7b4-fa73-4293-8167-3b39f1d9dfb2/1cea48e1-c9ed-4b1a-acf4-77f92842e16e.jpeg",
+        "label": "awhurst (555K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "20 Sales Today - 1.50 ETH Volume",
-      "summary": "20 sales in 24h for 1.50 ETH. Highest: \"I CAN HAS ETHEREUM?\" at 0.440 ETH.",
+      "headline": "23 Sales Today - 1.81 ETH Volume",
+      "summary": "23 sales in 24h for 1.81 ETH. Highest: \"I CAN HAS ETHEREUM?\" at 0.440 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -105,25 +125,25 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/425.GIF",
-          "label": "Seize What Is Yours - 0.100 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/430.WEBP",
+          "label": "Flipped - 0.110 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/202.GIF",
-          "label": "Bullish Hollow - 0.080 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/425.GIF",
+          "label": "Seize What Is Yours - 0.100 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "20",
+          "value": "23",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.50",
+          "value": "1.81",
           "sub": "ETH"
         },
         {
@@ -142,39 +162,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.50 ETH",
-      "raw": 1.5005,
-      "delta": -1.8445000000000003,
-      "delta_fmt": "-55.1%"
+      "value": "1.81 ETH",
+      "raw": 1.8143,
+      "delta": -1.5307000000000002,
+      "delta_fmt": "-45.8%"
     },
     {
       "label": "7d Vol",
-      "value": "19.31 ETH",
-      "raw": 19.3054
+      "value": "17.48 ETH",
+      "raw": 17.4819
     },
     {
       "label": "30d Vol",
-      "value": "69.69 ETH",
-      "raw": 69.6926
+      "value": "69.63 ETH",
+      "raw": 69.6274
     },
     {
       "label": "Full Set Bid",
-      "value": "47.0 ETH",
-      "raw": 47.04,
-      "delta": 1.3599999999999994,
-      "delta_fmt": "+1.36 ETH"
+      "value": "47.4 ETH",
+      "raw": 47.39,
+      "delta": 0.3500000000000014,
+      "delta_fmt": "+0.35 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2226.9M",
-      "raw": 2226854833
+      "value": "2230.0M",
+      "raw": 2229982538,
+      "delta": 3127705,
+      "delta_fmt": "+3.1M TDH"
     },
     {
       "label": "#1 RegularDad",
-      "value": "62.3M TDH",
-      "raw": 62266978,
-      "delta": 6128830,
-      "delta_fmt": "+6.1M TDH"
+      "value": "63.6M TDH",
+      "raw": 63592471,
+      "delta": 1325493,
+      "delta_fmt": "+1.3M TDH"
     },
     {
       "label": "#1 HugoFaz",
@@ -783,6 +805,6 @@
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
     "DIVE BAR: 0 MSGS IN LAST 6H",
-    "CARD #586: 128 MINTS (EXCL. MUSEUM) | 82 HOLDERS | PROOF OF CONVICTION"
+    "CARD #586: 139 MINTS (EXCL. MUSEUM) | 85 HOLDERS | PROOF OF CONVICTION"
   ]
 }
