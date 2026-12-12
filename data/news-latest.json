@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:06:48.963012+00:00",
+  "generated_at": "2026-12-12T11:22:39.729618+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "RegularDad Leads with 63.6M Projected TDH",
-      "summary": "\"Comp/Dev 3\" by RegularDad (63.6M projected TDH, 31 voters) | \"BUILD ON BELIEF\" by hossein_g (55.7M projected TDH, 85 voters) | \"Freedom to Photograph\" by ArijitMondal (28.6M projected TDH, 59 voters) Next selection: Mon Dec 14 at 17:00 CET.",
+      "headline": "RegularDad Leads with 63.8M Projected TDH",
+      "summary": "\"Comp/Dev 3\" by RegularDad (63.8M projected TDH, 33 voters) | \"BUILD ON BELIEF\" by hossein_g (55.7M projected TDH, 85 voters) | \"Freedom to Photograph\" by ArijitMondal (28.6M projected TDH, 59 voters) Next selection: Mon Dec 14 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,8 +42,8 @@
       "dataBoxes": [
         {
           "label": "RegularDad",
-          "value": "63.6M",
-          "sub": "proj. (31 votes)"
+          "value": "63.8M",
+          "sub": "proj. (33 votes)"
         },
         {
           "label": "hossein_g",
@@ -97,20 +97,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#5 awhurst \u2014 555K TDH",
+      "headline": "#4 Kostas_Photo \u2014 765K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_c5b4b7b4-fa73-4293-8167-3b39f1d9dfb2/1cea48e1-c9ed-4b1a-acf4-77f92842e16e.jpeg",
-        "label": "awhurst (555K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
+        "label": "Kostas_Photo (765K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "23 Sales Today - 1.81 ETH Volume",
-      "summary": "23 sales in 24h for 1.81 ETH. Highest: \"I CAN HAS ETHEREUM?\" at 0.440 ETH.",
+      "headline": "19 Sales Today - 1.66 ETH Volume",
+      "summary": "19 sales in 24h for 1.66 ETH. Highest: \"I CAN HAS ETHEREUM?\" at 0.440 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -130,20 +130,20 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/425.GIF",
-          "label": "Seize What Is Yours - 0.100 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/567.WEBP",
+          "label": "An Important Validation - 0.085 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "23",
+          "value": "19",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.81",
+          "value": "1.66",
           "sub": "ETH"
         },
         {
@@ -162,41 +162,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.81 ETH",
-      "raw": 1.8143,
-      "delta": -1.5307000000000002,
-      "delta_fmt": "-45.8%"
+      "value": "1.66 ETH",
+      "raw": 1.6613,
+      "delta": -1.6837000000000002,
+      "delta_fmt": "-50.3%"
     },
     {
       "label": "7d Vol",
-      "value": "17.48 ETH",
-      "raw": 17.4819
+      "value": "17.65 ETH",
+      "raw": 17.6477
     },
     {
       "label": "30d Vol",
-      "value": "69.63 ETH",
-      "raw": 69.6274
+      "value": "69.79 ETH",
+      "raw": 69.7896
     },
     {
       "label": "Full Set Bid",
       "value": "47.4 ETH",
-      "raw": 47.39,
-      "delta": 0.3500000000000014,
-      "delta_fmt": "+0.35 ETH"
+      "raw": 47.4,
+      "delta": 0.00999999999999801,
+      "delta_fmt": "+0.01 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2230.0M",
-      "raw": 2229982538,
-      "delta": 3127705,
-      "delta_fmt": "+3.1M TDH"
+      "raw": 2229982538
     },
     {
       "label": "#1 RegularDad",
-      "value": "63.6M TDH",
-      "raw": 63592471,
-      "delta": 1325493,
-      "delta_fmt": "+1.3M TDH"
+      "value": "63.8M TDH",
+      "raw": 63795257,
+      "delta": 202786,
+      "delta_fmt": "+0.2M TDH"
     },
     {
       "label": "#1 HugoFaz",
@@ -804,7 +802,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #586: 139 MINTS (EXCL. MUSEUM) | 85 HOLDERS | PROOF OF CONVICTION",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #586: 145 MINTS (EXCL. MUSEUM) | 88 HOLDERS | PROOF OF CONVICTION"
   ]
 }
