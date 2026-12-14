@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T17:40:57.082570+00:00",
+  "generated_at": "2026-12-14T07:11:36.316408+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING MONDAY",
-      "headline": "Minting Monday",
-      "summary": " \"Validate 6529\" by HugoFaz \u2014 55.4M TDH from 82 voters. Top supporter: Giopetto (10.9M TDH).",
+      "category": "MINTING TODAY",
+      "headline": "MINTING TODAY",
+      "summary": "A new Meme Card is being minted today! \"Validate 6529\" by HugoFaz \u2014 55.4M TDH from 82 voters. Top supporter: Giopetto (10.9M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "RegularDad Leads with 89.2M Projected TDH",
-      "summary": "\"Comp/Dev 3\" by RegularDad (89.2M projected TDH, 47 voters) | \"BUILD ON BELIEF\" by hossein_g (76.4M projected TDH, 90 voters) | \"The Gatekeeper Illusion\" by desolalasisi (25.2M projected TDH, 84 voters) Next selection: Mon Dec 14 at 17:00 CET.",
+      "headline": "RegularDad Leads with 97.2M Projected TDH",
+      "summary": "\"Comp/Dev 3\" by RegularDad (97.2M projected TDH, 57 voters) | \"BUILD ON BELIEF\" by hossein_g (76.8M projected TDH, 95 voters) | \"The Gatekeeper Illusion\" by desolalasisi (25.2M projected TDH, 86 voters) Next selection: Mon Dec 14 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,105 +29,105 @@
       "dataBoxes": [
         {
           "label": "RegularDad",
-          "value": "89.2M",
-          "sub": "proj. (47 votes)"
+          "value": "97.2M",
+          "sub": "proj. (57 votes)"
         },
         {
           "label": "hossein_g",
-          "value": "76.4M",
-          "sub": "proj. (90 votes)"
+          "value": "76.8M",
+          "sub": "proj. (95 votes)"
         },
         {
           "label": "desolalasisi",
           "value": "25.2M",
-          "sub": "proj. (84 votes)"
+          "sub": "proj. (86 votes)"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "3 New Memes Submissions This Week",
-      "summary": "3 submissions this week. Ranking: tito (7.8M) | BrynnAlise (3.1M) | eduardocruz (2.9M).",
+      "headline": "4 New Memes Submissions This Week",
+      "summary": "4 submissions this week. Ranking: tito (13.2M) | AparnaMondal (10.0M) | eduardocruz (3.7M) | BrynnAlise (3.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/6b1a9553-9535-41bd-9412-56d4826fa5d4/NodesInFlux.jpg",
-        "label": "BrynnAlise (3.1M)",
-        "type": "image"
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/a1315c4f-2ff0-4754-af30-2fa51ca9ab42/652-card-2160x2700.mp4",
+        "label": "eduardocruz (3.7M)",
+        "type": "video"
       },
       "images": [
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/a1315c4f-2ff0-4754-af30-2fa51ca9ab42/652-card-2160x2700.mp4",
+          "label": "eduardocruz (3.7M)",
+          "type": "video"
+        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/6b1a9553-9535-41bd-9412-56d4826fa5d4/NodesInFlux.jpg",
           "label": "BrynnAlise (3.1M)",
           "type": "image"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/a1315c4f-2ff0-4754-af30-2fa51ca9ab42/652-card-2160x2700.mp4",
-          "label": "eduardocruz (2.9M)",
-          "type": "video"
         }
       ],
       "dataBoxes": null
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#2 Articulate \u2014 2.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/b797b7b7-93b2-4ba1-8d84-ca58afb39831/IMG-1370.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
+        "label": "Articulate (2.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "50 Sales Today - 3.54 ETH Volume",
-      "summary": "50 sales in 24h for 3.54 ETH. Highest: \"Possession Game\" at 0.300 ETH.",
+      "headline": "131 Sales Today - 10.68 ETH Volume",
+      "summary": "131 sales in 24h for 10.68 ETH. Highest: \"UncleSeize\" at 0.165 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/86.WEBP",
-        "label": "Possession Game - 0.300 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/3.WEBP",
+        "label": "UncleSeize - 0.165 ETH",
         "type": "image"
       },
       "images": [
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/86.WEBP",
-          "label": "Possession Game - 0.300 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/3.WEBP",
+          "label": "UncleSeize - 0.165 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/82.GIF",
-          "label": "Gifland Parade - 0.199 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/442.GIF",
+          "label": "MEMEWASH - 0.111 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/508.WEBP",
-          "label": "I Still Do - 0.170 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/311.GIF",
+          "label": "MOONSHOT - 0.086 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "50",
+          "value": "131",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "3.54",
+          "value": "10.68",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.300",
-          "sub": "Possession Game"
+          "value": "0.165",
+          "sub": "UncleSeize"
         },
         {
           "label": "Floor",
-          "value": "0.0399",
+          "value": "0.04321",
           "sub": "ETH"
         }
       ]
@@ -136,39 +136,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "3.54 ETH",
-      "raw": 3.54,
-      "delta": 1.8787,
-      "delta_fmt": "+113.1%"
+      "value": "10.68 ETH",
+      "raw": 10.6829,
+      "delta": 9.1074,
+      "delta_fmt": "+578.1%"
     },
     {
       "label": "7d Vol",
-      "value": "14.98 ETH",
-      "raw": 14.9774
+      "value": "21.95 ETH",
+      "raw": 21.9546
     },
     {
       "label": "30d Vol",
-      "value": "71.02 ETH",
-      "raw": 71.0189
+      "value": "75.90 ETH",
+      "raw": 75.9042
     },
     {
       "label": "Full Set Bid",
-      "value": "48.1 ETH",
-      "raw": 48.12,
-      "delta": 0.269999999999996,
-      "delta_fmt": "+0.27 ETH"
+      "value": "50.2 ETH",
+      "raw": 50.2,
+      "delta": 2.0800000000000054,
+      "delta_fmt": "+2.08 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2233.1M",
-      "raw": 2233126174
+      "value": "2236.1M",
+      "raw": 2236116725,
+      "delta": 2990551,
+      "delta_fmt": "+3.0M TDH"
     },
     {
       "label": "#1 RegularDad",
-      "value": "89.2M TDH",
-      "raw": 89231364,
-      "delta": 448900,
-      "delta_fmt": "+0.4M TDH"
+      "value": "97.2M TDH",
+      "raw": 97212771,
+      "delta": 7981407,
+      "delta_fmt": "+8.0M TDH"
     },
     {
       "label": "#1 HugoFaz",
@@ -776,7 +778,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #586: 146 MINTS (EXCL. MUSEUM) | 95 HOLDERS | PROOF OF CONVICTION",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #586: 146 MINTS (EXCL. MUSEUM) | 95 HOLDERS | PROOF OF CONVICTION"
   ]
 }
