@@ -1,24 +1,11 @@
 {
-  "generated_at": "2026-12-15T12:32:53.149359+00:00",
+  "generated_at": "2026-12-15T23:51:22.272256+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "STILL MINTING",
-      "headline": "STILL MINTING",
-      "summary": "Current card is still minting. \"Validate 6529\" by HugoFaz \u2014 55.4M TDH from 82 voters. Top supporter: Giopetto (10.9M TDH).",
-      "source": "The Memes",
-      "link": "https://6529.io/the-memes",
-      "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/587.GIF",
-        "label": "Validate 6529 - HugoFaz",
-        "type": "image"
-      },
-      "dataBoxes": null
-    },
-    {
-      "category": "MINTING WEDNESDAY",
-      "headline": "Minting Wednesday",
-      "summary": " \"Comp/Dev 3\" by RegularDad \u2014 97.2M TDH from 58 voters. Top supporter: johndoe8891 (11.3M TDH).",
+      "category": "MINTING TODAY",
+      "headline": "MINTING TODAY",
+      "summary": "A new Meme Card is being minted today! \"Comp/Dev 3\" by RegularDad \u2014 97.2M TDH from 58 voters. Top supporter: johndoe8891 (11.3M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -30,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "hossein_g Leads with 76.9M Projected TDH",
-      "summary": "\"BUILD ON BELIEF\" by hossein_g (76.9M projected TDH, 103 voters) | \"The Gatekeeper Illusion\" by desolalasisi (29.1M projected TDH, 91 voters) | \"Nodes in Flux\" by BrynnAlise (29.1M projected TDH, 22 voters) Next selection: Wed Dec 16 at 17:00 CET.",
+      "headline": "hossein_g Leads with 80.4M Projected TDH",
+      "summary": "\"BUILD ON BELIEF\" by hossein_g (80.4M projected TDH, 107 voters) | \"Nodes in Flux\" by BrynnAlise (29.6M projected TDH, 26 voters) | \"The Gatekeeper Illusion\" by desolalasisi (29.2M projected TDH, 93 voters) Next selection: Wed Dec 16 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,25 +29,25 @@
       "dataBoxes": [
         {
           "label": "hossein_g",
-          "value": "76.9M",
-          "sub": "proj. (103 votes)"
-        },
-        {
-          "label": "desolalasisi",
-          "value": "29.1M",
-          "sub": "proj. (91 votes)"
+          "value": "80.4M",
+          "sub": "proj. (107 votes)"
         },
         {
           "label": "BrynnAlise",
-          "value": "29.1M",
-          "sub": "proj. (22 votes)"
+          "value": "29.6M",
+          "sub": "proj. (26 votes)"
+        },
+        {
+          "label": "desolalasisi",
+          "value": "29.2M",
+          "sub": "proj. (93 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Pin the 6529 Network Museum Registry**\n\n- The 6529 Network Museum's catalog is on Ethereum mainnet. Registry 0x03412407fB9B9c38fFBA1046712a6d8cd9D52707 holds release 1, sealed...",
+      "summary": "punk6529: **6529 Stream Update \u2013 Release Candidate 5**\n\n- Thank you to everyone who reviewed rc.4. A number of your observations have made it into rc.5\n- rc.5 is now out and deployed on S...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -70,31 +57,31 @@
       "dataBoxes": [
         {
           "label": "punk6529",
-          "value": "Lv100",
+          "value": "Lv134",
           "sub": "91.3M TDH"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "6 New Memes Submissions This Week",
-      "summary": "6 submissions this week. Ranking: AparnaMondal (26.4M) | tito (19.3M) | Zar (10.8M) | eduardocruz (7.1M) | Tharwin (6.0M) | lngexposure (2.0M).",
+      "headline": "7 New Memes Submissions This Week",
+      "summary": "7 submissions this week. Ranking: AparnaMondal (26.4M) | Zar (21.7M) | tito (19.4M) | eduardocruz (8.1M) | Tharwin (6.0M) | lngexposure (2.0M) | lapislight (1.6M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-        "label": "Zar (10.8M)",
+        "label": "Zar (21.7M)",
         "type": "image"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-          "label": "Zar (10.8M)",
+          "label": "Zar (21.7M)",
           "type": "image"
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/a1315c4f-2ff0-4754-af30-2fa51ca9ab42/652-card-2160x2700.mp4",
-          "label": "eduardocruz (7.1M)",
+          "label": "eduardocruz (8.1M)",
           "type": "video"
         },
         {
@@ -107,59 +94,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#6 blake69 \u2014 271K TDH",
+      "headline": "#3 Zigmarillion \u2014 1.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e04c764b-3eb4-11ef-9d82-029a0e4b6159/e900dfd4-72c1-428b-9b46-47fe5973e036.jpeg",
-        "label": "blake69 (271K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f834580-87b4-11ee-9d82-029a0e4b6159/0201e6ac-329d-4410-a2b0-89240c8df81c.jpg",
+        "label": "Zigmarillion (1.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "59 Sales Today - 14.37 ETH Volume",
-      "summary": "59 sales in 24h for 14.37 ETH. Highest: \"NakamotoFreedom\" at 10.220 ETH.",
+      "headline": "90 Sales Today - 21.56 ETH Volume",
+      "summary": "90 sales in 24h for 21.56 ETH. Highest: \"FreedOM Fighter\" at 0.690 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/4.WEBP",
-        "label": "NakamotoFreedom - 10.220 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/77.WEBP",
+        "label": "FreedOM Fighter - 0.690 ETH",
         "type": "image"
       },
       "images": [
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/4.WEBP",
-          "label": "NakamotoFreedom - 10.220 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/77.WEBP",
+          "label": "FreedOM Fighter - 0.690 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/291.WEBP",
-          "label": "HODLRROR - 0.250 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/209.GIF",
+          "label": "Defender - 0.420 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/457.GIF",
-          "label": "One Million Nodes - 0.240 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/167.WEBP",
+          "label": "all things fail - 0.400 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "59",
+          "value": "90",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "14.37",
+          "value": "21.56",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "10.220",
-          "sub": "NakamotoFreedom"
+          "value": "0.690",
+          "sub": "FreedOM Fighter"
         },
         {
           "label": "Floor",
@@ -172,27 +159,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "14.37 ETH",
-      "raw": 14.3704,
-      "delta": 3.6875,
-      "delta_fmt": "+34.5%"
+      "value": "21.56 ETH",
+      "raw": 21.5552,
+      "delta": 17.0674,
+      "delta_fmt": "+380.3%"
     },
     {
       "label": "7d Vol",
-      "value": "34.65 ETH",
-      "raw": 34.6523
+      "value": "42.57 ETH",
+      "raw": 42.5687
     },
     {
       "label": "30d Vol",
-      "value": "87.46 ETH",
-      "raw": 87.4646
+      "value": "97.06 ETH",
+      "raw": 97.0581
     },
     {
       "label": "Full Set Bid",
-      "value": "50.7 ETH",
-      "raw": 50.65,
-      "delta": -0.09000000000000341,
-      "delta_fmt": "-0.09 ETH"
+      "value": "48.8 ETH",
+      "raw": 48.79,
+      "delta": -1.8599999999999994,
+      "delta_fmt": "-1.86 ETH"
     },
     {
       "label": "Network TDH",
@@ -201,10 +188,10 @@
     },
     {
       "label": "#1 hossein_g",
-      "value": "76.9M TDH",
-      "raw": 76884350,
-      "delta": 534424,
-      "delta_fmt": "+0.5M TDH"
+      "value": "80.4M TDH",
+      "raw": 80446440,
+      "delta": 3562090,
+      "delta_fmt": "+3.6M TDH"
     },
     {
       "label": "#1 RegularDad",
@@ -819,7 +806,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #587: 154 MINTS (EXCL. MUSEUM) | 95 HOLDERS | VALIDATE 6529",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #587: 156 MINTS (EXCL. MUSEUM) | 97 HOLDERS | VALIDATE 6529"
   ]
 }
