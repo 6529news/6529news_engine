@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:06:11.491142+00:00",
+  "generated_at": "2026-12-16T20:17:03.305006+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -9,45 +9,58 @@
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3c8809fb-139b-483f-ba35-c584d2cec015/proposal-card-preview.png",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/588.PNG",
         "label": "Comp/Dev 3 - RegularDad",
         "type": "image"
       },
       "dataBoxes": null
     },
     {
-      "category": "TOP MEMES",
-      "headline": "hossein_g Leads with 80.5M Projected TDH",
-      "summary": "\"BUILD ON BELIEF\" by hossein_g (80.5M projected TDH, 109 voters) | \"Nodes in Flux\" by BrynnAlise (29.9M projected TDH, 30 voters) | \"The Gatekeeper Illusion\" by desolalasisi (29.2M projected TDH, 93 voters) Next selection: Wed Dec 16 at 17:00 CET.",
-      "source": "The Memes - Main Stage",
-      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "category": "MINTING FRIDAY",
+      "headline": "Minting Friday",
+      "summary": " \"BUILD ON BELIEF\" by hossein_g \u2014 80.3M TDH from 108 voters. Top supporter: arsonic (9.3M TDH).",
+      "source": "The Memes",
+      "link": "https://6529.io/the-memes",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/59523fe4-c722-46db-9a5a-ac74d59c47c1/IMG-7287.jpeg",
         "label": "BUILD ON BELIEF - hossein_g",
         "type": "image"
       },
+      "dataBoxes": null
+    },
+    {
+      "category": "TOP MEMES",
+      "headline": "BrynnAlise Leads with 37.9M Projected TDH",
+      "summary": "\"Nodes in Flux\" by BrynnAlise (37.9M projected TDH, 37 voters) | \"The Gatekeeper Illusion\" by desolalasisi (31.3M projected TDH, 95 voters) | \"Need Validation\" by AparnaMondal (27.3M projected TDH, 27 voters) Next selection: Fri Dec 18 at 17:00 CET.",
+      "source": "The Memes - Main Stage",
+      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "image": {
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/6b1a9553-9535-41bd-9412-56d4826fa5d4/NodesInFlux.jpg",
+        "label": "Nodes in Flux - BrynnAlise",
+        "type": "image"
+      },
       "dataBoxes": [
         {
-          "label": "hossein_g",
-          "value": "80.5M",
-          "sub": "proj. (109 votes)"
-        },
-        {
           "label": "BrynnAlise",
-          "value": "29.9M",
-          "sub": "proj. (30 votes)"
+          "value": "37.9M",
+          "sub": "proj. (37 votes)"
         },
         {
           "label": "desolalasisi",
-          "value": "29.2M",
-          "sub": "proj. (93 votes)"
+          "value": "31.3M",
+          "sub": "proj. (95 votes)"
+        },
+        {
+          "label": "AparnaMondal",
+          "value": "27.3M",
+          "sub": "proj. (27 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529 Stream Update \u2013 Release Candidate 5**\n\n- Thank you to everyone who reviewed rc.4. A number of your observations have made it into rc.5\n- rc.5 is now out and deployed on S...",
+      "summary": "punk6529: **A clarification on Proxy TDH and Waves**\n\n- 1,096 Waves have moved to the 6529 Network and Proxy TDH should work fine there\n- Main Stage and 459 other Waves have not, includin...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -64,19 +77,19 @@
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "7 New Memes Submissions This Week",
-      "summary": "7 submissions this week. Ranking: AparnaMondal (26.4M) | Zar (21.7M) | tito (19.4M) | eduardocruz (8.1M) | Tharwin (6.0M) | lngexposure (2.0M) | lapislight (1.6M).",
+      "headline": "6 New Memes Submissions This Week",
+      "summary": "6 submissions this week. Ranking: Zar (22.3M) | tito (19.4M) | eduardocruz (8.1M) | Tharwin (6.1M) | lngexposure (2.1M) | lapislight (1.6M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-        "label": "Zar (21.7M)",
+        "label": "Zar (22.3M)",
         "type": "image"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-          "label": "Zar (21.7M)",
+          "label": "Zar (22.3M)",
           "type": "image"
         },
         {
@@ -86,7 +99,7 @@
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/ba4b58a6-6002-4cac-8365-833776a6f18d/6529-LFG-Planet-6529-1536x2048-60fps.mp4",
-          "label": "Tharwin (6.0M)",
+          "label": "Tharwin (6.1M)",
           "type": "video"
         }
       ],
@@ -94,59 +107,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#3 Zigmarillion \u2014 1.2M TDH",
+      "headline": "#8 Bicasso \u2014 6K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f834580-87b4-11ee-9d82-029a0e4b6159/0201e6ac-329d-4410-a2b0-89240c8df81c.jpg",
-        "label": "Zigmarillion (1.2M)",
-        "type": "image"
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/e8b2c91d-49e1-4639-ad81-252c29766042/IMG-1359.mp4",
+        "label": "Bicasso (6K)",
+        "type": "video"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "94 Sales Today - 11.15 ETH Volume",
-      "summary": "94 sales in 24h for 11.15 ETH. Highest: \"FreedOM Fighter\" at 0.690 ETH.",
+      "headline": "44 Sales Today - 3.58 ETH Volume",
+      "summary": "44 sales in 24h for 3.58 ETH. Highest: \"Defender\" at 0.420 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/77.WEBP",
-        "label": "FreedOM Fighter - 0.690 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/209.GIF",
+        "label": "Defender - 0.420 ETH",
         "type": "image"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/77.WEBP",
-          "label": "FreedOM Fighter - 0.690 ETH",
-          "type": "image"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/209.GIF",
           "label": "Defender - 0.420 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/82.GIF",
-          "label": "Gifland Parade - 0.330 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/343.WEBP",
+          "label": "Pepe X - 0.189 ETH",
+          "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/10.WEBP",
+          "label": "A Meditation on GM - 0.170 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "94",
+          "value": "44",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "11.15",
+          "value": "3.58",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.690",
-          "sub": "FreedOM Fighter"
+          "value": "0.420",
+          "sub": "Defender"
         },
         {
           "label": "Floor",
@@ -159,34 +172,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "11.15 ETH",
-      "raw": 11.1465,
-      "delta": -3.2239000000000004,
-      "delta_fmt": "-22.4%"
+      "value": "3.58 ETH",
+      "raw": 3.5825,
+      "delta": -17.9727,
+      "delta_fmt": "-83.4%"
     },
     {
       "label": "7d Vol",
-      "value": "43.62 ETH",
-      "raw": 43.6232
+      "value": "43.36 ETH",
+      "raw": 43.3617
     },
     {
       "label": "30d Vol",
-      "value": "95.89 ETH",
-      "raw": 95.8885
+      "value": "96.42 ETH",
+      "raw": 96.4181
     },
     {
       "label": "Full Set Bid",
-      "value": "50.9 ETH",
-      "raw": 50.9,
-      "delta": 2.1099999999999994,
-      "delta_fmt": "+2.11 ETH"
+      "value": "51.6 ETH",
+      "raw": 51.59,
+      "delta": 0.6900000000000048,
+      "delta_fmt": "+0.69 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2241.9M",
-      "raw": 2241938354,
-      "delta": 2899289,
-      "delta_fmt": "+2.9M TDH"
+      "raw": 2241938354
+    },
+    {
+      "label": "#1 BrynnAlise",
+      "value": "37.9M TDH",
+      "raw": 37915969,
+      "delta": -15767866,
+      "delta_fmt": "-15.8M TDH"
     },
     {
       "label": "#1 hossein_g",
@@ -808,7 +826,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #587: 156 MINTS (EXCL. MUSEUM) | 97 HOLDERS | VALIDATE 6529",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #588: 178 MINTS (EXCL. MUSEUM) | 94 HOLDERS | COMP/DEV 3"
   ]
 }
