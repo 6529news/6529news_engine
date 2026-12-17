@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:31:12.893908+00:00",
+  "generated_at": "2026-12-17T07:46:30.284047+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,30 +30,30 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "BrynnAlise Leads with 39.1M Projected TDH",
-      "summary": "\"Nodes in Flux\" by BrynnAlise (39.1M projected TDH, 43 voters) | \"Need Validation\" by AparnaMondal (36.7M projected TDH, 30 voters) | \"The Gatekeeper Illusion\" by desolalasisi (36.5M projected TDH, 95 voters) Next selection: Fri Dec 18 at 17:00 CET.",
+      "headline": "desolalasisi Leads with 45.4M Projected TDH",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (45.4M projected TDH, 100 voters) | \"Nodes in Flux\" by BrynnAlise (39.2M projected TDH, 44 voters) | \"Need Validation\" by AparnaMondal (36.8M projected TDH, 31 voters) Next selection: Fri Dec 18 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/6b1a9553-9535-41bd-9412-56d4826fa5d4/NodesInFlux.jpg",
-        "label": "Nodes in Flux - BrynnAlise",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_29a64658-b85b-4d34-96e8-11b12f1b28d3/97263fca-7f08-46cf-8c4f-5160f3973ad1/the-gatekeeper-illusion.png",
+        "label": "The Gatekeeper Illusion - desolalasisi",
         "type": "image"
       },
       "dataBoxes": [
         {
+          "label": "desolalasisi",
+          "value": "45.4M",
+          "sub": "proj. (100 votes)"
+        },
+        {
           "label": "BrynnAlise",
-          "value": "39.1M",
-          "sub": "proj. (43 votes)"
+          "value": "39.2M",
+          "sub": "proj. (44 votes)"
         },
         {
           "label": "AparnaMondal",
-          "value": "36.7M",
-          "sub": "proj. (30 votes)"
-        },
-        {
-          "label": "desolalasisi",
-          "value": "36.5M",
-          "sub": "proj. (95 votes)"
+          "value": "36.8M",
+          "sub": "proj. (31 votes)"
         }
       ]
     },
@@ -78,28 +78,28 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "8 New Memes Submissions This Week",
-      "summary": "8 submissions this week. Ranking: Zar (22.7M) | tito (19.4M) | eduardocruz (8.1M) | CasaNUA (6.7M) | Tharwin (6.1M) | ArturFalcao (2.2M) | lngexposure (2.1M) | lapislight (1.6M).",
+      "summary": "8 submissions this week. Ranking: Zar (24.6M) | tito (19.4M) | lapislight (10.7M) | eduardocruz (8.1M) | CasaNUA (6.7M) | Tharwin (6.2M) | ArturFalcao (2.2M) | lngexposure (2.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-        "label": "Zar (22.7M)",
+        "label": "Zar (24.6M)",
         "type": "image"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-          "label": "Zar (22.7M)",
+          "label": "Zar (24.6M)",
           "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f82fd0d-87b4-11ee-9d82-029a0e4b6159/b0c2f97a-125d-4d78-bbdd-f1ba95917953.mp4",
+          "label": "lapislight (10.7M)",
+          "type": "video"
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/a1315c4f-2ff0-4754-af30-2fa51ca9ab42/652-card-2160x2700.mp4",
           "label": "eduardocruz (8.1M)",
-          "type": "video"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/c1c055c4-6fc9-4be8-ada7-02298f2ee743/A-Network-is-made-of-No-s.mp4",
-          "label": "CasaNUA (6.7M)",
           "type": "video"
         }
       ],
@@ -107,59 +107,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#2 Articulate \u2014 2.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
+        "label": "Articulate (2.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "102 Sales Today - 8.86 ETH Volume",
-      "summary": "102 sales in 24h for 8.86 ETH. Highest: \"DALL-E's Revenge\" at 0.650 ETH.",
+      "headline": "147 Sales Today - 13.94 ETH Volume",
+      "summary": "147 sales in 24h for 13.94 ETH. Highest: \"Crypto Atlas\" at 0.299 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/6.WEBP",
-        "label": "DALL-E's Revenge - 0.650 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/378.GIF",
+        "label": "Crypto Atlas - 0.299 ETH",
         "type": "image"
       },
       "images": [
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/6.WEBP",
-          "label": "DALL-E's Revenge - 0.650 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/378.GIF",
+          "label": "Crypto Atlas - 0.299 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/2.WEBP",
-          "label": "SeizeJPGs - 0.350 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/385.GIF",
+          "label": "Every Time I Walk Away I End Up Right Back Where I Start - 0.249 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/1.WEBP",
-          "label": "6529Seizing - 0.349 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/28.GIF",
+          "label": "!UGH - 0.230 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "102",
+          "value": "147",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "8.86",
+          "value": "13.94",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.650",
-          "sub": "DALL-E's Revenge"
+          "value": "0.299",
+          "sub": "Crypto Atlas"
         },
         {
           "label": "Floor",
@@ -172,34 +172,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "8.86 ETH",
-      "raw": 8.8603,
-      "delta": -12.694899999999999,
-      "delta_fmt": "-58.9%"
+      "value": "13.94 ETH",
+      "raw": 13.9398,
+      "delta": 2.7933000000000003,
+      "delta_fmt": "+25.1%"
     },
     {
       "label": "7d Vol",
-      "value": "50.15 ETH",
-      "raw": 50.1497
+      "value": "55.81 ETH",
+      "raw": 55.8083
     },
     {
       "label": "30d Vol",
-      "value": "99.64 ETH",
-      "raw": 99.6361
+      "value": "105.36 ETH",
+      "raw": 105.3584
     },
     {
       "label": "Full Set Bid",
-      "value": "52.5 ETH",
-      "raw": 52.53,
-      "delta": 0.9100000000000037,
-      "delta_fmt": "+0.91 ETH"
+      "value": "52.7 ETH",
+      "raw": 52.73,
+      "delta": 0.19999999999999574,
+      "delta_fmt": "+0.20 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2244.6M",
-      "raw": 2244605759,
-      "delta": 2667405,
-      "delta_fmt": "+2.7M TDH"
+      "raw": 2244605759
+    },
+    {
+      "label": "#1 desolalasisi",
+      "value": "45.4M TDH",
+      "raw": 45432511,
+      "delta": -30959996,
+      "delta_fmt": "-31.0M TDH"
     },
     {
       "label": "#1 BrynnAlise",
@@ -542,13 +547,6 @@
       "raw": 84081615
     },
     {
-      "label": "#1 desolalasisi",
-      "value": "76.4M TDH",
-      "raw": 76392507,
-      "delta": 30446,
-      "delta_fmt": "+0.0M TDH"
-    },
-    {
       "label": "#1 josenarciso",
       "value": "64.6M TDH",
       "raw": 64613542
@@ -828,7 +826,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #588: 185 MINTS (EXCL. MUSEUM) | 95 HOLDERS | COMP/DEV 3",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #588: 197 MINTS (EXCL. MUSEUM) | 102 HOLDERS | COMP/DEV 3"
   ]
 }
