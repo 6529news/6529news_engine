@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T20:26:16.010232+00:00",
+  "generated_at": "2026-12-18T23:25:55.414191+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"BUILD ON BELIEF\" by hossein_g \u2014 80.3M TDH from 108 voters. Top supporter: arsonic (9.3M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"BUILD ON BELIEF\" by hossein_g \u2014 80.3M TDH from 108 voters. Top supporter: arsonic (9.3M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "desolalasisi Leads with 56.9M Projected TDH",
-      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (56.9M projected TDH, 109 voters) | \"Nodes in Flux\" by BrynnAlise (44.6M projected TDH, 56 voters) | \"Alexandria\" by tito (33.6M projected TDH, 34 voters) Next selection: Mon Dec 21 at 17:00 CET.",
+      "headline": "desolalasisi Leads with 57.0M Projected TDH",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (57.0M projected TDH, 110 voters) | \"Nodes in Flux\" by BrynnAlise (46.0M projected TDH, 58 voters) | \"Alexandria\" by tito (33.6M projected TDH, 35 voters) Next selection: Mon Dec 21 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,18 +42,18 @@
       "dataBoxes": [
         {
           "label": "desolalasisi",
-          "value": "56.9M",
-          "sub": "proj. (109 votes)"
+          "value": "57.0M",
+          "sub": "proj. (110 votes)"
         },
         {
           "label": "BrynnAlise",
-          "value": "44.6M",
-          "sub": "proj. (56 votes)"
+          "value": "46.0M",
+          "sub": "proj. (58 votes)"
         },
         {
           "label": "tito",
           "value": "33.6M",
-          "sub": "proj. (34 votes)"
+          "sub": "proj. (35 votes)"
         }
       ]
     },
@@ -77,8 +77,8 @@
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "8 New Memes Submissions This Week",
-      "summary": "8 submissions this week. Ranking: Zar (28.4M) | CasaNUA (18.8M) | lapislight (10.7M) | blocknoob (9.0M) | eduardocruz (8.1M) | Tharwin (6.2M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
+      "headline": "9 New Memes Submissions This Week",
+      "summary": "9 submissions this week. Ranking: Zar (28.4M) | CasaNUA (18.8M) | lapislight (10.7M) | blocknoob (9.2M) | eduardocruz (8.1M) | Tharwin (6.2M) | Articulate (2.8M) | ArturFalcao (2.3M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -119,8 +119,8 @@
     },
     {
       "category": "SALES RECAP",
-      "headline": "49 Sales Today - 4.81 ETH Volume",
-      "summary": "49 sales in 24h for 4.81 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
+      "headline": "45 Sales Today - 4.59 ETH Volume",
+      "summary": "45 sales in 24h for 4.59 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -148,12 +148,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "49",
+          "value": "45",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "4.81",
+          "value": "4.59",
           "sub": "ETH"
         },
         {
@@ -163,53 +163,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.0684",
-          "sub": "ETH"
-        }
-      ]
-    },
-    {
-      "category": "PEBBLES",
-      "headline": "Pebbles: 1 Sales - 0.790 ETH",
-      "summary": "1 Pebbles sold in the last 24h for a total of 0.790 ETH. Current floor: 1.02 ETH.",
-      "source": "OpenSea",
-      "link": "https://opensea.io/collection/pebbles-by-zeblocks",
-      "image": {
-        "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/eb1749e15f8339a9f5e4c76e72ea2e/54eb1749e15f8339a9f5e4c76e72ea2e.png",
-        "label": "Pebbles #805 - 0.790 ETH",
-        "type": "image"
-      },
-      "images": [
-        {
-          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/eb1749e15f8339a9f5e4c76e72ea2e/54eb1749e15f8339a9f5e4c76e72ea2e.png",
-          "label": "Pebbles #805 - 0.790 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/3bb0454040aea56ef367013f8998db/f53bb0454040aea56ef367013f8998db.png",
-          "label": "Pebbles #317 - 0.605 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/3bb0454040aea56ef367013f8998db/f53bb0454040aea56ef367013f8998db.png",
-          "label": "Pebbles #317 - 0.405 ETH",
-          "type": "image"
-        }
-      ],
-      "dataBoxes": [
-        {
-          "label": "Sales 24h",
-          "value": "1",
-          "sub": ""
-        },
-        {
-          "label": "Volume",
-          "value": "0.790",
-          "sub": "ETH"
-        },
-        {
-          "label": "Floor",
-          "value": "1.02",
+          "value": "0.068",
           "sub": "ETH"
         }
       ]
@@ -218,27 +172,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.81 ETH",
-      "raw": 4.8137,
-      "delta": -13.6604,
-      "delta_fmt": "-73.9%"
+      "value": "4.59 ETH",
+      "raw": 4.5881,
+      "delta": -8.441600000000001,
+      "delta_fmt": "-64.8%"
     },
     {
       "label": "7d Vol",
-      "value": "62.06 ETH",
-      "raw": 62.0646
+      "value": "62.63 ETH",
+      "raw": 62.6316
     },
     {
       "label": "30d Vol",
-      "value": "114.88 ETH",
-      "raw": 114.8777
+      "value": "115.44 ETH",
+      "raw": 115.4447
     },
     {
       "label": "Full Set Bid",
-      "value": "56.5 ETH",
-      "raw": 56.53,
-      "delta": 0.4299999999999997,
-      "delta_fmt": "+0.43 ETH"
+      "value": "56.3 ETH",
+      "raw": 56.32,
+      "delta": -0.21000000000000085,
+      "delta_fmt": "-0.21 ETH"
     },
     {
       "label": "Network TDH",
@@ -247,8 +201,10 @@
     },
     {
       "label": "#1 desolalasisi",
-      "value": "56.9M TDH",
-      "raw": 56882068
+      "value": "57.0M TDH",
+      "raw": 56997574,
+      "delta": 115506,
+      "delta_fmt": "+0.1M TDH"
     },
     {
       "label": "#1 AparnaMondal",
@@ -877,8 +833,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "PEBBLES: FLOOR 1.02 ETH | 1 SALES | LAST SALE 23h AGO",
-    "CARD #589: 171 MINTS (EXCL. MUSEUM) | 108 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 172 MINTS (EXCL. MUSEUM) | 109 HOLDERS | BUILD ON BELIEF"
   ]
 }
