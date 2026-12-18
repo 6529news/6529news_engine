@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:57:02.039114+00:00",
+  "generated_at": "2026-12-18T20:26:16.010232+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -31,7 +31,7 @@
     {
       "category": "TOP MEMES",
       "headline": "desolalasisi Leads with 56.9M Projected TDH",
-      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (56.9M projected TDH, 109 voters) | \"Nodes in Flux\" by BrynnAlise (44.6M projected TDH, 55 voters) | \"Alexandria\" by tito (33.6M projected TDH, 34 voters) Next selection: Mon Dec 21 at 17:00 CET.",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (56.9M projected TDH, 109 voters) | \"Nodes in Flux\" by BrynnAlise (44.6M projected TDH, 56 voters) | \"Alexandria\" by tito (33.6M projected TDH, 34 voters) Next selection: Mon Dec 21 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -48,7 +48,7 @@
         {
           "label": "BrynnAlise",
           "value": "44.6M",
-          "sub": "proj. (55 votes)"
+          "sub": "proj. (56 votes)"
         },
         {
           "label": "tito",
@@ -78,7 +78,7 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "8 New Memes Submissions This Week",
-      "summary": "8 submissions this week. Ranking: Zar (28.4M) | CasaNUA (18.8M) | lapislight (10.7M) | blocknoob (8.9M) | eduardocruz (8.1M) | Tharwin (6.2M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
+      "summary": "8 submissions this week. Ranking: Zar (28.4M) | CasaNUA (18.8M) | lapislight (10.7M) | blocknoob (9.0M) | eduardocruz (8.1M) | Tharwin (6.2M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -119,8 +119,8 @@
     },
     {
       "category": "SALES RECAP",
-      "headline": "53 Sales Today - 5.06 ETH Volume",
-      "summary": "53 sales in 24h for 5.06 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
+      "headline": "49 Sales Today - 4.81 ETH Volume",
+      "summary": "49 sales in 24h for 4.81 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -148,12 +148,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "53",
+          "value": "49",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "5.06",
+          "value": "4.81",
           "sub": "ETH"
         },
         {
@@ -218,27 +218,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "5.06 ETH",
-      "raw": 5.0586,
-      "delta": -13.4155,
-      "delta_fmt": "-72.6%"
+      "value": "4.81 ETH",
+      "raw": 4.8137,
+      "delta": -13.6604,
+      "delta_fmt": "-73.9%"
     },
     {
       "label": "7d Vol",
-      "value": "61.97 ETH",
-      "raw": 61.9656
+      "value": "62.06 ETH",
+      "raw": 62.0646
     },
     {
       "label": "30d Vol",
-      "value": "114.78 ETH",
-      "raw": 114.7787
+      "value": "114.88 ETH",
+      "raw": 114.8777
     },
     {
       "label": "Full Set Bid",
-      "value": "56.1 ETH",
-      "raw": 56.1,
-      "delta": 0.6600000000000037,
-      "delta_fmt": "+0.66 ETH"
+      "value": "56.5 ETH",
+      "raw": 56.53,
+      "delta": 0.4299999999999997,
+      "delta_fmt": "+0.43 ETH"
     },
     {
       "label": "Network TDH",
@@ -248,9 +248,7 @@
     {
       "label": "#1 desolalasisi",
       "value": "56.9M TDH",
-      "raw": 56882068,
-      "delta": 11449557,
-      "delta_fmt": "+11.4M TDH"
+      "raw": 56882068
     },
     {
       "label": "#1 AparnaMondal",
@@ -881,6 +879,6 @@
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
     "PEBBLES: FLOOR 1.02 ETH | 1 SALES | LAST SALE 23h AGO",
     "DIVE BAR: 0 MSGS IN LAST 6H",
-    "CARD #589: 167 MINTS (EXCL. MUSEUM) | 107 HOLDERS | BUILD ON BELIEF"
+    "CARD #589: 171 MINTS (EXCL. MUSEUM) | 108 HOLDERS | BUILD ON BELIEF"
   ]
 }
