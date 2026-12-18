@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:37:30.110822+00:00",
+  "generated_at": "2026-12-18T15:21:07.164401+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -9,7 +9,7 @@
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/59523fe4-c722-46db-9a5a-ac74d59c47c1/IMG-7287.jpeg",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/589.JPG",
         "label": "BUILD ON BELIEF - hossein_g",
         "type": "image"
       },
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "AparnaMondal Leads with 64.6M Projected TDH",
-      "summary": "\"Need Validation\" by AparnaMondal (64.6M projected TDH, 47 voters) | \"The Gatekeeper Illusion\" by desolalasisi (49.1M projected TDH, 105 voters) | \"Nodes in Flux\" by BrynnAlise (42.1M projected TDH, 51 voters) Next selection: Fri Dec 18 at 17:00 CET.",
+      "headline": "AparnaMondal Leads with 63.8M Projected TDH",
+      "summary": "\"Need Validation\" by AparnaMondal (63.8M projected TDH, 48 voters) | \"The Gatekeeper Illusion\" by desolalasisi (49.6M projected TDH, 108 voters) | \"Nodes in Flux\" by BrynnAlise (42.2M projected TDH, 52 voters) Next selection: Fri Dec 18 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,18 +29,18 @@
       "dataBoxes": [
         {
           "label": "AparnaMondal",
-          "value": "64.6M",
-          "sub": "proj. (47 votes)"
+          "value": "63.8M",
+          "sub": "proj. (48 votes)"
         },
         {
           "label": "desolalasisi",
-          "value": "49.1M",
-          "sub": "proj. (105 votes)"
+          "value": "49.6M",
+          "sub": "proj. (108 votes)"
         },
         {
           "label": "BrynnAlise",
-          "value": "42.1M",
-          "sub": "proj. (51 votes)"
+          "value": "42.2M",
+          "sub": "proj. (52 votes)"
         }
       ]
     },
@@ -65,7 +65,7 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "9 New Memes Submissions This Week",
-      "summary": "9 submissions this week. Ranking: Zar (28.0M) | tito (16.3M) | lapislight (10.7M) | eduardocruz (8.1M) | CasaNUA (6.7M) | Tharwin (6.2M) | blocknoob (5.2M) | ArturFalcao (2.2M).",
+      "summary": "9 submissions this week. Ranking: Zar (28.0M) | tito (17.1M) | lapislight (10.7M) | eduardocruz (8.1M) | CasaNUA (6.7M) | Tharwin (6.2M) | blocknoob (5.2M) | ArturFalcao (2.2M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -94,63 +94,63 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#2 Articulate \u2014 2.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/83570e88-d549-4321-ae97-0f8f782d7d28/IMG-1651.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
+        "label": "Articulate (2.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "103 Sales Today - 8.91 ETH Volume",
-      "summary": "103 sales in 24h for 8.91 ETH. Highest: \"I AM BECOME MEME\" at 0.220 ETH.",
+      "headline": "99 Sales Today - 9.06 ETH Volume",
+      "summary": "99 sales in 24h for 9.06 ETH. Highest: \"JPEG Protectoor\" at 0.225 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/337.WEBP",
-        "label": "I AM BECOME MEME - 0.220 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/259.WEBP",
+        "label": "JPEG Protectoor - 0.225 ETH",
         "type": "image"
       },
       "images": [
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/259.WEBP",
+          "label": "JPEG Protectoor - 0.225 ETH",
+          "type": "image"
+        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/337.WEBP",
           "label": "I AM BECOME MEME - 0.220 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/299.WEBP",
-          "label": "Morning Walk - 0.137 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/506.WEBP",
-          "label": "Chill n\u2019 Free - 0.106 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/321.WEBP",
+          "label": "Freedom Ride - 0.210 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "103",
+          "value": "99",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "8.91",
+          "value": "9.06",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.220",
-          "sub": "I AM BECOME MEME"
+          "value": "0.225",
+          "sub": "JPEG Protectoor"
         },
         {
           "label": "Floor",
-          "value": "0.06854",
+          "value": "0.0684",
           "sub": "ETH"
         }
       ]
@@ -205,27 +205,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "8.91 ETH",
-      "raw": 8.9112,
-      "delta": -5.028600000000001,
-      "delta_fmt": "-36.1%"
+      "value": "9.06 ETH",
+      "raw": 9.0554,
+      "delta": -3.937199999999999,
+      "delta_fmt": "-30.3%"
     },
     {
       "label": "7d Vol",
-      "value": "61.08 ETH",
-      "raw": 61.0797
+      "value": "61.85 ETH",
+      "raw": 61.8482
     },
     {
       "label": "30d Vol",
-      "value": "112.59 ETH",
-      "raw": 112.5884
+      "value": "113.90 ETH",
+      "raw": 113.8979
     },
     {
       "label": "Full Set Bid",
-      "value": "55.0 ETH",
-      "raw": 54.96,
-      "delta": 0.030000000000001137,
-      "delta_fmt": "+0.03 ETH"
+      "value": "55.4 ETH",
+      "raw": 55.44,
+      "delta": 0.4799999999999969,
+      "delta_fmt": "+0.48 ETH"
     },
     {
       "label": "Network TDH",
@@ -234,10 +234,10 @@
     },
     {
       "label": "#1 AparnaMondal",
-      "value": "64.6M TDH",
-      "raw": 64581444,
-      "delta": -1797560,
-      "delta_fmt": "-1.8M TDH"
+      "value": "63.8M TDH",
+      "raw": 63774550,
+      "delta": -806894,
+      "delta_fmt": "-0.8M TDH"
     },
     {
       "label": "#1 desolalasisi",
@@ -866,8 +866,8 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "PEBBLES: FLOOR 1.02 ETH | 1 SALES | LAST SALE 11h AGO",
-    "CARD #588: 205 MINTS (EXCL. MUSEUM) | 109 HOLDERS | COMP/DEV 3",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "PEBBLES: FLOOR 1.02 ETH | 1 SALES | LAST SALE 18h AGO",
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 127 MINTS (EXCL. MUSEUM) | 85 HOLDERS | BUILD ON BELIEF"
   ]
 }
