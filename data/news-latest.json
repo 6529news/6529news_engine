@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:25:55.414191+00:00",
+  "generated_at": "2026-12-19T02:28:13.153654+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "desolalasisi Leads with 57.0M Projected TDH",
-      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (57.0M projected TDH, 110 voters) | \"Nodes in Flux\" by BrynnAlise (46.0M projected TDH, 58 voters) | \"Alexandria\" by tito (33.6M projected TDH, 35 voters) Next selection: Mon Dec 21 at 17:00 CET.",
+      "headline": "desolalasisi Leads with 63.7M Projected TDH",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.7M projected TDH, 111 voters) | \"Nodes in Flux\" by BrynnAlise (46.0M projected TDH, 58 voters) | \"Alexandria\" by tito (35.7M projected TDH, 35 voters) Next selection: Mon Dec 21 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,8 +42,8 @@
       "dataBoxes": [
         {
           "label": "desolalasisi",
-          "value": "57.0M",
-          "sub": "proj. (110 votes)"
+          "value": "63.7M",
+          "sub": "proj. (111 votes)"
         },
         {
           "label": "BrynnAlise",
@@ -52,7 +52,7 @@
         },
         {
           "label": "tito",
-          "value": "33.6M",
+          "value": "35.7M",
           "sub": "proj. (35 votes)"
         }
       ]
@@ -71,30 +71,30 @@
         {
           "label": "punk6529",
           "value": "Lv134",
-          "sub": "91.6M TDH"
+          "sub": "91.7M TDH"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "9 New Memes Submissions This Week",
-      "summary": "9 submissions this week. Ranking: Zar (28.4M) | CasaNUA (18.8M) | lapislight (10.7M) | blocknoob (9.2M) | eduardocruz (8.1M) | Tharwin (6.2M) | Articulate (2.8M) | ArturFalcao (2.3M).",
+      "headline": "8 New Memes Submissions This Week",
+      "summary": "8 submissions this week. Ranking: Zar (30.1M) | CasaNUA (20.4M) | lapislight (10.7M) | blocknoob (9.2M) | Tharwin (6.2M) | Articulate (2.8M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-        "label": "Zar (28.4M)",
+        "label": "Zar (30.1M)",
         "type": "image"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
-          "label": "Zar (28.4M)",
+          "label": "Zar (30.1M)",
           "type": "image"
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/c1c055c4-6fc9-4be8-ada7-02298f2ee743/A-Network-is-made-of-No-s.mp4",
-          "label": "CasaNUA (18.8M)",
+          "label": "CasaNUA (20.4M)",
           "type": "video"
         },
         {
@@ -107,20 +107,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#2 Articulate \u2014 2.2M TDH",
+      "headline": "#8 Bicasso \u2014 0 TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
-        "label": "Articulate (2.2M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/b797b7b7-93b2-4ba1-8d84-ca58afb39831/IMG-1370.png",
+        "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "45 Sales Today - 4.59 ETH Volume",
-      "summary": "45 sales in 24h for 4.59 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
+      "headline": "40 Sales Today - 4.07 ETH Volume",
+      "summary": "40 sales in 24h for 4.07 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -140,20 +140,20 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/337.WEBP",
-          "label": "I AM BECOME MEME - 0.220 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/321.WEBP",
+          "label": "Freedom Ride - 0.210 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "45",
+          "value": "40",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "4.59",
+          "value": "4.07",
           "sub": "ETH"
         },
         {
@@ -163,7 +163,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.068",
+          "value": "0.0679",
           "sub": "ETH"
         }
       ]
@@ -172,39 +172,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.59 ETH",
-      "raw": 4.5881,
-      "delta": -8.441600000000001,
-      "delta_fmt": "-64.8%"
+      "value": "4.07 ETH",
+      "raw": 4.0663,
+      "delta": -7.9803,
+      "delta_fmt": "-66.2%"
     },
     {
       "label": "7d Vol",
-      "value": "62.63 ETH",
-      "raw": 62.6316
+      "value": "63.34 ETH",
+      "raw": 63.3403
     },
     {
       "label": "30d Vol",
-      "value": "115.44 ETH",
-      "raw": 115.4447
+      "value": "115.56 ETH",
+      "raw": 115.5553
     },
     {
       "label": "Full Set Bid",
-      "value": "56.3 ETH",
-      "raw": 56.32,
-      "delta": -0.21000000000000085,
-      "delta_fmt": "-0.21 ETH"
+      "value": "56.5 ETH",
+      "raw": 56.54,
+      "delta": 0.21999999999999886,
+      "delta_fmt": "+0.22 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2247.1M",
-      "raw": 2247109491
+      "value": "2250.4M",
+      "raw": 2250381634,
+      "delta": 3272143,
+      "delta_fmt": "+3.3M TDH"
     },
     {
       "label": "#1 desolalasisi",
-      "value": "57.0M TDH",
-      "raw": 56997574,
-      "delta": 115506,
-      "delta_fmt": "+0.1M TDH"
+      "value": "63.7M TDH",
+      "raw": 63651498,
+      "delta": 6653924,
+      "delta_fmt": "+6.7M TDH"
     },
     {
       "label": "#1 AparnaMondal",
@@ -833,7 +835,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #589: 172 MINTS (EXCL. MUSEUM) | 109 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 175 MINTS (EXCL. MUSEUM) | 114 HOLDERS | BUILD ON BELIEF"
   ]
 }
