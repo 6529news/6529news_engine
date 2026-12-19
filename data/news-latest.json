@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:28:13.153654+00:00",
+  "generated_at": "2026-12-19T08:25:01.961698+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -31,7 +31,7 @@
     {
       "category": "TOP MEMES",
       "headline": "desolalasisi Leads with 63.7M Projected TDH",
-      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.7M projected TDH, 111 voters) | \"Nodes in Flux\" by BrynnAlise (46.0M projected TDH, 58 voters) | \"Alexandria\" by tito (35.7M projected TDH, 35 voters) Next selection: Mon Dec 21 at 17:00 CET.",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.7M projected TDH, 114 voters) | \"Nodes in Flux\" by BrynnAlise (46.0M projected TDH, 59 voters) | \"Alexandria\" by tito (35.7M projected TDH, 35 voters) Next selection: Mon Dec 21 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -43,12 +43,12 @@
         {
           "label": "desolalasisi",
           "value": "63.7M",
-          "sub": "proj. (111 votes)"
+          "sub": "proj. (114 votes)"
         },
         {
           "label": "BrynnAlise",
           "value": "46.0M",
-          "sub": "proj. (58 votes)"
+          "sub": "proj. (59 votes)"
         },
         {
           "label": "tito",
@@ -112,15 +112,15 @@
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/b797b7b7-93b2-4ba1-8d84-ca58afb39831/IMG-1370.png",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/83570e88-d549-4321-ae97-0f8f782d7d28/IMG-1651.png",
         "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "40 Sales Today - 4.07 ETH Volume",
-      "summary": "40 sales in 24h for 4.07 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
+      "headline": "45 Sales Today - 4.67 ETH Volume",
+      "summary": "45 sales in 24h for 4.67 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.404 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -135,25 +135,25 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/259.WEBP",
-          "label": "JPEG Protectoor - 0.225 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/575.WEBP",
+          "label": "Come eat your slop - 0.230 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/321.WEBP",
-          "label": "Freedom Ride - 0.210 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/259.WEBP",
+          "label": "JPEG Protectoor - 0.225 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "40",
+          "value": "45",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "4.07",
+          "value": "4.67",
           "sub": "ETH"
         },
         {
@@ -163,7 +163,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.0679",
+          "value": "0.0678",
           "sub": "ETH"
         }
       ]
@@ -172,41 +172,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.07 ETH",
-      "raw": 4.0663,
-      "delta": -7.9803,
-      "delta_fmt": "-66.2%"
+      "value": "4.67 ETH",
+      "raw": 4.6718,
+      "delta": -4.239399999999999,
+      "delta_fmt": "-47.6%"
     },
     {
       "label": "7d Vol",
-      "value": "63.34 ETH",
-      "raw": 63.3403
+      "value": "64.04 ETH",
+      "raw": 64.0351
     },
     {
       "label": "30d Vol",
-      "value": "115.56 ETH",
-      "raw": 115.5553
+      "value": "116.47 ETH",
+      "raw": 116.4721
     },
     {
       "label": "Full Set Bid",
-      "value": "56.5 ETH",
-      "raw": 56.54,
-      "delta": 0.21999999999999886,
-      "delta_fmt": "+0.22 ETH"
+      "value": "56.2 ETH",
+      "raw": 56.16,
+      "delta": -0.38000000000000256,
+      "delta_fmt": "-0.38 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2250.4M",
-      "raw": 2250381634,
-      "delta": 3272143,
-      "delta_fmt": "+3.3M TDH"
+      "raw": 2250381634
     },
     {
       "label": "#1 desolalasisi",
       "value": "63.7M TDH",
-      "raw": 63651498,
-      "delta": 6653924,
-      "delta_fmt": "+6.7M TDH"
+      "raw": 63653091,
+      "delta": 1593,
+      "delta_fmt": "+0.0M TDH"
     },
     {
       "label": "#1 AparnaMondal",
@@ -835,7 +833,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #589: 175 MINTS (EXCL. MUSEUM) | 114 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 177 MINTS (EXCL. MUSEUM) | 116 HOLDERS | BUILD ON BELIEF"
   ]
 }
