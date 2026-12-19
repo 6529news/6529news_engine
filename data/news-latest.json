@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:42:18.337540+00:00",
+  "generated_at": "2026-12-19T21:42:40.713196+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -88,8 +88,8 @@
     },
     {
       "category": "SALES RECAP",
-      "headline": "39 Sales Today - 4.12 ETH Volume",
-      "summary": "39 sales in 24h for 4.12 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.499 ETH.",
+      "headline": "43 Sales Today - 4.10 ETH Volume",
+      "summary": "43 sales in 24h for 4.10 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.499 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -117,12 +117,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "39",
+          "value": "43",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "4.12",
+          "value": "4.10",
           "sub": "ETH"
         },
         {
@@ -132,7 +132,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.068",
+          "value": "0.0679",
           "sub": "ETH"
         }
       ]
@@ -141,27 +141,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.12 ETH",
-      "raw": 4.1214,
-      "delta": -0.9371999999999998,
-      "delta_fmt": "-18.5%"
+      "value": "4.10 ETH",
+      "raw": 4.0987,
+      "delta": -0.7149999999999999,
+      "delta_fmt": "-14.9%"
     },
     {
       "label": "7d Vol",
-      "value": "64.53 ETH",
-      "raw": 64.532
+      "value": "65.25 ETH",
+      "raw": 65.2497
     },
     {
       "label": "30d Vol",
-      "value": "117.74 ETH",
-      "raw": 117.739
+      "value": "118.44 ETH",
+      "raw": 118.4422
     },
     {
       "label": "Full Set Bid",
-      "value": "56.9 ETH",
-      "raw": 56.9,
-      "delta": 0.28000000000000114,
-      "delta_fmt": "+0.28 ETH"
+      "value": "56.8 ETH",
+      "raw": 56.78,
+      "delta": -0.11999999999999744,
+      "delta_fmt": "-0.12 ETH"
     },
     {
       "label": "Network TDH",
@@ -800,7 +800,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 117 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 117 HOLDERS | BUILD ON BELIEF"
   ]
 }
