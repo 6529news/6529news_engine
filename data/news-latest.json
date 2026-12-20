@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:42:36.233537+00:00",
+  "generated_at": "2026-12-20T15:51:36.205846+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "desolalasisi Leads with 63.7M Projected TDH",
-      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.7M projected TDH, 115 voters) | \"Nodes in Flux\" by BrynnAlise (46.3M projected TDH, 59 voters) | \"6529 Revolving Fund\" by Zar (30.1M projected TDH, 52 voters) Next selection: Mon Dec 21 at 17:00 CET.",
+      "headline": "desolalasisi Leads with 63.8M Projected TDH",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.8M projected TDH, 116 voters) | \"Nodes in Flux\" by BrynnAlise (46.3M projected TDH, 61 voters) | \"6529 Revolving Fund\" by Zar (30.1M projected TDH, 52 voters) Next selection: Mon Dec 21 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,13 +29,13 @@
       "dataBoxes": [
         {
           "label": "desolalasisi",
-          "value": "63.7M",
-          "sub": "proj. (115 votes)"
+          "value": "63.8M",
+          "sub": "proj. (116 votes)"
         },
         {
           "label": "BrynnAlise",
           "value": "46.3M",
-          "sub": "proj. (59 votes)"
+          "sub": "proj. (61 votes)"
         },
         {
           "label": "Zar",
@@ -64,8 +64,8 @@
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "8 New Memes Submissions This Week",
-      "summary": "8 submissions this week. Ranking: CasaNUA (20.4M) | maybe (14.7M) | lapislight (10.7M) | blocknoob (9.2M) | Tharwin (6.2M) | Articulate (2.8M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
+      "headline": "7 New Memes Submissions This Week",
+      "summary": "7 submissions this week. Ranking: CasaNUA (20.4M) | maybe (16.1M) | lapislight (10.7M) | blocknoob (10.2M) | Tharwin (6.2M) | Articulate (2.9M) | lngexposure (2.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -81,7 +81,7 @@
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/c2f3997e-fe6a-4596-838f-dbd93741a8bd/FreedomToSecure-Final4.mp4",
-          "label": "maybe (14.7M)",
+          "label": "maybe (16.1M)",
           "type": "video"
         },
         {
@@ -99,15 +99,15 @@
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/83570e88-d549-4321-ae97-0f8f782d7d28/IMG-1651.png",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
         "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "41 Sales Today - 5.59 ETH Volume",
-      "summary": "41 sales in 24h for 5.59 ETH. Highest: \"MOONSHOT\" at 0.880 ETH.",
+      "headline": "41 Sales Today - 5.22 ETH Volume",
+      "summary": "41 sales in 24h for 5.22 ETH. Highest: \"MOONSHOT\" at 0.880 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -122,13 +122,13 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
-          "label": "The Tree of Knowledge of Good and Evil - 0.499 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/279.WEBP",
+          "label": "Brain - 0.198 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/279.WEBP",
-          "label": "Brain - 0.198 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/354.GIF",
+          "label": "POWER LAWS - 0.180 ETH",
           "type": "image"
         }
       ],
@@ -140,7 +140,7 @@
         },
         {
           "label": "Volume 24h",
-          "value": "5.59",
+          "value": "5.22",
           "sub": "ETH"
         },
         {
@@ -150,7 +150,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.0652",
+          "value": "0.0648",
           "sub": "ETH"
         }
       ]
@@ -159,27 +159,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "5.59 ETH",
-      "raw": 5.5938,
-      "delta": 0.9219999999999997,
-      "delta_fmt": "+19.7%"
+      "value": "5.22 ETH",
+      "raw": 5.2249,
+      "delta": 1.6919,
+      "delta_fmt": "+47.9%"
     },
     {
       "label": "7d Vol",
-      "value": "67.24 ETH",
-      "raw": 67.2401
+      "value": "66.89 ETH",
+      "raw": 66.8936
     },
     {
       "label": "30d Vol",
-      "value": "120.80 ETH",
-      "raw": 120.8039
+      "value": "121.13 ETH",
+      "raw": 121.1349
     },
     {
       "label": "Full Set Bid",
-      "value": "56.5 ETH",
-      "raw": 56.53,
-      "delta": -0.8999999999999986,
-      "delta_fmt": "-0.90 ETH"
+      "value": "57.2 ETH",
+      "raw": 57.22,
+      "delta": 0.6899999999999977,
+      "delta_fmt": "+0.69 ETH"
     },
     {
       "label": "Network TDH",
@@ -188,9 +188,9 @@
     },
     {
       "label": "#1 desolalasisi",
-      "value": "63.7M TDH",
-      "raw": 63743084,
-      "delta": 32353,
+      "value": "63.8M TDH",
+      "raw": 63759588,
+      "delta": 16504,
       "delta_fmt": "+0.0M TDH"
     },
     {
@@ -820,7 +820,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 118 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 118 HOLDERS | BUILD ON BELIEF"
   ]
 }
