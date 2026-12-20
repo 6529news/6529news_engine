@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:59:10.711947+00:00",
+  "generated_at": "2026-12-20T10:42:36.233537+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -18,7 +18,7 @@
     {
       "category": "TOP MEMES",
       "headline": "desolalasisi Leads with 63.7M Projected TDH",
-      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.7M projected TDH, 114 voters) | \"Nodes in Flux\" by BrynnAlise (46.3M projected TDH, 59 voters) | \"6529 Revolving Fund\" by Zar (30.1M projected TDH, 52 voters) Next selection: Mon Dec 21 at 17:00 CET.",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.7M projected TDH, 115 voters) | \"Nodes in Flux\" by BrynnAlise (46.3M projected TDH, 59 voters) | \"6529 Revolving Fund\" by Zar (30.1M projected TDH, 52 voters) Next selection: Mon Dec 21 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -30,7 +30,7 @@
         {
           "label": "desolalasisi",
           "value": "63.7M",
-          "sub": "proj. (114 votes)"
+          "sub": "proj. (115 votes)"
         },
         {
           "label": "BrynnAlise",
@@ -47,7 +47,7 @@
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **CVEs**\n\n- Some people get leg day, I get CVE day/s\n- CVE = Common Vulnerabilities and Exposures (in software).  As you may have noticed they are popping up at a ferocious pace...",
+      "summary": "punk6529: **Main Stage operating normally**\n\n- Main Stage is back to normal. Submissions and voting are open again.\n- I implemented a freeze because I thought I\u2019d get Main Stage voting on...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -65,7 +65,7 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "8 New Memes Submissions This Week",
-      "summary": "8 submissions this week. Ranking: CasaNUA (20.4M) | maybe (14.3M) | lapislight (10.7M) | blocknoob (9.2M) | Tharwin (6.2M) | Articulate (2.8M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
+      "summary": "8 submissions this week. Ranking: CasaNUA (20.4M) | maybe (14.7M) | lapislight (10.7M) | blocknoob (9.2M) | Tharwin (6.2M) | Articulate (2.8M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -81,7 +81,7 @@
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/c2f3997e-fe6a-4596-838f-dbd93741a8bd/FreedomToSecure-Final4.mp4",
-          "label": "maybe (14.3M)",
+          "label": "maybe (14.7M)",
           "type": "video"
         },
         {
@@ -99,15 +99,15 @@
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/b797b7b7-93b2-4ba1-8d84-ca58afb39831/IMG-1370.png",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/83570e88-d549-4321-ae97-0f8f782d7d28/IMG-1651.png",
         "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "45 Sales Today - 5.72 ETH Volume",
-      "summary": "45 sales in 24h for 5.72 ETH. Highest: \"MOONSHOT\" at 0.880 ETH.",
+      "headline": "41 Sales Today - 5.59 ETH Volume",
+      "summary": "41 sales in 24h for 5.59 ETH. Highest: \"MOONSHOT\" at 0.880 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -135,12 +135,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "45",
+          "value": "41",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "5.72",
+          "value": "5.59",
           "sub": "ETH"
         },
         {
@@ -159,39 +159,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "5.72 ETH",
-      "raw": 5.7212,
-      "delta": 1.6548999999999996,
-      "delta_fmt": "+40.7%"
+      "value": "5.59 ETH",
+      "raw": 5.5938,
+      "delta": 0.9219999999999997,
+      "delta_fmt": "+19.7%"
     },
     {
       "label": "7d Vol",
-      "value": "67.89 ETH",
-      "raw": 67.8937
+      "value": "67.24 ETH",
+      "raw": 67.2401
     },
     {
       "label": "30d Vol",
-      "value": "120.56 ETH",
-      "raw": 120.5629
+      "value": "120.80 ETH",
+      "raw": 120.8039
     },
     {
       "label": "Full Set Bid",
-      "value": "57.4 ETH",
-      "raw": 57.43,
-      "delta": 0.759999999999998,
-      "delta_fmt": "+0.76 ETH"
+      "value": "56.5 ETH",
+      "raw": 56.53,
+      "delta": -0.8999999999999986,
+      "delta_fmt": "-0.90 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2253.5M",
-      "raw": 2253475763,
-      "delta": 3094129,
-      "delta_fmt": "+3.1M TDH"
+      "raw": 2253475763
     },
     {
       "label": "#1 desolalasisi",
       "value": "63.7M TDH",
-      "raw": 63710731
+      "raw": 63743084,
+      "delta": 32353,
+      "delta_fmt": "+0.0M TDH"
     },
     {
       "label": "#1 AparnaMondal",
@@ -820,7 +820,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 118 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 118 HOLDERS | BUILD ON BELIEF"
   ]
 }
