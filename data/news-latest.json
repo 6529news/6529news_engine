@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:42:40.713196+00:00",
+  "generated_at": "2026-12-20T00:04:45.918707+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -45,6 +45,24 @@
       ]
     },
     {
+      "category": "ANNOUNCEMENT",
+      "headline": "New Announcement by punk6529",
+      "summary": "punk6529: **CVEs**\n\n- Some people get leg day, I get CVE day/s\n- CVE = Common Vulnerabilities and Exposures (in software).  As you may have noticed they are popping up at a ferocious pace...",
+      "source": "Announcements",
+      "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
+      "image": {
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/pfp/production/413e24a8-b2d2-4746-a10e-d66575d0043f.webp?d=1714229232938",
+        "label": "punk6529"
+      },
+      "dataBoxes": [
+        {
+          "label": "punk6529",
+          "value": "Lv134",
+          "sub": "91.7M TDH"
+        }
+      ]
+    },
+    {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "8 New Memes Submissions This Week",
       "summary": "8 submissions this week. Ranking: CasaNUA (20.4M) | maybe (14.3M) | lapislight (10.7M) | blocknoob (9.2M) | Tharwin (6.2M) | Articulate (2.8M) | ArturFalcao (2.3M) | lngexposure (2.1M).",
@@ -76,20 +94,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#5 awhurst \u2014 555K TDH",
+      "headline": "#2 Articulate \u2014 2.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_c5b4b7b4-fa73-4293-8167-3b39f1d9dfb2/1cea48e1-c9ed-4b1a-acf4-77f92842e16e.jpeg",
-        "label": "awhurst (555K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
+        "label": "Articulate (2.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "43 Sales Today - 4.10 ETH Volume",
-      "summary": "43 sales in 24h for 4.10 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.499 ETH.",
+      "headline": "43 Sales Today - 4.26 ETH Volume",
+      "summary": "43 sales in 24h for 4.26 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.499 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -122,7 +140,7 @@
         },
         {
           "label": "Volume 24h",
-          "value": "4.10",
+          "value": "4.26",
           "sub": "ETH"
         },
         {
@@ -132,7 +150,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.0679",
+          "value": "0.06789",
           "sub": "ETH"
         }
       ]
@@ -141,27 +159,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.10 ETH",
-      "raw": 4.0987,
-      "delta": -0.7149999999999999,
-      "delta_fmt": "-14.9%"
+      "value": "4.26 ETH",
+      "raw": 4.2555,
+      "delta": -0.33260000000000023,
+      "delta_fmt": "-7.2%"
     },
     {
       "label": "7d Vol",
-      "value": "65.25 ETH",
-      "raw": 65.2497
+      "value": "64.81 ETH",
+      "raw": 64.8102
     },
     {
       "label": "30d Vol",
-      "value": "118.44 ETH",
-      "raw": 118.4422
+      "value": "117.48 ETH",
+      "raw": 117.4794
     },
     {
       "label": "Full Set Bid",
-      "value": "56.8 ETH",
-      "raw": 56.78,
-      "delta": -0.11999999999999744,
-      "delta_fmt": "-0.12 ETH"
+      "value": "56.7 ETH",
+      "raw": 56.67,
+      "delta": -0.10999999999999943,
+      "delta_fmt": "-0.11 ETH"
     },
     {
       "label": "Network TDH",
@@ -800,7 +818,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 117 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 117 HOLDERS | BUILD ON BELIEF"
   ]
 }
