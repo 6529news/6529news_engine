@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:51:36.205846+00:00",
+  "generated_at": "2026-12-20T19:48:07.860789+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "desolalasisi Leads with 63.8M Projected TDH",
-      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (63.8M projected TDH, 116 voters) | \"Nodes in Flux\" by BrynnAlise (46.3M projected TDH, 61 voters) | \"6529 Revolving Fund\" by Zar (30.1M projected TDH, 52 voters) Next selection: Mon Dec 21 at 17:00 CET.",
+      "headline": "desolalasisi Leads with 64.2M Projected TDH",
+      "summary": "\"The Gatekeeper Illusion\" by desolalasisi (64.2M projected TDH, 117 voters) | \"Nodes in Flux\" by BrynnAlise (46.3M projected TDH, 63 voters) | \"6529 Revolving Fund\" by Zar (39.1M projected TDH, 52 voters) Next selection: Mon Dec 21 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,17 +29,17 @@
       "dataBoxes": [
         {
           "label": "desolalasisi",
-          "value": "63.8M",
-          "sub": "proj. (116 votes)"
+          "value": "64.2M",
+          "sub": "proj. (117 votes)"
         },
         {
           "label": "BrynnAlise",
           "value": "46.3M",
-          "sub": "proj. (61 votes)"
+          "sub": "proj. (63 votes)"
         },
         {
           "label": "Zar",
-          "value": "30.1M",
+          "value": "39.1M",
           "sub": "proj. (52 votes)"
         }
       ]
@@ -47,7 +47,7 @@
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Main Stage operating normally**\n\n- Main Stage is back to normal. Submissions and voting are open again.\n- I implemented a freeze because I thought I\u2019d get Main Stage voting on...",
+      "summary": "punk6529: **Introducing 6529 Translate**\n\n- 6529 is for everyone.  6529.io now speaks 12 languages and regional variants. You can now choose the language you use on 6529.io.\n\n- Look for t...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -65,7 +65,7 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "7 New Memes Submissions This Week",
-      "summary": "7 submissions this week. Ranking: CasaNUA (20.4M) | maybe (16.1M) | lapislight (10.7M) | blocknoob (10.2M) | Tharwin (6.2M) | Articulate (2.9M) | lngexposure (2.1M).",
+      "summary": "7 submissions this week. Ranking: CasaNUA (20.4M) | maybe (18.8M) | lapislight (10.7M) | blocknoob (10.2M) | Tharwin (6.2M) | Articulate (2.9M) | lngexposure (2.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -81,7 +81,7 @@
         },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/c2f3997e-fe6a-4596-838f-dbd93741a8bd/FreedomToSecure-Final4.mp4",
-          "label": "maybe (16.1M)",
+          "label": "maybe (18.8M)",
           "type": "video"
         },
         {
@@ -94,20 +94,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#7 Gsen \u2014 151K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b6117ae-3c12-42dd-868e-bbc831991c8b/fdc72e19-ce84-49cb-9056-5802feb4ec0b.png",
+        "label": "Gsen (151K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "41 Sales Today - 5.22 ETH Volume",
-      "summary": "41 sales in 24h for 5.22 ETH. Highest: \"MOONSHOT\" at 0.880 ETH.",
+      "headline": "44 Sales Today - 5.51 ETH Volume",
+      "summary": "44 sales in 24h for 5.51 ETH. Highest: \"MOONSHOT\" at 0.880 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -135,12 +135,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "41",
+          "value": "44",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "5.22",
+          "value": "5.51",
           "sub": "ETH"
         },
         {
@@ -150,7 +150,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.0648",
+          "value": "0.0639",
           "sub": "ETH"
         }
       ]
@@ -159,27 +159,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "5.22 ETH",
-      "raw": 5.2249,
-      "delta": 1.6919,
-      "delta_fmt": "+47.9%"
+      "value": "5.51 ETH",
+      "raw": 5.5066,
+      "delta": 1.3851999999999993,
+      "delta_fmt": "+33.6%"
     },
     {
       "label": "7d Vol",
-      "value": "66.89 ETH",
-      "raw": 66.8936
+      "value": "65.62 ETH",
+      "raw": 65.619
     },
     {
       "label": "30d Vol",
-      "value": "121.13 ETH",
-      "raw": 121.1349
+      "value": "121.94 ETH",
+      "raw": 121.9438
     },
     {
       "label": "Full Set Bid",
-      "value": "57.2 ETH",
-      "raw": 57.22,
-      "delta": 0.6899999999999977,
-      "delta_fmt": "+0.69 ETH"
+      "value": "57.9 ETH",
+      "raw": 57.93,
+      "delta": 0.7100000000000009,
+      "delta_fmt": "+0.71 ETH"
     },
     {
       "label": "Network TDH",
@@ -188,10 +188,10 @@
     },
     {
       "label": "#1 desolalasisi",
-      "value": "63.8M TDH",
-      "raw": 63759588,
-      "delta": 16504,
-      "delta_fmt": "+0.0M TDH"
+      "value": "64.2M TDH",
+      "raw": 64187323,
+      "delta": 427735,
+      "delta_fmt": "+0.4M TDH"
     },
     {
       "label": "#1 AparnaMondal",
@@ -820,7 +820,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 118 HOLDERS | BUILD ON BELIEF",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #589: 178 MINTS (EXCL. MUSEUM) | 118 HOLDERS | BUILD ON BELIEF"
   ]
 }
