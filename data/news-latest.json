@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T22:54:25.037944+00:00",
+  "generated_at": "2026-12-22T01:00:53.076444+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"Need Validation\" by AparnaMondal \u2014 63.8M TDH from 49 voters. Top supporter: gpebbles (11.7M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"Need Validation\" by AparnaMondal \u2014 63.8M TDH from 49 voters. Top supporter: gpebbles (11.7M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -31,7 +31,7 @@
     {
       "category": "TOP MEMES",
       "headline": "BrynnAlise Leads with 51.1M Projected TDH",
-      "summary": "\"Nodes in Flux\" by BrynnAlise (51.1M projected TDH, 71 voters) | \"6529 Revolving Fund\" by Zar (48.3M projected TDH, 62 voters) | \"Freedom to Secure\" by maybe (28.2M projected TDH, 70 voters) Next selection: Wed Dec 23 at 17:00 CET.",
+      "summary": "\"Nodes in Flux\" by BrynnAlise (51.1M projected TDH, 71 voters) | \"6529 Revolving Fund\" by Zar (48.3M projected TDH, 62 voters) | \"Freedom to Secure\" by maybe (28.4M projected TDH, 71 voters) Next selection: Wed Dec 23 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -52,15 +52,15 @@
         },
         {
           "label": "maybe",
-          "value": "28.2M",
-          "sub": "proj. (70 votes)"
+          "value": "28.4M",
+          "sub": "proj. (71 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529 Translate and 6529.io now support 36 languages**\n\n- Today we added 24 new languages to 6529 Translate and 6529.io\n- The languages added were Afrikaans, Azerbaijani, Benga...",
+      "summary": "punk6529: **6529 Validator v0.31.18 Published \u2014 Rule Set 19 is live**\n\n\nRule Set 19 went live on the 6529 testnet at 00:00 UTC on December 22.\n\n- This was the biggest release of the valid...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -102,20 +102,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#3 Zigmarillion \u2014 1.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/83570e88-d549-4321-ae97-0f8f782d7d28/IMG-1651.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f834580-87b4-11ee-9d82-029a0e4b6159/0201e6ac-329d-4410-a2b0-89240c8df81c.jpg",
+        "label": "Zigmarillion (1.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "36 Sales Today - 2.99 ETH Volume",
-      "summary": "36 sales in 24h for 2.99 ETH. Highest: \"Token Access Predators\" at 0.350 ETH.",
+      "headline": "34 Sales Today - 2.76 ETH Volume",
+      "summary": "34 sales in 24h for 2.76 ETH. Highest: \"Token Access Predators\" at 0.350 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -143,12 +143,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "36",
+          "value": "34",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "2.99",
+          "value": "2.76",
           "sub": "ETH"
         },
         {
@@ -167,39 +167,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "2.99 ETH",
-      "raw": 2.9903,
-      "delta": -2.2289,
-      "delta_fmt": "-42.7%"
+      "value": "2.76 ETH",
+      "raw": 2.7644,
+      "delta": -2.0180999999999996,
+      "delta_fmt": "-42.2%"
     },
     {
       "label": "7d Vol",
-      "value": "60.27 ETH",
-      "raw": 60.2736
+      "value": "60.10 ETH",
+      "raw": 60.0979
     },
     {
       "label": "30d Vol",
-      "value": "122.91 ETH",
-      "raw": 122.9076
+      "value": "119.42 ETH",
+      "raw": 119.4157
     },
     {
       "label": "Full Set Bid",
-      "value": "50.6 ETH",
-      "raw": 50.64,
-      "delta": -4.18,
-      "delta_fmt": "-4.18 ETH"
+      "value": "50.3 ETH",
+      "raw": 50.3,
+      "delta": -0.3400000000000034,
+      "delta_fmt": "-0.34 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2256.6M",
-      "raw": 2256578555
+      "value": "2259.6M",
+      "raw": 2259590712,
+      "delta": 3012157,
+      "delta_fmt": "+3.0M TDH"
     },
     {
       "label": "#1 BrynnAlise",
       "value": "51.1M TDH",
-      "raw": 51100338,
-      "delta": 2708833,
-      "delta_fmt": "+2.7M TDH"
+      "raw": 51100542,
+      "delta": 204,
+      "delta_fmt": "+0.0M TDH"
     },
     {
       "label": "#1 desolalasisi",
@@ -829,6 +831,6 @@
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
     "DIVE BAR: 0 MSGS IN LAST 6H",
-    "CARD #590: 219 MINTS (EXCL. MUSEUM) | 109 HOLDERS | NEED VALIDATION"
+    "CARD #590: 221 MINTS (EXCL. MUSEUM) | 110 HOLDERS | NEED VALIDATION"
   ]
 }
