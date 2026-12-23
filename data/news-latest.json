@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:14:36.710237+00:00",
+  "generated_at": "2026-12-23T14:57:22.408662+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -9,7 +9,7 @@
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_29a64658-b85b-4d34-96e8-11b12f1b28d3/97263fca-7f08-46cf-8c4f-5160f3973ad1/the-gatekeeper-illusion.png",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/591.PNG",
         "label": "The Gatekeeper Illusion - desolalasisi",
         "type": "image"
       },
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Zar Leads with 69.4M Projected TDH",
-      "summary": "\"6529 Revolving Fund\" by Zar (69.4M projected TDH, 69 voters) | \"Nodes in Flux\" by BrynnAlise (52.3M projected TDH, 76 voters) | \"Alexandria\" by tito (45.6M projected TDH, 44 voters) Next selection: Wed Dec 23 at 17:00 CET.",
+      "headline": "Zar Leads with 69.5M Projected TDH",
+      "summary": "\"6529 Revolving Fund\" by Zar (69.5M projected TDH, 70 voters) | \"Nodes in Flux\" by BrynnAlise (52.3M projected TDH, 77 voters) | \"Alexandria\" by tito (45.6M projected TDH, 44 voters) Next selection: Wed Dec 23 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,13 +29,13 @@
       "dataBoxes": [
         {
           "label": "Zar",
-          "value": "69.4M",
-          "sub": "proj. (69 votes)"
+          "value": "69.5M",
+          "sub": "proj. (70 votes)"
         },
         {
           "label": "BrynnAlise",
           "value": "52.3M",
-          "sub": "proj. (76 votes)"
+          "sub": "proj. (77 votes)"
         },
         {
           "label": "tito",
@@ -65,18 +65,18 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "3 New Memes Submissions This Week",
-      "summary": "3 submissions this week. Ranking: maybe (15.7M) | Articulate (5.8M) | blocknoob (4.2M).",
+      "summary": "3 submissions this week. Ranking: maybe (15.9M) | Articulate (5.8M) | blocknoob (4.2M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/a0cbe273-e51f-4c5f-9a36-7414f93b2575/FreedomToSecure-Final5.mp4",
-        "label": "maybe (15.7M)",
+        "label": "maybe (15.9M)",
         "type": "video"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/a0cbe273-e51f-4c5f-9a36-7414f93b2575/FreedomToSecure-Final5.mp4",
-          "label": "maybe (15.7M)",
+          "label": "maybe (15.9M)",
           "type": "video"
         },
         {
@@ -94,33 +94,28 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#6 blake69 \u2014 271K TDH",
+      "headline": "#2 Articulate \u2014 2.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e04c764b-3eb4-11ef-9d82-029a0e4b6159/e900dfd4-72c1-428b-9b46-47fe5973e036.jpeg",
-        "label": "blake69 (271K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
+        "label": "Articulate (2.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "15 Sales Today - 0.89 ETH Volume",
-      "summary": "15 sales in 24h for 0.89 ETH. Highest: \"ASCENT\" at 0.155 ETH.",
+      "headline": "16 Sales Today - 0.97 ETH Volume",
+      "summary": "16 sales in 24h for 0.97 ETH. Highest: \"TRUST ME BRO\" at 0.107 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/490.GIF",
-        "label": "ASCENT - 0.155 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/568.GIF",
+        "label": "TRUST ME BRO - 0.107 ETH",
         "type": "image"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/490.GIF",
-          "label": "ASCENT - 0.155 ETH",
-          "type": "image"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/568.GIF",
           "label": "TRUST ME BRO - 0.107 ETH",
@@ -130,23 +125,28 @@
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/438.GIF",
           "label": "Weight of Value - 0.075 ETH",
           "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/81.GIF",
+          "label": "CA-SAKURA - 0.075 ETH",
+          "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "15",
+          "value": "16",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "0.89",
+          "value": "0.97",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.155",
-          "sub": "ASCENT"
+          "value": "0.107",
+          "sub": "TRUST ME BRO"
         },
         {
           "label": "Floor",
@@ -159,27 +159,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "0.89 ETH",
-      "raw": 0.8862,
-      "delta": -0.6948,
-      "delta_fmt": "-43.9%"
+      "value": "0.97 ETH",
+      "raw": 0.9714,
+      "delta": -0.36619999999999986,
+      "delta_fmt": "-27.4%"
     },
     {
       "label": "7d Vol",
-      "value": "38.68 ETH",
-      "raw": 38.6808
+      "value": "38.36 ETH",
+      "raw": 38.3634
     },
     {
       "label": "30d Vol",
-      "value": "117.03 ETH",
-      "raw": 117.0349
+      "value": "117.25 ETH",
+      "raw": 117.2471
     },
     {
       "label": "Full Set Bid",
-      "value": "52.2 ETH",
-      "raw": 52.2,
-      "delta": 0.20000000000000284,
-      "delta_fmt": "+0.20 ETH"
+      "value": "52.4 ETH",
+      "raw": 52.36,
+      "delta": 0.1599999999999966,
+      "delta_fmt": "+0.16 ETH"
     },
     {
       "label": "Network TDH",
@@ -188,10 +188,10 @@
     },
     {
       "label": "#1 Zar",
-      "value": "69.4M TDH",
-      "raw": 69449289,
-      "delta": 80371,
-      "delta_fmt": "+0.1M TDH"
+      "value": "69.5M TDH",
+      "raw": 69458453,
+      "delta": 9164,
+      "delta_fmt": "+0.0M TDH"
     },
     {
       "label": "#1 BrynnAlise",
@@ -822,7 +822,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #590: 229 MINTS (EXCL. MUSEUM) | 113 HOLDERS | NEED VALIDATION",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #591: 122 MINTS (EXCL. MUSEUM) | 80 HOLDERS | THE GATEKEEPER ILLUSION"
   ]
 }
