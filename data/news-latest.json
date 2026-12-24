@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T21:11:07.039514+00:00",
+  "generated_at": "2026-12-24T00:41:48.023100+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"The Gatekeeper Illusion\" by desolalasisi \u2014 64.2M TDH from 117 voters. Top supporter: G9ralt (11.7M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"The Gatekeeper Illusion\" by desolalasisi \u2014 64.2M TDH from 117 voters. Top supporter: G9ralt (11.7M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "tito Leads with 63.1M Projected TDH",
-      "summary": "\"Alexandria\" by tito (63.1M projected TDH, 49 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (24.6M projected TDH, 28 voters) | \"Freedom to Secure\" by maybe (21.7M projected TDH, 47 voters) Next selection: Fri Dec 25 at 17:00 CET.",
+      "headline": "tito Leads with 72.5M Projected TDH",
+      "summary": "\"Alexandria\" by tito (72.5M projected TDH, 51 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (24.6M projected TDH, 28 voters) | \"Freedom to Secure\" by maybe (22.7M projected TDH, 48 voters) Next selection: Fri Dec 25 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,8 +42,8 @@
       "dataBoxes": [
         {
           "label": "tito",
-          "value": "63.1M",
-          "sub": "proj. (49 votes)"
+          "value": "72.5M",
+          "sub": "proj. (51 votes)"
         },
         {
           "label": "CasaNUA",
@@ -52,15 +52,15 @@
         },
         {
           "label": "maybe",
-          "value": "21.7M",
-          "sub": "proj. (47 votes)"
+          "value": "22.7M",
+          "sub": "proj. (48 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529.io is now available in 70 languages and regional variants**\n\n- We have added another 20 languages: Albanian, Assamese, Burmese, Croatian, Estonian, Filipino, Gujarati, Ic...",
+      "summary": "punk6529: **Contributing Inference**\n\n- You should read but if you want to tl;dr, point your agent at this post and have it suggest 10 things for you to choose from for it to work on!\n- W...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -71,7 +71,7 @@
         {
           "label": "punk6529",
           "value": "Lv134",
-          "sub": "92.0M TDH"
+          "sub": "92.1M TDH"
         }
       ]
     },
@@ -97,20 +97,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#8 Bicasso \u2014 0 TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
+        "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "19 Sales Today - 1.95 ETH Volume",
-      "summary": "19 sales in 24h for 1.95 ETH. Highest: \"6529Seizing\" at 0.440 ETH.",
+      "headline": "21 Sales Today - 2.04 ETH Volume",
+      "summary": "21 sales in 24h for 2.04 ETH. Highest: \"6529Seizing\" at 0.440 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -138,12 +138,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "19",
+          "value": "21",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.95",
+          "value": "2.04",
           "sub": "ETH"
         },
         {
@@ -208,37 +208,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.95 ETH",
-      "raw": 1.9476,
-      "delta": 0.5636000000000001,
-      "delta_fmt": "+40.7%"
+      "value": "2.04 ETH",
+      "raw": 2.0437,
+      "delta": 0.9203999999999999,
+      "delta_fmt": "+81.9%"
     },
     {
       "label": "7d Vol",
-      "value": "33.46 ETH",
-      "raw": 33.4558
+      "value": "27.45 ETH",
+      "raw": 27.4484
     },
     {
       "label": "30d Vol",
-      "value": "118.77 ETH",
-      "raw": 118.766
+      "value": "117.07 ETH",
+      "raw": 117.073
     },
     {
       "label": "Full Set Bid",
-      "value": "52.3 ETH",
-      "raw": 52.33,
-      "delta": -0.09000000000000341,
-      "delta_fmt": "-0.09 ETH"
+      "value": "52.4 ETH",
+      "raw": 52.4,
+      "delta": 0.07000000000000028,
+      "delta_fmt": "+0.07 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2262.8M",
-      "raw": 2262790186
+      "value": "2265.9M",
+      "raw": 2265943510,
+      "delta": 3153324,
+      "delta_fmt": "+3.2M TDH"
     },
     {
       "label": "#1 tito",
-      "value": "63.1M TDH",
-      "raw": 63096989
+      "value": "72.5M TDH",
+      "raw": 72470582,
+      "delta": 9373593,
+      "delta_fmt": "+9.4M TDH"
     },
     {
       "label": "#1 Zar",
@@ -876,7 +880,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "PEBBLES: FLOOR 0.99 ETH | 1 SALES | LAST SALE 1h AGO",
+    "PEBBLES: FLOOR 0.99 ETH | 1 SALES | LAST SALE 5h AGO",
     "DIVE BAR: 0 MSGS IN LAST 6H",
     "CARD #591: 161 MINTS (EXCL. MUSEUM) | 100 HOLDERS | THE GATEKEEPER ILLUSION"
   ]
