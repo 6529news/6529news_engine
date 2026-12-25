@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T21:13:24.159198+00:00",
+  "generated_at": "2026-12-25T23:59:05.689019+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"6529 Revolving Fund\" by Zar \u2014 69.5M TDH from 71 voters. Top supporter: Giopetto (10.7M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"6529 Revolving Fund\" by Zar \u2014 69.5M TDH from 71 voters. Top supporter: Giopetto (10.7M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "maybe Leads with 104.2M Projected TDH",
-      "summary": "\"Freedom to Secure\" by maybe (104.2M projected TDH, 85 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (25.4M projected TDH, 35 voters) | \"We create in the fog\" by Loop (24.0M projected TDH, 119 voters) Next selection: Mon Dec 28 at 17:00 CET.",
+      "headline": "maybe Leads with 127.7M Projected TDH",
+      "summary": "\"Freedom to Secure\" by maybe (127.7M projected TDH, 89 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (26.4M projected TDH, 36 voters) | \"We create in the fog\" by Loop (24.0M projected TDH, 119 voters) Next selection: Mon Dec 28 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,13 +42,13 @@
       "dataBoxes": [
         {
           "label": "maybe",
-          "value": "104.2M",
-          "sub": "proj. (85 votes)"
+          "value": "127.7M",
+          "sub": "proj. (89 votes)"
         },
         {
           "label": "CasaNUA",
-          "value": "25.4M",
-          "sub": "proj. (35 votes)"
+          "value": "26.4M",
+          "sub": "proj. (36 votes)"
         },
         {
           "label": "Loop",
@@ -60,7 +60,7 @@
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529 Desktop RC12 is live** \n\n\nThe main purpose of this release is to fix a connectivity issue that prevented Desktop from connecting to P2P chat.\n\n- We would love your help t...",
+      "summary": "punk6529: **6529 Translate | 15,000 crypto concepts in 75 languages**\n\n\nWe\u2019ve expanded 6529 Translate quite a bit.\n\n- The crypto glossary now covers 15,000 general crypto concepts across ...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -78,18 +78,18 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "1 New Memes Submission This Week",
-      "summary": "1 submissions this week. Ranking: SgtPepeWorld (17.5M).",
+      "summary": "1 submissions this week. Ranking: SgtPepeWorld (21.5M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3bf13982-eb88-4149-8103-805a85472721/Sgt-Pepe-World-Christmas-Special.mp4",
-        "label": "SgtPepeWorld (17.5M)",
+        "label": "SgtPepeWorld (21.5M)",
         "type": "video"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3bf13982-eb88-4149-8103-805a85472721/Sgt-Pepe-World-Christmas-Special.mp4",
-          "label": "SgtPepeWorld (17.5M)",
+          "label": "SgtPepeWorld (21.5M)",
           "type": "video"
         }
       ],
@@ -97,59 +97,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#2 Articulate \u2014 2.2M TDH",
+      "headline": "JasonOPhoto Leads with 2.8M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d084ab7b-a9c8-4dff-97d5-42bacd035574/9901f2dc-9736-49d7-a6bc-8df06a4b8f84.jpeg",
-        "label": "Articulate (2.2M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
+        "label": "JasonOPhoto (2.8M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "19 Sales Today - 1.92 ETH Volume",
-      "summary": "19 sales in 24h for 1.92 ETH. Highest: \"Meet Summer Glasses\" at 0.230 ETH.",
+      "headline": "23 Sales Today - 3.01 ETH Volume",
+      "summary": "23 sales in 24h for 3.01 ETH. Highest: \"6529Seizing\" at 0.600 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/35.WEBP",
-        "label": "Meet Summer Glasses - 0.230 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/1.WEBP",
+        "label": "6529Seizing - 0.600 ETH",
         "type": "image"
       },
       "images": [
         {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/1.WEBP",
+          "label": "6529Seizing - 0.600 ETH",
+          "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/3.WEBP",
+          "label": "UncleSeize - 0.380 ETH",
+          "type": "image"
+        },
+        {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/35.WEBP",
           "label": "Meet Summer Glasses - 0.230 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/310.GIF",
-          "label": "Don't Die - 0.230 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/346.WEBP",
-          "label": "BLACKPANIKMONDAY - 0.230 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "19",
+          "value": "23",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.92",
+          "value": "3.01",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.230",
-          "sub": "Meet Summer Glasses"
+          "value": "0.600",
+          "sub": "6529Seizing"
         },
         {
           "label": "Floor",
@@ -162,27 +162,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.92 ETH",
-      "raw": 1.9161,
-      "delta": -3.9942,
-      "delta_fmt": "-67.6%"
+      "value": "3.01 ETH",
+      "raw": 3.0134,
+      "delta": -2.7681000000000004,
+      "delta_fmt": "-47.9%"
     },
     {
       "label": "7d Vol",
-      "value": "23.28 ETH",
-      "raw": 23.2785
+      "value": "24.48 ETH",
+      "raw": 24.4758
     },
     {
       "label": "30d Vol",
-      "value": "123.62 ETH",
-      "raw": 123.6198
+      "value": "124.82 ETH",
+      "raw": 124.8171
     },
     {
       "label": "Full Set Bid",
-      "value": "52.6 ETH",
-      "raw": 52.63,
-      "delta": 0.17999999999999972,
-      "delta_fmt": "+0.18 ETH"
+      "value": "52.4 ETH",
+      "raw": 52.38,
+      "delta": -0.25,
+      "delta_fmt": "-0.25 ETH"
     },
     {
       "label": "Network TDH",
@@ -191,8 +191,10 @@
     },
     {
       "label": "#1 maybe",
-      "value": "104.2M TDH",
-      "raw": 104222148
+      "value": "127.7M TDH",
+      "raw": 127675995,
+      "delta": 23453847,
+      "delta_fmt": "+23.5M TDH"
     },
     {
       "label": "#1 tito",
@@ -837,7 +839,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #592: 173 MINTS (EXCL. MUSEUM) | 105 HOLDERS | 6529 REVOLVING FUND",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #592: 173 MINTS (EXCL. MUSEUM) | 105 HOLDERS | 6529 REVOLVING FUND"
   ]
 }
