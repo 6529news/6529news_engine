@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:32:19.187121+00:00",
+  "generated_at": "2026-12-25T06:59:55.644353+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -18,7 +18,7 @@
     {
       "category": "TOP MEMES",
       "headline": "tito Leads with 68.7M Projected TDH",
-      "summary": "\"Alexandria\" by tito (68.7M projected TDH, 59 voters) | \"Freedom to Secure\" by maybe (61.7M projected TDH, 69 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (25.5M projected TDH, 33 voters) Next selection: Fri Dec 25 at 17:00 CET.",
+      "summary": "\"Alexandria\" by tito (68.7M projected TDH, 59 voters) | \"Freedom to Secure\" by maybe (61.7M projected TDH, 72 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (25.5M projected TDH, 34 voters) Next selection: Fri Dec 25 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -35,12 +35,12 @@
         {
           "label": "maybe",
           "value": "61.7M",
-          "sub": "proj. (69 votes)"
+          "sub": "proj. (72 votes)"
         },
         {
           "label": "CasaNUA",
           "value": "25.5M",
-          "sub": "proj. (33 votes)"
+          "sub": "proj. (34 votes)"
         }
       ]
     },
@@ -65,18 +65,18 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "1 New Memes Submission This Week",
-      "summary": "1 submissions this week. Ranking: SgtPepeWorld (9.5M).",
+      "summary": "1 submissions this week. Ranking: SgtPepeWorld (10.6M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3bf13982-eb88-4149-8103-805a85472721/Sgt-Pepe-World-Christmas-Special.mp4",
-        "label": "SgtPepeWorld (9.5M)",
+        "label": "SgtPepeWorld (10.6M)",
         "type": "video"
       },
       "images": [
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3bf13982-eb88-4149-8103-805a85472721/Sgt-Pepe-World-Christmas-Special.mp4",
-          "label": "SgtPepeWorld (9.5M)",
+          "label": "SgtPepeWorld (10.6M)",
           "type": "video"
         }
       ],
@@ -84,20 +84,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#8 Bicasso \u2014 0 TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
+        "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "69 Sales Today - 5.78 ETH Volume",
-      "summary": "69 sales in 24h for 5.78 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.470 ETH.",
+      "headline": "44 Sales Today - 4.48 ETH Volume",
+      "summary": "44 sales in 24h for 4.48 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.470 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -117,20 +117,20 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/196.WEBP",
-          "label": "Hunted - 0.199 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/35.WEBP",
+          "label": "Meet Summer Glasses - 0.230 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "69",
+          "value": "44",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "5.78",
+          "value": "4.48",
           "sub": "ETH"
         },
         {
@@ -149,41 +149,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "5.78 ETH",
-      "raw": 5.7815,
-      "delta": 3.7378000000000005,
-      "delta_fmt": "+182.9%"
+      "value": "4.48 ETH",
+      "raw": 4.4797,
+      "delta": -0.27749999999999986,
+      "delta_fmt": "-5.8%"
     },
     {
       "label": "7d Vol",
-      "value": "26.05 ETH",
-      "raw": 26.0505
+      "value": "25.60 ETH",
+      "raw": 25.5973
     },
     {
       "label": "30d Vol",
-      "value": "122.85 ETH",
-      "raw": 122.8545
+      "value": "123.32 ETH",
+      "raw": 123.3223
     },
     {
       "label": "Full Set Bid",
-      "value": "53.5 ETH",
-      "raw": 53.54,
-      "delta": 0.01999999999999602,
-      "delta_fmt": "+0.02 ETH"
+      "value": "53.6 ETH",
+      "raw": 53.55,
+      "delta": 0.00999999999999801,
+      "delta_fmt": "+0.01 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2269.1M",
-      "raw": 2269115345,
-      "delta": 3171835,
-      "delta_fmt": "+3.2M TDH"
+      "raw": 2269115345
     },
     {
       "label": "#1 tito",
       "value": "68.7M TDH",
-      "raw": 68735071,
-      "delta": -19087,
-      "delta_fmt": "-0.0M TDH"
+      "raw": 68735524,
+      "delta": 453,
+      "delta_fmt": "+0.0M TDH"
     },
     {
       "label": "#1 Zar",
@@ -821,7 +819,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #591: 173 MINTS (EXCL. MUSEUM) | 111 HOLDERS | THE GATEKEEPER ILLUSION",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #591: 173 MINTS (EXCL. MUSEUM) | 111 HOLDERS | THE GATEKEEPER ILLUSION"
   ]
 }
