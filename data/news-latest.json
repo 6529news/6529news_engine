@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:59:55.644353+00:00",
+  "generated_at": "2026-12-25T14:39:04.950817+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -9,7 +9,7 @@
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/f6b46ae3-895f-46ac-8db3-57f7a38a9986/file-0000000088e08211875608cf52d90490.png",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/592.PNG",
         "label": "6529 Revolving Fund - Zar",
         "type": "image"
       },
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "tito Leads with 68.7M Projected TDH",
-      "summary": "\"Alexandria\" by tito (68.7M projected TDH, 59 voters) | \"Freedom to Secure\" by maybe (61.7M projected TDH, 72 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (25.5M projected TDH, 34 voters) Next selection: Fri Dec 25 at 17:00 CET.",
+      "headline": "tito Leads with 69.4M Projected TDH",
+      "summary": "\"Alexandria\" by tito (69.4M projected TDH, 59 voters) | \"Freedom to Secure\" by maybe (62.2M projected TDH, 76 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (25.5M projected TDH, 35 voters) Next selection: Fri Dec 25 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,18 +29,18 @@
       "dataBoxes": [
         {
           "label": "tito",
-          "value": "68.7M",
+          "value": "69.4M",
           "sub": "proj. (59 votes)"
         },
         {
           "label": "maybe",
-          "value": "61.7M",
-          "sub": "proj. (72 votes)"
+          "value": "62.2M",
+          "sub": "proj. (76 votes)"
         },
         {
           "label": "CasaNUA",
           "value": "25.5M",
-          "sub": "proj. (34 votes)"
+          "sub": "proj. (35 votes)"
         }
       ]
     },
@@ -84,33 +84,28 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#8 Bicasso \u2014 0 TDH",
+      "headline": "#4 Kostas_Photo \u2014 765K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/3427c2a1-5c9d-4cd4-a30e-a1108e0d1ba2/IMG-4586.png",
-        "label": "Bicasso (0)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
+        "label": "Kostas_Photo (765K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "44 Sales Today - 4.48 ETH Volume",
-      "summary": "44 sales in 24h for 4.48 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.470 ETH.",
+      "headline": "40 Sales Today - 3.86 ETH Volume",
+      "summary": "40 sales in 24h for 3.86 ETH. Highest: \"End the Struggle\" at 0.240 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
-        "label": "The Tree of Knowledge of Good and Evil - 0.470 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/197.GIF",
+        "label": "End the Struggle - 0.240 ETH",
         "type": "image"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
-          "label": "The Tree of Knowledge of Good and Evil - 0.470 ETH",
-          "type": "image"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/197.GIF",
           "label": "End the Struggle - 0.240 ETH",
@@ -120,27 +115,32 @@
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/35.WEBP",
           "label": "Meet Summer Glasses - 0.230 ETH",
           "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/310.GIF",
+          "label": "Don't Die - 0.230 ETH",
+          "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "44",
+          "value": "40",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "4.48",
+          "value": "3.86",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.470",
-          "sub": "The Tree of Knowledg"
+          "value": "0.240",
+          "sub": "End the Struggle"
         },
         {
           "label": "Floor",
-          "value": "0.0494",
+          "value": "0.04929",
           "sub": "ETH"
         }
       ]
@@ -149,27 +149,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.48 ETH",
-      "raw": 4.4797,
-      "delta": -0.27749999999999986,
-      "delta_fmt": "-5.8%"
+      "value": "3.86 ETH",
+      "raw": 3.8594,
+      "delta": -1.4985999999999997,
+      "delta_fmt": "-28.0%"
     },
     {
       "label": "7d Vol",
-      "value": "25.60 ETH",
-      "raw": 25.5973
+      "value": "24.35 ETH",
+      "raw": 24.3549
     },
     {
       "label": "30d Vol",
-      "value": "123.32 ETH",
-      "raw": 123.3223
+      "value": "123.57 ETH",
+      "raw": 123.5652
     },
     {
       "label": "Full Set Bid",
-      "value": "53.6 ETH",
-      "raw": 53.55,
-      "delta": 0.00999999999999801,
-      "delta_fmt": "+0.01 ETH"
+      "value": "53.8 ETH",
+      "raw": 53.76,
+      "delta": 0.21000000000000085,
+      "delta_fmt": "+0.21 ETH"
     },
     {
       "label": "Network TDH",
@@ -178,10 +178,10 @@
     },
     {
       "label": "#1 tito",
-      "value": "68.7M TDH",
-      "raw": 68735524,
-      "delta": 453,
-      "delta_fmt": "+0.0M TDH"
+      "value": "69.4M TDH",
+      "raw": 69385628,
+      "delta": 650104,
+      "delta_fmt": "+0.7M TDH"
     },
     {
       "label": "#1 Zar",
@@ -819,7 +819,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #591: 173 MINTS (EXCL. MUSEUM) | 111 HOLDERS | THE GATEKEEPER ILLUSION",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #592: 127 MINTS (EXCL. MUSEUM) | 85 HOLDERS | 6529 REVOLVING FUND"
   ]
 }
