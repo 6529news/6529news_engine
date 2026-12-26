@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:37:29.153311+00:00",
+  "generated_at": "2026-12-26T11:56:54.572280+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "maybe Leads with 156.5M Projected TDH",
-      "summary": "\"Freedom to Secure\" by maybe (156.5M projected TDH, 92 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (26.4M projected TDH, 36 voters) | \"We create in the fog\" by Loop (24.0M projected TDH, 119 voters) Next selection: Mon Dec 28 at 17:00 CET.",
+      "headline": "maybe Leads with 166.4M Projected TDH",
+      "summary": "\"Freedom to Secure\" by maybe (166.4M projected TDH, 95 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (26.5M projected TDH, 37 voters) | \"We create in the fog\" by Loop (24.2M projected TDH, 120 voters) Next selection: Mon Dec 28 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,18 +42,18 @@
       "dataBoxes": [
         {
           "label": "maybe",
-          "value": "156.5M",
-          "sub": "proj. (92 votes)"
+          "value": "166.4M",
+          "sub": "proj. (95 votes)"
         },
         {
           "label": "CasaNUA",
-          "value": "26.4M",
-          "sub": "proj. (36 votes)"
+          "value": "26.5M",
+          "sub": "proj. (37 votes)"
         },
         {
           "label": "Loop",
-          "value": "24.0M",
-          "sub": "proj. (119 votes)"
+          "value": "24.2M",
+          "sub": "proj. (120 votes)"
         }
       ]
     },
@@ -97,20 +97,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#8 Bicasso \u2014 0 TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/b797b7b7-93b2-4ba1-8d84-ca58afb39831/IMG-1370.png",
+        "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "12 Sales Today - 1.55 ETH Volume",
-      "summary": "12 sales in 24h for 1.55 ETH. Highest: \"6529Seizing\" at 0.600 ETH.",
+      "headline": "14 Sales Today - 2.06 ETH Volume",
+      "summary": "14 sales in 24h for 2.06 ETH. Highest: \"6529Seizing\" at 0.600 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -125,25 +125,25 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/3.WEBP",
-          "label": "UncleSeize - 0.380 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
+          "label": "The Tree of Knowledge of Good and Evil - 0.455 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/590.WEBP",
-          "label": "Need Validation - 0.120 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/3.WEBP",
+          "label": "UncleSeize - 0.380 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "12",
+          "value": "14",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "1.55",
+          "value": "2.06",
           "sub": "ETH"
         },
         {
@@ -162,41 +162,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "1.55 ETH",
-      "raw": 1.5547,
-      "delta": -2.9250000000000003,
-      "delta_fmt": "-65.3%"
+      "value": "2.06 ETH",
+      "raw": 2.0642,
+      "delta": -1.7952,
+      "delta_fmt": "-46.5%"
     },
     {
       "label": "7d Vol",
-      "value": "22.86 ETH",
-      "raw": 22.861
+      "value": "23.30 ETH",
+      "raw": 23.3019
     },
     {
       "label": "30d Vol",
-      "value": "123.43 ETH",
-      "raw": 123.4267
+      "value": "124.18 ETH",
+      "raw": 124.1791
     },
     {
       "label": "Full Set Bid",
-      "value": "52.9 ETH",
-      "raw": 52.94,
-      "delta": 0.5599999999999952,
-      "delta_fmt": "+0.56 ETH"
+      "value": "52.0 ETH",
+      "raw": 52.02,
+      "delta": -0.9199999999999946,
+      "delta_fmt": "-0.92 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2272.5M",
-      "raw": 2272502916,
-      "delta": 3387571,
-      "delta_fmt": "+3.4M TDH"
+      "raw": 2272502916
     },
     {
       "label": "#1 maybe",
-      "value": "156.5M TDH",
-      "raw": 156516785,
-      "delta": 28840790,
-      "delta_fmt": "+28.8M TDH"
+      "value": "166.4M TDH",
+      "raw": 166370634,
+      "delta": 9853849,
+      "delta_fmt": "+9.9M TDH"
     },
     {
       "label": "#1 tito",
@@ -841,7 +839,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #592: 173 MINTS (EXCL. MUSEUM) | 105 HOLDERS | 6529 REVOLVING FUND",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #592: 175 MINTS (EXCL. MUSEUM) | 106 HOLDERS | 6529 REVOLVING FUND"
   ]
 }
