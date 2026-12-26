@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:30:06.617030+00:00",
+  "generated_at": "2026-12-26T21:02:40.737956+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "maybe Leads with 179.8M Projected TDH",
-      "summary": "\"Freedom to Secure\" by maybe (179.8M projected TDH, 102 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (24.8M projected TDH, 20 voters) | \"We create in the fog\" by Loop (24.2M projected TDH, 120 voters) Next selection: Mon Dec 28 at 17:00 CET.",
+      "headline": "maybe Leads with 180.3M Projected TDH",
+      "summary": "\"Freedom to Secure\" by maybe (180.3M projected TDH, 105 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (24.8M projected TDH, 21 voters) | \"We create in the fog\" by Loop (24.6M projected TDH, 121 voters) Next selection: Mon Dec 28 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,25 +29,25 @@
       "dataBoxes": [
         {
           "label": "maybe",
-          "value": "179.8M",
-          "sub": "proj. (102 votes)"
+          "value": "180.3M",
+          "sub": "proj. (105 votes)"
         },
         {
           "label": "SgtPepeWorld",
           "value": "24.8M",
-          "sub": "proj. (20 votes)"
+          "sub": "proj. (21 votes)"
         },
         {
           "label": "Loop",
-          "value": "24.2M",
-          "sub": "proj. (120 votes)"
+          "value": "24.6M",
+          "sub": "proj. (121 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529 Translate | 15,000 crypto concepts in 75 languages**\n\n\nWe\u2019ve expanded 6529 Translate quite a bit.\n\n- The crypto glossary now covers 15,000 general crypto concepts across ...",
+      "summary": "punk6529: **Introducing translate.6529.io**\n\n\n**translate.6529.io**\n\n- A few days ago, if you wanted to see how we translated a crypto term into 75 languages, you had to find your way aro...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -63,21 +63,31 @@
       ]
     },
     {
+      "category": "NEW MEMES SUBMISSIONS",
+      "headline": "1 New Memes Submission This Week",
+      "summary": "1 submissions this week. Ranking: JoelleLB (3.2M).",
+      "source": "Main Stage",
+      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "image": null,
+      "images": [],
+      "dataBoxes": null
+    },
+    {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#4 Kostas_Photo \u2014 765K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
+        "label": "Kostas_Photo (765K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "19 Sales Today - 2.41 ETH Volume",
-      "summary": "19 sales in 24h for 2.41 ETH. Highest: \"6529Seizing\" at 0.600 ETH.",
+      "headline": "25 Sales Today - 2.82 ETH Volume",
+      "summary": "25 sales in 24h for 2.82 ETH. Highest: \"6529Seizing\" at 0.600 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -105,12 +115,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "19",
+          "value": "25",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "2.41",
+          "value": "2.82",
           "sub": "ETH"
         },
         {
@@ -120,7 +130,53 @@
         },
         {
           "label": "Floor",
-          "value": "0.04929",
+          "value": "0.04919",
+          "sub": "ETH"
+        }
+      ]
+    },
+    {
+      "category": "PEBBLES",
+      "headline": "Pebbles: 2 Sales - 1.530 ETH",
+      "summary": "2 Pebbles sold in the last 24h for a total of 1.530 ETH. Current floor: 0.99 ETH.",
+      "source": "OpenSea",
+      "link": "https://opensea.io/collection/pebbles-by-zeblocks",
+      "image": {
+        "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/a22978e4f6ee2eb33e8a40187b91f7/56a22978e4f6ee2eb33e8a40187b91f7.png",
+        "label": "Pebbles #402 - 1.000 ETH",
+        "type": "image"
+      },
+      "images": [
+        {
+          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/a22978e4f6ee2eb33e8a40187b91f7/56a22978e4f6ee2eb33e8a40187b91f7.png",
+          "label": "Pebbles #402 - 1.000 ETH",
+          "type": "image"
+        },
+        {
+          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/db035da0b552683027b72bdd080409/5bdb035da0b552683027b72bdd080409.png",
+          "label": "Pebbles #862 - 0.530 ETH",
+          "type": "image"
+        },
+        {
+          "url": "https://i2c.seadn.io/ethereum/0x45882f9bc325e14fbb298a1df930c43a874b83ae/448493aa5e09417dc71dac61c49ee8/bb448493aa5e09417dc71dac61c49ee8.png",
+          "label": "Pebbles #303 - 0.501 ETH",
+          "type": "image"
+        }
+      ],
+      "dataBoxes": [
+        {
+          "label": "Sales 24h",
+          "value": "2",
+          "sub": ""
+        },
+        {
+          "label": "Volume",
+          "value": "1.530",
+          "sub": "ETH"
+        },
+        {
+          "label": "Floor",
+          "value": "0.99",
           "sub": "ETH"
         }
       ]
@@ -129,27 +185,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "2.41 ETH",
-      "raw": 2.4144,
-      "delta": 0.43830000000000013,
-      "delta_fmt": "+22.2%"
+      "value": "2.82 ETH",
+      "raw": 2.8247,
+      "delta": 0.9086000000000001,
+      "delta_fmt": "+47.4%"
     },
     {
       "label": "7d Vol",
-      "value": "22.81 ETH",
-      "raw": 22.8122
+      "value": "21.85 ETH",
+      "raw": 21.8477
     },
     {
       "label": "30d Vol",
-      "value": "124.53 ETH",
-      "raw": 124.5293
+      "value": "124.99 ETH",
+      "raw": 124.9942
     },
     {
       "label": "Full Set Bid",
-      "value": "51.5 ETH",
-      "raw": 51.51,
-      "delta": -0.5100000000000051,
-      "delta_fmt": "-0.51 ETH"
+      "value": "52.9 ETH",
+      "raw": 52.94,
+      "delta": 1.4299999999999997,
+      "delta_fmt": "+1.43 ETH"
     },
     {
       "label": "Network TDH",
@@ -158,10 +214,10 @@
     },
     {
       "label": "#1 maybe",
-      "value": "179.8M TDH",
-      "raw": 179789086,
-      "delta": 13418452,
-      "delta_fmt": "+13.4M TDH"
+      "value": "180.3M TDH",
+      "raw": 180311812,
+      "delta": 522726,
+      "delta_fmt": "+0.5M TDH"
     },
     {
       "label": "#1 tito",
@@ -806,7 +862,8 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #592: 178 MINTS (EXCL. MUSEUM) | 108 HOLDERS | 6529 REVOLVING FUND",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "PEBBLES: FLOOR 0.99 ETH | 2 SALES | LAST SALE 2h AGO",
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #592: 178 MINTS (EXCL. MUSEUM) | 108 HOLDERS | 6529 REVOLVING FUND"
   ]
 }
