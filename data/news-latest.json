@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:02:40.737956+00:00",
+  "generated_at": "2026-12-27T00:47:48.630965+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "maybe Leads with 180.3M Projected TDH",
-      "summary": "\"Freedom to Secure\" by maybe (180.3M projected TDH, 105 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (24.8M projected TDH, 21 voters) | \"We create in the fog\" by Loop (24.6M projected TDH, 121 voters) Next selection: Mon Dec 28 at 17:00 CET.",
+      "headline": "maybe Leads with 181.0M Projected TDH",
+      "summary": "\"Freedom to Secure\" by maybe (181.0M projected TDH, 108 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (24.8M projected TDH, 22 voters) | \"We create in the fog\" by Loop (24.7M projected TDH, 121 voters) Next selection: Mon Dec 28 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,17 +29,17 @@
       "dataBoxes": [
         {
           "label": "maybe",
-          "value": "180.3M",
-          "sub": "proj. (105 votes)"
+          "value": "181.0M",
+          "sub": "proj. (108 votes)"
         },
         {
           "label": "SgtPepeWorld",
           "value": "24.8M",
-          "sub": "proj. (21 votes)"
+          "sub": "proj. (22 votes)"
         },
         {
           "label": "Loop",
-          "value": "24.6M",
+          "value": "24.7M",
           "sub": "proj. (121 votes)"
         }
       ]
@@ -47,7 +47,7 @@
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **Introducing translate.6529.io**\n\n\n**translate.6529.io**\n\n- A few days ago, if you wanted to see how we translated a crypto term into 75 languages, you had to find your way aro...",
+      "summary": "punk6529: 6529 Validator v0.31.19 and v0.31.20 are live\n\n\ngm validators, Christmas and Boxing Day Validator Releases\ud83c\udf84\n\n\nPlease check that you\u2019re running v0.31.20 before January 8, 2027 at...",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -58,14 +58,14 @@
         {
           "label": "punk6529",
           "value": "Lv134",
-          "sub": "92.3M TDH"
+          "sub": "92.4M TDH"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "1 New Memes Submission This Week",
-      "summary": "1 submissions this week. Ranking: JoelleLB (3.2M).",
+      "summary": "1 submissions this week. Ranking: JoelleLB (3.9M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": null,
@@ -74,59 +74,59 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#4 Kostas_Photo \u2014 765K TDH",
+      "headline": "#8 Bicasso \u2014 0 TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
-        "label": "Kostas_Photo (765K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/83570e88-d549-4321-ae97-0f8f782d7d28/IMG-1651.png",
+        "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "25 Sales Today - 2.82 ETH Volume",
-      "summary": "25 sales in 24h for 2.82 ETH. Highest: \"6529Seizing\" at 0.600 ETH.",
+      "headline": "33 Sales Today - 2.77 ETH Volume",
+      "summary": "33 sales in 24h for 2.77 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.455 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/1.WEBP",
-        "label": "6529Seizing - 0.600 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
+        "label": "The Tree of Knowledge of Good and Evil - 0.455 ETH",
         "type": "image"
       },
       "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/1.WEBP",
-          "label": "6529Seizing - 0.600 ETH",
-          "type": "image"
-        },
         {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
           "label": "The Tree of Knowledge of Good and Evil - 0.455 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/3.WEBP",
-          "label": "UncleSeize - 0.380 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/543.WEBP",
+          "label": "GIANT \u2014 Freedom to Burn - 0.189 ETH",
+          "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/232.GIF",
+          "label": "Listen to your Punk - 0.111 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "25",
+          "value": "33",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "2.82",
+          "value": "2.77",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.600",
-          "sub": "6529Seizing"
+          "value": "0.455",
+          "sub": "The Tree of Knowledg"
         },
         {
           "label": "Floor",
@@ -185,39 +185,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "2.82 ETH",
-      "raw": 2.8247,
-      "delta": 0.9086000000000001,
-      "delta_fmt": "+47.4%"
+      "value": "2.77 ETH",
+      "raw": 2.7708,
+      "delta": -0.24259999999999993,
+      "delta_fmt": "-8.1%"
     },
     {
       "label": "7d Vol",
-      "value": "21.85 ETH",
-      "raw": 21.8477
+      "value": "20.06 ETH",
+      "raw": 20.0574
     },
     {
       "label": "30d Vol",
-      "value": "124.99 ETH",
-      "raw": 124.9942
+      "value": "124.65 ETH",
+      "raw": 124.6546
     },
     {
       "label": "Full Set Bid",
-      "value": "52.9 ETH",
-      "raw": 52.94,
-      "delta": 1.4299999999999997,
-      "delta_fmt": "+1.43 ETH"
+      "value": "56.4 ETH",
+      "raw": 56.38,
+      "delta": 3.440000000000005,
+      "delta_fmt": "+3.44 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2272.5M",
-      "raw": 2272502916
+      "value": "2275.6M",
+      "raw": 2275638804,
+      "delta": 3135888,
+      "delta_fmt": "+3.1M TDH"
     },
     {
       "label": "#1 maybe",
-      "value": "180.3M TDH",
-      "raw": 180311812,
-      "delta": 522726,
-      "delta_fmt": "+0.5M TDH"
+      "value": "181.0M TDH",
+      "raw": 181001724,
+      "delta": 689912,
+      "delta_fmt": "+0.7M TDH"
     },
     {
       "label": "#1 tito",
@@ -862,8 +864,8 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "PEBBLES: FLOOR 0.99 ETH | 2 SALES | LAST SALE 2h AGO",
-    "CARD #592: 178 MINTS (EXCL. MUSEUM) | 108 HOLDERS | 6529 REVOLVING FUND",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "PEBBLES: FLOOR 0.99 ETH | 2 SALES | LAST SALE 5h AGO",
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #592: 178 MINTS (EXCL. MUSEUM) | 108 HOLDERS | 6529 REVOLVING FUND"
   ]
 }
