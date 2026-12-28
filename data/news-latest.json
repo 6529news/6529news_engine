@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T22:46:58.163394+00:00",
+  "generated_at": "2026-12-28T02:40:34.348315+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING MONDAY",
-      "headline": "Minting Monday",
-      "summary": " \"Alexandria\" by tito \u2014 69.4M TDH from 60 voters. Top supporter: gpebbles (16.5M TDH).",
+      "category": "MINTING TODAY",
+      "headline": "MINTING TODAY",
+      "summary": "A new Meme Card is being minted today! \"Alexandria\" by tito \u2014 69.4M TDH from 60 voters. Top supporter: gpebbles (16.5M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -58,7 +58,7 @@
         {
           "label": "punk6529",
           "value": "Lv134",
-          "sub": "92.4M TDH"
+          "sub": "92.5M TDH"
         }
       ]
     },
@@ -74,63 +74,63 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#3 Zigmarillion \u2014 1.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f834580-87b4-11ee-9d82-029a0e4b6159/0201e6ac-329d-4410-a2b0-89240c8df81c.jpg",
+        "label": "Zigmarillion (1.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "38 Sales Today - 3.05 ETH Volume",
-      "summary": "38 sales in 24h for 3.05 ETH. Highest: \"GIANT \u2014 Freedom to Burn\" at 0.189 ETH.",
+      "headline": "27 Sales Today - 3.73 ETH Volume",
+      "summary": "27 sales in 24h for 3.73 ETH. Highest: \"The Tree of Knowledge of Good and Evil\" at 0.600 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/543.WEBP",
-        "label": "GIANT \u2014 Freedom to Burn - 0.189 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
+        "label": "The Tree of Knowledge of Good and Evil - 0.600 ETH",
         "type": "image"
       },
       "images": [
         {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
+          "label": "The Tree of Knowledge of Good and Evil - 0.600 ETH",
+          "type": "image"
+        },
+        {
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/420.WEBP",
+          "label": "NOT DED - 0.199 ETH",
+          "type": "image"
+        },
+        {
           "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/543.WEBP",
-          "label": "GIANT \u2014 Freedom to Burn - 0.189 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/590.WEBP",
-          "label": "Need Validation - 0.128 ETH",
-          "type": "image"
-        },
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/592.WEBP",
-          "label": "6529 Revolving Fund - 0.120 ETH",
+          "label": "GIANT \u2014 Freedom to Burn - 0.171 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "38",
+          "value": "27",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "3.05",
+          "value": "3.73",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "0.189",
-          "sub": "GIANT \u2014 Freedom to B"
+          "value": "0.600",
+          "sub": "The Tree of Knowledg"
         },
         {
           "label": "Floor",
-          "value": "0.04659",
+          "value": "0.0429",
           "sub": "ETH"
         }
       ]
@@ -139,39 +139,41 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "3.05 ETH",
-      "raw": 3.0474,
-      "delta": 0.22270000000000012,
-      "delta_fmt": "+7.9%"
+      "value": "3.73 ETH",
+      "raw": 3.7267,
+      "delta": 0.9559000000000002,
+      "delta_fmt": "+34.5%"
     },
     {
       "label": "7d Vol",
-      "value": "19.44 ETH",
-      "raw": 19.4401
+      "value": "20.10 ETH",
+      "raw": 20.1004
     },
     {
       "label": "30d Vol",
-      "value": "126.54 ETH",
-      "raw": 126.5377
+      "value": "126.77 ETH",
+      "raw": 126.7661
     },
     {
       "label": "Full Set Bid",
-      "value": "53.9 ETH",
-      "raw": 53.92,
-      "delta": -2.6599999999999966,
-      "delta_fmt": "-2.66 ETH"
+      "value": "53.7 ETH",
+      "raw": 53.7,
+      "delta": -0.21999999999999886,
+      "delta_fmt": "-0.22 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2275.6M",
-      "raw": 2275638804
+      "value": "2278.7M",
+      "raw": 2278726733,
+      "delta": 3087929,
+      "delta_fmt": "+3.1M TDH"
     },
     {
       "label": "#1 maybe",
       "value": "201.9M TDH",
-      "raw": 201933588,
-      "delta": 89956,
-      "delta_fmt": "+0.1M TDH"
+      "raw": 201933642,
+      "delta": 54,
+      "delta_fmt": "+0.0M TDH"
     },
     {
       "label": "#1 tito",
@@ -816,7 +818,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #592: 178 MINTS (EXCL. MUSEUM) | 108 HOLDERS | 6529 REVOLVING FUND",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #592: 178 MINTS (EXCL. MUSEUM) | 108 HOLDERS | 6529 REVOLVING FUND"
   ]
 }
