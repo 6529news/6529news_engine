@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-29T11:41:53.946895+00:00",
+  "generated_at": "2026-12-29T19:11:09.715805+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
-    {
-      "category": "STILL MINTING",
-      "headline": "STILL MINTING",
-      "summary": "Current card is still minting. \"Alexandria\" by tito \u2014 69.4M TDH from 60 voters. Top supporter: gpebbles (16.5M TDH).",
-      "source": "The Memes",
-      "link": "https://6529.io/the-memes",
-      "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/593.GIF",
-        "label": "Alexandria - tito",
-        "type": "image"
-      },
-      "dataBoxes": null
-    },
     {
       "category": "MINTING WEDNESDAY",
       "headline": "Minting Wednesday",
@@ -30,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "punk6529 Leads with 125.5M Projected TDH",
-      "summary": "\"Running 6529\" by punk6529 (125.5M projected TDH, 55 voters) | \"We create in the fog\" by Loop (37.8M projected TDH, 128 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (27.3M projected TDH, 49 voters) Next selection: Wed Dec 30 at 17:00 CET.",
+      "headline": "punk6529 Leads with 191.7M Projected TDH",
+      "summary": "\"Running 6529\" by punk6529 (191.7M projected TDH, 91 voters) | \"We create in the fog\" by Loop (37.8M projected TDH, 128 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (27.2M projected TDH, 49 voters) Next selection: Wed Dec 30 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -42,8 +29,8 @@
       "dataBoxes": [
         {
           "label": "punk6529",
-          "value": "125.5M",
-          "sub": "proj. (55 votes)"
+          "value": "191.7M",
+          "sub": "proj. (91 votes)"
         },
         {
           "label": "Loop",
@@ -52,7 +39,7 @@
         },
         {
           "label": "SgtPepeWorld",
-          "value": "27.3M",
+          "value": "27.2M",
           "sub": "proj. (49 votes)"
         }
       ]
@@ -60,7 +47,7 @@
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **6529 Network on GitHub**\n\n- Today we published the first comprehensive technical overview of the 6529 Network.\n- Over the past weeks, but even more so, the last few days, we h...",
+      "summary": "punk6529: **Actually, the exact opposite of a cabal**\n\n\nBecause this topic comes up from time to time, I made a handy infographic\n\n\nhttps://x.com/punk6529/status/2137882051260948517",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -78,7 +65,7 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "1 New Memes Submission This Week",
-      "summary": "1 submissions this week. Ranking: JoelleLB (5.2M).",
+      "summary": "1 submissions this week. Ranking: JoelleLB (5.6M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": null,
@@ -87,63 +74,63 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#6 blake69 \u2014 271K TDH",
+      "headline": "#8 Bicasso \u2014 0 TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_e04c764b-3eb4-11ef-9d82-029a0e4b6159/e900dfd4-72c1-428b-9b46-47fe5973e036.jpeg",
-        "label": "blake69 (271K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_75d3eb13-6284-4a53-9711-a28949a29575/b797b7b7-93b2-4ba1-8d84-ca58afb39831/IMG-1370.png",
+        "label": "Bicasso (0)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "26 Sales Today - 4.31 ETH Volume",
-      "summary": "26 sales in 24h for 4.31 ETH. Highest: \"EXIT STRATEGY\" at 2.100 ETH.",
+      "headline": "34 Sales Today - 14.43 ETH Volume",
+      "summary": "34 sales in 24h for 14.43 ETH. Highest: \"NakamotoFreedom\" at 10.300 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/47.GIF",
-        "label": "EXIT STRATEGY - 2.100 ETH",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/4.WEBP",
+        "label": "NakamotoFreedom - 10.300 ETH",
         "type": "image"
       },
       "images": [
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/47.GIF",
-          "label": "EXIT STRATEGY - 2.100 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/4.WEBP",
+          "label": "NakamotoFreedom - 10.300 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/28.GIF",
-          "label": "!UGH - 0.260 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/118.WEBP",
+          "label": "The Socially Umpired Animals - 0.700 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/201.WEBP",
-          "label": "Bot Chase - 0.130 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/375.WEBP",
+          "label": "The Tree of Knowledge of Good and Evil - 0.480 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "26",
+          "value": "34",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "4.31",
+          "value": "14.43",
           "sub": "ETH"
         },
         {
           "label": "Top Sale",
-          "value": "2.100",
-          "sub": "EXIT STRATEGY"
+          "value": "10.300",
+          "sub": "NakamotoFreedom"
         },
         {
           "label": "Floor",
-          "value": "0.04009",
+          "value": "0.0419",
           "sub": "ETH"
         }
       ]
@@ -152,27 +139,27 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "4.31 ETH",
-      "raw": 4.313,
-      "delta": 1.0865999999999998,
-      "delta_fmt": "+33.7%"
+      "value": "14.43 ETH",
+      "raw": 14.4332,
+      "delta": 9.2753,
+      "delta_fmt": "+179.8%"
     },
     {
       "label": "7d Vol",
-      "value": "23.05 ETH",
-      "raw": 23.0479
+      "value": "35.10 ETH",
+      "raw": 35.1036
     },
     {
       "label": "30d Vol",
-      "value": "129.78 ETH",
-      "raw": 129.7787
+      "value": "142.49 ETH",
+      "raw": 142.4866
     },
     {
       "label": "Full Set Bid",
-      "value": "52.2 ETH",
-      "raw": 52.17,
-      "delta": -1.0799999999999983,
-      "delta_fmt": "-1.08 ETH"
+      "value": "51.5 ETH",
+      "raw": 51.48,
+      "delta": -0.6900000000000048,
+      "delta_fmt": "-0.69 ETH"
     },
     {
       "label": "Network TDH",
@@ -181,10 +168,10 @@
     },
     {
       "label": "#1 punk6529",
-      "value": "125.5M TDH",
-      "raw": 125468088,
-      "delta": 43989617,
-      "delta_fmt": "+44.0M TDH"
+      "value": "191.7M TDH",
+      "raw": 191666238,
+      "delta": 66198150,
+      "delta_fmt": "+66.2M TDH"
     },
     {
       "label": "#1 Loop",
@@ -829,8 +816,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "EXIT STRATEGY SALE: 2.100 ETH",
-    "CARD #593: 279 MINTS (EXCL. MUSEUM) | 145 HOLDERS | ALEXANDRIA",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #593: 279 MINTS (EXCL. MUSEUM) | 145 HOLDERS | ALEXANDRIA"
   ]
 }
