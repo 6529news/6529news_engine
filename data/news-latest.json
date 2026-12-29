@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:34:59.698572+00:00",
+  "generated_at": "2026-12-29T11:41:53.946895+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -30,16 +30,21 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "Loop Leads with 37.8M Projected TDH",
-      "summary": "\"We create in the fog\" by Loop (37.8M projected TDH, 128 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (27.3M projected TDH, 48 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (22.8M projected TDH, 42 voters) Next selection: Wed Dec 30 at 17:00 CET.",
+      "headline": "punk6529 Leads with 125.5M Projected TDH",
+      "summary": "\"Running 6529\" by punk6529 (125.5M projected TDH, 55 voters) | \"We create in the fog\" by Loop (37.8M projected TDH, 128 voters) | \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (27.3M projected TDH, 49 voters) Next selection: Wed Dec 30 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_d36a919e-df9d-4585-a1af-240ff731e76d/1e7b8490-7c2f-467b-87a7-63fcda9b8a27/6529.png",
-        "label": "We create in the fog - Loop",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3116cdb5-8cc8-4385-bb7a-5fd5b8ad7475/running6529.png",
+        "label": "Running 6529 - punk6529",
         "type": "image"
       },
       "dataBoxes": [
+        {
+          "label": "punk6529",
+          "value": "125.5M",
+          "sub": "proj. (55 votes)"
+        },
         {
           "label": "Loop",
           "value": "37.8M",
@@ -48,12 +53,7 @@
         {
           "label": "SgtPepeWorld",
           "value": "27.3M",
-          "sub": "proj. (48 votes)"
-        },
-        {
-          "label": "CasaNUA",
-          "value": "22.8M",
-          "sub": "proj. (42 votes)"
+          "sub": "proj. (49 votes)"
         }
       ]
     },
@@ -77,22 +77,12 @@
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
-      "headline": "2 New Memes Submissions This Week",
-      "summary": "2 submissions this week. Ranking: punk6529 (95.2M) | JoelleLB (6.1M).",
+      "headline": "1 New Memes Submission This Week",
+      "summary": "1 submissions this week. Ranking: JoelleLB (5.2M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
-      "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3116cdb5-8cc8-4385-bb7a-5fd5b8ad7475/running6529.png",
-        "label": "punk6529 (95.2M)",
-        "type": "image"
-      },
-      "images": [
-        {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/3116cdb5-8cc8-4385-bb7a-5fd5b8ad7475/running6529.png",
-          "label": "punk6529 (95.2M)",
-          "type": "image"
-        }
-      ],
+      "image": null,
+      "images": [],
       "dataBoxes": null
     },
     {
@@ -109,8 +99,8 @@
     },
     {
       "category": "SALES RECAP",
-      "headline": "22 Sales Today - 3.39 ETH Volume",
-      "summary": "22 sales in 24h for 3.39 ETH. Highest: \"EXIT STRATEGY\" at 2.100 ETH.",
+      "headline": "26 Sales Today - 4.31 ETH Volume",
+      "summary": "26 sales in 24h for 4.31 ETH. Highest: \"EXIT STRATEGY\" at 2.100 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -125,25 +115,25 @@
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/201.WEBP",
-          "label": "Bot Chase - 0.130 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/28.GIF",
+          "label": "!UGH - 0.260 ETH",
           "type": "image"
         },
         {
-          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/592.WEBP",
-          "label": "6529 Revolving Fund - 0.116 ETH",
+          "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/scaled_x450/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/201.WEBP",
+          "label": "Bot Chase - 0.130 ETH",
           "type": "image"
         }
       ],
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "22",
+          "value": "26",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "3.39",
+          "value": "4.31",
           "sub": "ETH"
         },
         {
@@ -153,7 +143,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.04117",
+          "value": "0.04009",
           "sub": "ETH"
         }
       ]
@@ -162,32 +152,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "3.39 ETH",
-      "raw": 3.3897,
-      "delta": -0.3370000000000002,
-      "delta_fmt": "-9.0%"
+      "value": "4.31 ETH",
+      "raw": 4.313,
+      "delta": 1.0865999999999998,
+      "delta_fmt": "+33.7%"
     },
     {
       "label": "7d Vol",
-      "value": "21.91 ETH",
-      "raw": 21.9092
+      "value": "23.05 ETH",
+      "raw": 23.0479
     },
     {
       "label": "30d Vol",
-      "value": "128.36 ETH",
-      "raw": 128.3579
+      "value": "129.78 ETH",
+      "raw": 129.7787
     },
     {
       "label": "Full Set Bid",
-      "value": "53.3 ETH",
-      "raw": 53.25,
-      "delta": 0.13000000000000256,
-      "delta_fmt": "+0.13 ETH"
+      "value": "52.2 ETH",
+      "raw": 52.17,
+      "delta": -1.0799999999999983,
+      "delta_fmt": "-1.08 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2281.9M",
       "raw": 2281886311
+    },
+    {
+      "label": "#1 punk6529",
+      "value": "125.5M TDH",
+      "raw": 125468088,
+      "delta": 43989617,
+      "delta_fmt": "+44.0M TDH"
     },
     {
       "label": "#1 Loop",
@@ -482,13 +479,6 @@
       "raw": 49447782,
       "delta": 338235,
       "delta_fmt": "+0.3M TDH"
-    },
-    {
-      "label": "#1 punk6529",
-      "value": "81.5M TDH",
-      "raw": 81478471,
-      "delta": -612532,
-      "delta_fmt": "-0.6M TDH"
     },
     {
       "label": "#1 Parisa",
@@ -840,7 +830,7 @@
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
     "EXIT STRATEGY SALE: 2.100 ETH",
-    "CARD #593: 191 MINTS (EXCL. MUSEUM) | 116 HOLDERS | ALEXANDRIA",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #593: 279 MINTS (EXCL. MUSEUM) | 145 HOLDERS | ALEXANDRIA"
   ]
 }
