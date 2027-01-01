@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:15:59.570914+00:00",
+  "generated_at": "2027-01-01T11:39:13.817825+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "category": "TOP MEMES",
-      "headline": "SgtPepeWorld Leads with 94.6M Projected TDH",
-      "summary": "\"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (94.6M projected TDH, 72 voters) | \"THE BULL CASE\" by ikertje (34.3M projected TDH, 84 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (29.8M projected TDH, 46 voters) Next selection: Fri Jan 01 at 17:00 CET.",
+      "headline": "SgtPepeWorld Leads with 92.9M Projected TDH",
+      "summary": "\"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld (92.9M projected TDH, 75 voters) | \"THE BULL CASE\" by ikertje (34.3M projected TDH, 84 voters) | \"A Network is made of N\u00f3s\" by CasaNUA (31.9M projected TDH, 46 voters) Next selection: Fri Jan 01 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -29,8 +29,8 @@
       "dataBoxes": [
         {
           "label": "SgtPepeWorld",
-          "value": "94.6M",
-          "sub": "proj. (72 votes)"
+          "value": "92.9M",
+          "sub": "proj. (75 votes)"
         },
         {
           "label": "ikertje",
@@ -39,7 +39,7 @@
         },
         {
           "label": "CasaNUA",
-          "value": "29.8M",
+          "value": "31.9M",
           "sub": "proj. (46 votes)"
         }
       ]
@@ -86,8 +86,8 @@
     },
     {
       "category": "SALES RECAP",
-      "headline": "30 Sales Today - 16.92 ETH Volume",
-      "summary": "30 sales in 24h for 16.92 ETH. Highest: \"NakamotoFreedom\" at 13.650 ETH.",
+      "headline": "28 Sales Today - 16.76 ETH Volume",
+      "summary": "28 sales in 24h for 16.76 ETH. Highest: \"NakamotoFreedom\" at 13.650 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -115,12 +115,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "30",
+          "value": "28",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "16.92",
+          "value": "16.76",
           "sub": "ETH"
         },
         {
@@ -130,7 +130,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.04484",
+          "value": "0.04729",
           "sub": "ETH"
         }
       ]
@@ -139,41 +139,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "16.92 ETH",
-      "raw": 16.9249,
-      "delta": 12.2316,
-      "delta_fmt": "+260.6%"
+      "value": "16.76 ETH",
+      "raw": 16.7598,
+      "delta": 12.153199999999998,
+      "delta_fmt": "+263.8%"
     },
     {
       "label": "7d Vol",
-      "value": "47.76 ETH",
-      "raw": 47.7568
+      "value": "48.42 ETH",
+      "raw": 48.4151
     },
     {
       "label": "30d Vol",
-      "value": "156.40 ETH",
-      "raw": 156.404
+      "value": "157.31 ETH",
+      "raw": 157.3053
     },
     {
       "label": "Full Set Bid",
-      "value": "50.6 ETH",
-      "raw": 50.65,
-      "delta": -1.240000000000002,
-      "delta_fmt": "-1.24 ETH"
+      "value": "50.7 ETH",
+      "raw": 50.71,
+      "delta": 0.060000000000002274,
+      "delta_fmt": "+0.06 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2291.3M",
-      "raw": 2291288542,
-      "delta": 3154386,
-      "delta_fmt": "+3.2M TDH"
+      "raw": 2291288542
     },
     {
       "label": "#1 SgtPepeWorld",
-      "value": "94.6M TDH",
-      "raw": 94647747,
-      "delta": 9544479,
-      "delta_fmt": "+9.5M TDH"
+      "value": "92.9M TDH",
+      "raw": 92861888,
+      "delta": -1785859,
+      "delta_fmt": "-1.8M TDH"
     },
     {
       "label": "#1 punk6529",
@@ -818,7 +816,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #594: 274 MINTS (EXCL. MUSEUM) | 151 HOLDERS | FREEDOM TO SECURE",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #594: 274 MINTS (EXCL. MUSEUM) | 150 HOLDERS | FREEDOM TO SECURE"
   ]
 }
