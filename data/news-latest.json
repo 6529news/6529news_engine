@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T22:02:35.895259+00:00",
+  "generated_at": "2027-01-02T00:42:55.596607+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
-      "category": "MINTING TODAY",
-      "headline": "MINTING TODAY",
-      "summary": "A new Meme Card is being minted today! \"Running 6529\" by punk6529 \u2014 217.2M TDH from 120 voters. Top supporter: Ruskin (30.3M TDH).",
+      "category": "STILL MINTING",
+      "headline": "STILL MINTING",
+      "summary": "Current card is still minting. \"Running 6529\" by punk6529 \u2014 217.2M TDH from 120 voters. Top supporter: Ruskin (30.3M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -31,7 +31,7 @@
     {
       "category": "TOP MEMES",
       "headline": "CasaNUA Leads with 53.2M Projected TDH",
-      "summary": "\"A Network is made of N\u00f3s\" by CasaNUA (53.2M projected TDH, 54 voters) | \"THE BULL CASE\" by ikertje (43.0M projected TDH, 90 voters) | \"We create in the fog\" by Loop (34.7M projected TDH, 133 voters) Next selection: Mon Jan 04 at 17:00 CET.",
+      "summary": "\"A Network is made of N\u00f3s\" by CasaNUA (53.2M projected TDH, 54 voters) | \"THE BULL CASE\" by ikertje (46.9M projected TDH, 92 voters) | \"We create in the fog\" by Loop (34.7M projected TDH, 134 voters) Next selection: Mon Jan 04 at 17:00 CET.",
       "source": "The Memes - Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": {
@@ -47,13 +47,13 @@
         },
         {
           "label": "ikertje",
-          "value": "43.0M",
-          "sub": "proj. (90 votes)"
+          "value": "46.9M",
+          "sub": "proj. (92 votes)"
         },
         {
           "label": "Loop",
           "value": "34.7M",
-          "sub": "proj. (133 votes)"
+          "sub": "proj. (134 votes)"
         }
       ]
     },
@@ -71,14 +71,14 @@
         {
           "label": "punk6529",
           "value": "Lv134",
-          "sub": "92.9M TDH"
+          "sub": "93.0M TDH"
         }
       ]
     },
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "2 New Memes Submissions This Week",
-      "summary": "2 submissions this week. Ranking: Ebrahim_Elmi (14.0M) | lastbubble (6.7M).",
+      "summary": "2 submissions this week. Ranking: Ebrahim_Elmi (23.0M) | lastbubble (7.1M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": null,
@@ -87,20 +87,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "JasonOPhoto Leads with 2.8M TDH",
+      "headline": "#7 Gsen \u2014 151K TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_746dccd5-fdc4-4243-a54d-c981ff5ba461/31b825aa-23bc-47f0-ab89-cd850a4d94d8.jpg",
-        "label": "JasonOPhoto (2.8M)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b6117ae-3c12-42dd-868e-bbc831991c8b/fdc72e19-ce84-49cb-9056-5802feb4ec0b.png",
+        "label": "Gsen (151K)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "97 Sales Today - 15.05 ETH Volume",
-      "summary": "97 sales in 24h for 15.05 ETH. Highest: \"Running 6529\" at 0.469 ETH.",
+      "headline": "91 Sales Today - 14.30 ETH Volume",
+      "summary": "91 sales in 24h for 14.30 ETH. Highest: \"Running 6529\" at 0.469 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -128,12 +128,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "97",
+          "value": "91",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "15.05",
+          "value": "14.30",
           "sub": "ETH"
         },
         {
@@ -152,39 +152,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "15.05 ETH",
-      "raw": 15.0479,
-      "delta": 11.6344,
-      "delta_fmt": "+340.8%"
+      "value": "14.30 ETH",
+      "raw": 14.3029,
+      "delta": -2.6220000000000017,
+      "delta_fmt": "-15.5%"
     },
     {
       "label": "7d Vol",
-      "value": "60.38 ETH",
-      "raw": 60.3809
+      "value": "60.51 ETH",
+      "raw": 60.505
     },
     {
       "label": "30d Vol",
-      "value": "170.52 ETH",
-      "raw": 170.523
+      "value": "169.27 ETH",
+      "raw": 169.2703
     },
     {
       "label": "Full Set Bid",
-      "value": "50.2 ETH",
-      "raw": 50.15,
-      "delta": 1.9699999999999989,
-      "delta_fmt": "+1.97 ETH"
+      "value": "50.6 ETH",
+      "raw": 50.56,
+      "delta": 0.4100000000000037,
+      "delta_fmt": "+0.41 ETH"
     },
     {
       "label": "Network TDH",
-      "value": "2291.3M",
-      "raw": 2291288542
+      "value": "2294.4M",
+      "raw": 2294427637,
+      "delta": 3139095,
+      "delta_fmt": "+3.1M TDH"
     },
     {
       "label": "#1 CasaNUA",
       "value": "53.2M TDH",
-      "raw": 53181128,
-      "delta": 40309,
-      "delta_fmt": "+0.0M TDH"
+      "raw": 53181128
     },
     {
       "label": "#1 SgtPepeWorld",
@@ -829,7 +829,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #595: 305 MINTS (EXCL. MUSEUM) | 199 HOLDERS | RUNNING 6529",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #595: 305 MINTS (EXCL. MUSEUM) | 196 HOLDERS | RUNNING 6529"
   ]
 }
