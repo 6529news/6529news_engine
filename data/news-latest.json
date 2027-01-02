@@ -1,24 +1,11 @@
 {
-  "generated_at": "2027-01-02T07:14:09.123421+00:00",
+  "generated_at": "2027-01-02T14:36:40.019507+00:00",
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "news": [
     {
       "category": "STILL MINTING",
       "headline": "STILL MINTING",
-      "summary": "Current card is still minting. \"Running 6529\" by punk6529 \u2014 217.2M TDH from 120 voters. Top supporter: Ruskin (30.3M TDH).",
-      "source": "The Memes",
-      "link": "https://6529.io/the-memes",
-      "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/images/original/0x33FD426905F149f8376e227d0C9D3340AaD17aF1/595.PNG",
-        "label": "Running 6529 - punk6529",
-        "type": "image"
-      },
-      "dataBoxes": null
-    },
-    {
-      "category": "MINTING MONDAY",
-      "headline": "Minting Monday",
-      "summary": " \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld \u2014 92.9M TDH from 76 voters. Top supporter: Thor (20.0M TDH).",
+      "summary": "Current card is still minting. \"Automated Christmas Special | Sgt. Pepe\u2019s World\" by SgtPepeWorld \u2014 92.9M TDH from 76 voters. Top supporter: Thor (20.0M TDH).",
       "source": "The Memes",
       "link": "https://6529.io/the-memes",
       "image": {
@@ -29,38 +16,51 @@
       "dataBoxes": null
     },
     {
-      "category": "TOP MEMES",
-      "headline": "CasaNUA Leads with 65.9M Projected TDH",
-      "summary": "\"A Network is made of N\u00f3s\" by CasaNUA (65.9M projected TDH, 58 voters) | \"THE BULL CASE\" by ikertje (55.3M projected TDH, 93 voters) | \"We create in the fog\" by Loop (34.7M projected TDH, 135 voters) Next selection: Mon Jan 04 at 17:00 CET.",
-      "source": "The Memes - Main Stage",
-      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "category": "MINTING MONDAY",
+      "headline": "Minting Monday",
+      "summary": " \"A Network is made of N\u00f3s\" by CasaNUA \u2014 50.5M TDH from 58 voters. Top supporter: gpebbles (13.0M TDH).",
+      "source": "The Memes",
+      "link": "https://6529.io/the-memes",
       "image": {
         "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/c1c055c4-6fc9-4be8-ada7-02298f2ee743/A-Network-is-made-of-No-s.mp4",
         "label": "A Network is made of N\u00f3s - CasaNUA",
         "type": "video"
       },
+      "dataBoxes": null
+    },
+    {
+      "category": "TOP MEMES",
+      "headline": "ikertje Leads with 49.8M Projected TDH",
+      "summary": "\"THE BULL CASE\" by ikertje (49.8M projected TDH, 96 voters) | \"We create in the fog\" by Loop (34.4M projected TDH, 136 voters) | \"Node Time!\" by Kanetix (25.3M projected TDH, 25 voters) Next selection: Mon Jan 04 at 17:00 CET.",
+      "source": "The Memes - Main Stage",
+      "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
+      "image": {
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/4201c18c-28a0-46c3-8507-0b8a17cef4f4/TDH-The-Bull-Case-for-Humanity.png",
+        "label": "THE BULL CASE - ikertje",
+        "type": "image"
+      },
       "dataBoxes": [
         {
-          "label": "CasaNUA",
-          "value": "65.9M",
-          "sub": "proj. (58 votes)"
-        },
-        {
           "label": "ikertje",
-          "value": "55.3M",
-          "sub": "proj. (93 votes)"
+          "value": "49.8M",
+          "sub": "proj. (96 votes)"
         },
         {
           "label": "Loop",
-          "value": "34.7M",
-          "sub": "proj. (135 votes)"
+          "value": "34.4M",
+          "sub": "proj. (136 votes)"
+        },
+        {
+          "label": "Kanetix",
+          "value": "25.3M",
+          "sub": "proj. (25 votes)"
         }
       ]
     },
     {
       "category": "ANNOUNCEMENT",
       "headline": "New Announcement by punk6529",
-      "summary": "punk6529: **My Creator Card Algorithm**\n\n- Each creator can use a pre-determined algorithm to allocate their \"community\" AL spots as they choose\n- I did the following\n    - Phase I - 50 a...",
+      "summary": "punk6529: Further note: Main Stage is not yet migrated to the validator which is why this is even possible.",
       "source": "Announcements",
       "link": "https://6529.io/waves/da16201a-f4d0-40cf-b888-9f3a4a86a894",
       "image": {
@@ -78,7 +78,7 @@
     {
       "category": "NEW MEMES SUBMISSIONS",
       "headline": "2 New Memes Submissions This Week",
-      "summary": "2 submissions this week. Ranking: Ebrahim_Elmi (23.0M) | lastbubble (7.4M).",
+      "summary": "2 submissions this week. Ranking: Ebrahim_Elmi (19.3M) | lastbubble (7.0M).",
       "source": "Main Stage",
       "link": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077",
       "image": null,
@@ -87,20 +87,20 @@
     },
     {
       "category": "TOP SUPERRARE",
-      "headline": "#4 Kostas_Photo \u2014 765K TDH",
+      "headline": "#3 Zigmarillion \u2014 1.2M TDH",
       "summary": "JasonOPhoto (2.8M) | Articulate (2.2M) | Zigmarillion (1.2M) | Kostas_Photo (765K) | awhurst (555K) | blake69 (271K) | Gsen (151K) | Bicasso (6K)",
       "source": "SuperRare x 6529",
       "link": "https://6529.io/waves/d22e3046-a00e-48b9-b245-a339a44c37cd",
       "image": {
-        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_5b7ea9c6-2ca3-48a3-a5ee-79a7cc7ce359/b54609c2-b0de-42e5-9916-523036e874d4.JPG",
-        "label": "Kostas_Photo (765K)",
+        "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f834580-87b4-11ee-9d82-029a0e4b6159/0201e6ac-329d-4410-a2b0-89240c8df81c.jpg",
+        "label": "Zigmarillion (1.2M)",
         "type": "image"
       }
     },
     {
       "category": "SALES RECAP",
-      "headline": "100 Sales Today - 17.08 ETH Volume",
-      "summary": "100 sales in 24h for 17.08 ETH. Highest: \"Running 6529\" at 0.524 ETH.",
+      "headline": "93 Sales Today - 17.15 ETH Volume",
+      "summary": "93 sales in 24h for 17.15 ETH. Highest: \"Running 6529\" at 0.524 ETH.",
       "source": "OpenSea",
       "link": "https://opensea.io/collection/thememes6529",
       "image": {
@@ -128,12 +128,12 @@
       "dataBoxes": [
         {
           "label": "Sales 24h",
-          "value": "100",
+          "value": "93",
           "sub": ""
         },
         {
           "label": "Volume 24h",
-          "value": "17.08",
+          "value": "17.15",
           "sub": "ETH"
         },
         {
@@ -143,7 +143,7 @@
         },
         {
           "label": "Floor",
-          "value": "0.053",
+          "value": "0.052",
           "sub": "ETH"
         }
       ]
@@ -152,32 +152,39 @@
   "ticker": [
     {
       "label": "24h Vol",
-      "value": "17.08 ETH",
-      "raw": 17.077,
-      "delta": 0.1521000000000008,
-      "delta_fmt": "+0.9%"
+      "value": "17.15 ETH",
+      "raw": 17.1458,
+      "delta": 0.3860000000000028,
+      "delta_fmt": "+2.3%"
     },
     {
       "label": "7d Vol",
-      "value": "62.63 ETH",
-      "raw": 62.6267
+      "value": "63.12 ETH",
+      "raw": 63.1228
     },
     {
       "label": "30d Vol",
-      "value": "172.14 ETH",
-      "raw": 172.1444
+      "value": "173.01 ETH",
+      "raw": 173.0144
     },
     {
       "label": "Full Set Bid",
-      "value": "51.0 ETH",
-      "raw": 50.96,
-      "delta": 0.3999999999999986,
-      "delta_fmt": "+0.40 ETH"
+      "value": "50.9 ETH",
+      "raw": 50.87,
+      "delta": -0.09000000000000341,
+      "delta_fmt": "-0.09 ETH"
     },
     {
       "label": "Network TDH",
       "value": "2294.4M",
       "raw": 2294427637
+    },
+    {
+      "label": "#1 ikertje",
+      "value": "49.8M TDH",
+      "raw": 49750944,
+      "delta": -3932891,
+      "delta_fmt": "-3.9M TDH"
     },
     {
       "label": "#1 CasaNUA",
@@ -829,7 +836,7 @@
   ],
   "headline_extras": [
     "PUNK6529 LAST SEEN: maybe's dive bar (May 10)",
-    "CARD #595: 305 MINTS (EXCL. MUSEUM) | 192 HOLDERS | RUNNING 6529",
-    "DIVE BAR: 0 MSGS IN LAST 6H"
+    "DIVE BAR: 0 MSGS IN LAST 6H",
+    "CARD #595: 305 MINTS (EXCL. MUSEUM) | 191 HOLDERS | RUNNING 6529"
   ]
 }
